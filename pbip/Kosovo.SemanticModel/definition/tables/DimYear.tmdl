@@ -1,0 +1,47 @@
+table DimYear
+	lineageTag: 221f26a7-0c0c-5c82-9b47-cc440f4f4420
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 0dffc040-ca02-599d-ab93-b3a4f6772219
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Period
+		dataType: string
+		lineageTag: 6999e985-705c-571b-923d-fd37bedc5065
+		summarizeBy: none
+		sourceColumn: Period
+
+		annotation SummarizationSetBy = Automatic
+
+	column Decade
+		dataType: string
+		lineageTag: dbd029e1-a8d4-50e8-9e2e-dc6c3ee4794d
+		summarizeBy: none
+		sourceColumn: Decade
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCensusYear
+		dataType: int64
+		formatString: 0
+		lineageTag: aefab2f1-575b-568d-85cb-08a5b8813dfa
+		summarizeBy: none
+		sourceColumn: IsCensusYear
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimYear = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimYear"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"Period", type text}, {"Decade", type text}, {"IsCensusYear", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

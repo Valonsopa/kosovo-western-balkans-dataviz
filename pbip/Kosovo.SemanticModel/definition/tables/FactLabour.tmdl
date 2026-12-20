@@ -1,0 +1,113 @@
+table FactLabour
+	lineageTag: 907bb230-8c3b-51ac-a4ac-3189395860f3
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: fa9d0aa8-205d-50e3-b56d-ec1b39b2331a
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		isHidden
+		lineageTag: 428d59b6-cf29-5948-8da4-3bf387d301c5
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column ParticipationRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 36aa62c4-9b3e-5b0a-8c06-5cbce60bbfee
+		summarizeBy: none
+		sourceColumn: ParticipationRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column InactivityRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: cbff6490-16db-5617-9d89-fe8899797627
+		summarizeBy: none
+		sourceColumn: InactivityRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmploymentRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 1ea94795-b03d-59af-acb1-6f3eeb40de35
+		summarizeBy: none
+		sourceColumn: EmploymentRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnemploymentRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: feb5ec76-4112-5044-9797-f5c4b2cebe22
+		summarizeBy: none
+		sourceColumn: UnemploymentRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column YouthParticipationRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 91170495-26be-5940-ba46-9ee9e3048060
+		summarizeBy: none
+		sourceColumn: YouthParticipationRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column YouthEmploymentRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: b78793fc-6c15-5ed9-9532-2b69d5f8bc92
+		summarizeBy: none
+		sourceColumn: YouthEmploymentRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column YouthUnemploymentRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 38638461-d60f-5d5d-8228-181482696914
+		summarizeBy: none
+		sourceColumn: YouthUnemploymentRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column NEETRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: c31bddb1-799b-5f92-8c64-da14a9d328d2
+		summarizeBy: none
+		sourceColumn: NEETRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column VulnerableEmploymentRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 4b586100-17f7-5428-bb8d-6a062e92b6d8
+		summarizeBy: none
+		sourceColumn: VulnerableEmploymentRate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactLabour = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactLabour"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"Gender", type text}, {"ParticipationRate", type number}, {"InactivityRate", type number}, {"EmploymentRate", type number}, {"UnemploymentRate", type number}, {"YouthParticipationRate", type number}, {"YouthEmploymentRate", type number}, {"YouthUnemploymentRate", type number}, {"NEETRate", type number}, {"VulnerableEmploymentRate", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

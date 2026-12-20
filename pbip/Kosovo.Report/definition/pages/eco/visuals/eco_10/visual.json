@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "eco_10",
+  "position": {
+    "x": 20,
+    "y": 454,
+    "z": 10000,
+    "width": 420,
+    "height": 254,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "treemap",
+    "query": {
+      "queryState": {
+        "Group": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimActivity"
+                    }
+                  },
+                  "Property": "Sector"
+                }
+              },
+              "queryRef": "DimActivity.Sector",
+              "nativeQueryRef": "Sector"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimActivity"
+                    }
+                  },
+                  "Property": "ActivityShort"
+                }
+              },
+              "queryRef": "DimActivity.ActivityShort",
+              "nativeQueryRef": "ActivityShort"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "GVA (€ m) (Sel)"
+                }
+              },
+              "queryRef": "_Measures.GVA (€ m) (Sel)",
+              "nativeQueryRef": "GVA (€ m) (Sel)",
+              "displayName": "GVA (€ m)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gross value added by sector and activity (selected year)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

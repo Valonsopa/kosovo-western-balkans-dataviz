@@ -1,0 +1,107 @@
+relationship ffb00e2f-9dd9-5293-9061-aebf1ab39d2c
+	fromColumn: FactIndicator.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship ee8f0399-f448-517e-af34-185baccda4f9
+	fromColumn: FactIndicator.IndicatorKey
+	toColumn: DimIndicator.IndicatorKey
+
+relationship ff0d8432-5ef2-51ea-96b8-f2758b8672ff
+	fromColumn: FactIndicator.Year
+	toColumn: DimYear.Year
+
+relationship 3b1c7da9-2098-5a63-9ee0-d08bb6d40b8f
+	fromColumn: FactPopulation.Year
+	toColumn: DimYear.Year
+
+relationship e99e7e28-c1ec-56c9-90d3-faa4e89fad5d
+	fromColumn: FactLabour.Year
+	toColumn: DimYear.Year
+
+relationship dbf12336-a119-5239-a564-5ee022580368
+	fromColumn: FactUnemploymentAge.Year
+	toColumn: DimYear.Year
+
+relationship 0981da80-df1d-52b3-859d-a9e465e71bb9
+	fromColumn: FactEmployment.Year
+	toColumn: DimYear.Year
+
+relationship 1b5d7bd2-11e4-540d-a451-a84a6fe63917
+	fromColumn: FactGVA.Year
+	toColumn: DimYear.Year
+
+relationship f26b79d5-dec6-59b3-a250-76b1de99b5c6
+	fromColumn: FactGDP.Year
+	toColumn: DimYear.Year
+
+relationship 289af778-62f2-567a-8e8f-98b8195a17ae
+	fromColumn: FactWages.Year
+	toColumn: DimYear.Year
+
+relationship 21908f62-ba5e-517c-a375-43837b2ea8fa
+	fromColumn: FactCPIGroup.Year
+	toColumn: DimYear.Year
+
+relationship d2341cce-d88e-51d8-ac70-f072a0a3d501
+	fromColumn: FactTradePartner.Year
+	toColumn: DimYear.Year
+
+relationship d9bbd661-a99c-52b5-8e3a-4ca5f11a1b47
+	fromColumn: FactTradeHS.Year
+	toColumn: DimYear.Year
+
+relationship e1464673-8cc6-55a4-b1f0-ff355e424571
+	fromColumn: FactCPI.Date
+	toColumn: DimDate.Date
+
+relationship 9a190d01-10a3-54d8-87a8-cbeb1b69fd2c
+	fromColumn: DimDate.Year
+	toColumn: DimYear.Year
+
+relationship 37e3c6e0-b8ae-52e3-8c0f-7683c3fb3f98
+	fromColumn: FactCensus.MunicipalityKey
+	toColumn: DimMunicipality.MunicipalityKey
+
+relationship ab86c08e-7c68-52cc-86a6-0d59df3dc8fe
+	fromColumn: FactPopulation.MunicipalityKey
+	toColumn: DimMunicipality.MunicipalityKey
+
+relationship 8256f1e6-1be3-56c6-bb50-2a657ab651d8
+	fromColumn: FactCensus.Gender
+	toColumn: DimGender.Gender
+
+relationship 918ddba3-dbba-54d5-9b83-1ab10d70257e
+	fromColumn: FactLabour.Gender
+	toColumn: DimGender.Gender
+
+relationship 1d5b2d13-9d92-5c0f-8584-9ab8bc41f69c
+	fromColumn: FactUnemploymentAge.Gender
+	toColumn: DimGender.Gender
+
+relationship 7a9fdd4d-42e0-51eb-b015-53b3203fd90f
+	fromColumn: FactEmployment.Gender
+	toColumn: DimGender.Gender
+
+relationship 2da969b3-3e60-5617-bc59-cc7163a1cf3f
+	fromColumn: FactCensus.AgeGroup
+	toColumn: DimAgeGroup.AgeGroup
+
+relationship 6a04afc0-3cec-5c53-b40a-b26910ef1d37
+	fromColumn: FactEmployment.ActivityCode
+	toColumn: DimActivity.ActivityCode
+
+relationship 15530c1b-f68d-5c97-bdca-2f73beb0a13c
+	fromColumn: FactGVA.ActivityCode
+	toColumn: DimActivity.ActivityCode
+
+relationship d249931c-f1c8-59a2-9e3e-c0482c672d35
+	fromColumn: FactTradePartner.PartnerKey
+	toColumn: DimPartner.PartnerKey
+
+relationship 1eae578b-5850-515b-aed1-3394b497d31e
+	fromColumn: FactTradeHS.HSSection
+	toColumn: DimHSSection.HSSection
+
+relationship 1338dbcc-ccb8-5d0a-98d9-ec8284a95707
+	fromColumn: FactCPIGroup.COICOPCode
+	toColumn: DimCOICOP.COICOPCode

@@ -1,0 +1,7 @@
+﻿CountryKey,Country,ISO2,Capital,Currency,EUStatus,AreaKm2,IsKosovo,Color,SortOrder
+XKX,Kosovo,XK,Prishtinë,EUR,Potential candidate,10913,1,#257DE0,1
+ALB,Albania,AL,Tirana,ALL,Candidate (negotiating),28812,0,#F47230,2
+SRB,Serbia,RS,Belgrade,RSD,Candidate (negotiating),77609,0,#00B894,3
+MKD,North Macedonia,MK,Skopje,MKD,Candidate (negotiating),24978,0,#F2A600,4
+MNE,Montenegro,ME,Podgorica,EUR,Candidate (negotiating),13894,0,#EE7FAC,5
+BIH,Bosnia and Herzegovina,BA,Sarajevo,BAM,Candidate,51460,0,#008A17,6

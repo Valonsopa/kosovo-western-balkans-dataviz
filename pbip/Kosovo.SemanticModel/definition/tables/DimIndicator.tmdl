@@ -1,0 +1,77 @@
+table DimIndicator
+	lineageTag: 16696b60-727e-5142-a601-81db0a021264
+
+	column IndicatorKey
+		dataType: string
+		lineageTag: 6b2a5165-8847-5d26-9e13-ebc25d2e8107
+		summarizeBy: none
+		sourceColumn: IndicatorKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Indicator
+		dataType: string
+		lineageTag: d65923ee-ebec-5a27-b7f1-3be3cbb50c38
+		summarizeBy: none
+		sourceColumn: Indicator
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: e77531eb-911c-54eb-be8d-1540ba229d14
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unit
+		dataType: string
+		lineageTag: e63321f5-e36e-585f-8005-6264169daec0
+		summarizeBy: none
+		sourceColumn: Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Format
+		dataType: string
+		lineageTag: bd2b96b5-e82f-50bb-9631-b3261d11f2d0
+		summarizeBy: none
+		sourceColumn: Format
+
+		annotation SummarizationSetBy = Automatic
+
+	column HigherIsBetter
+		dataType: string
+		lineageTag: 72f6ab2f-c655-5503-8396-f6780b713d1b
+		summarizeBy: none
+		sourceColumn: HigherIsBetter
+
+		annotation SummarizationSetBy = Automatic
+
+	column WB_Code
+		dataType: string
+		lineageTag: 55f6d7bd-621d-5ba4-a641-da7a110c003b
+		summarizeBy: none
+		sourceColumn: WB_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Definition
+		dataType: string
+		lineageTag: 96fc67bc-eaaf-569d-8465-6d0dc5191860
+		summarizeBy: none
+		sourceColumn: Definition
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimIndicator = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimIndicator"),
+				    Typed = Table.TransformColumnTypes(Source, {{"IndicatorKey", type text}, {"Indicator", type text}, {"Category", type text}, {"Unit", type text}, {"Format", type text}, {"HigherIsBetter", type text}, {"WB_Code", type text}, {"Definition", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

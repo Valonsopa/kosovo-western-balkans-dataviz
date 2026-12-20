@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "lab_10",
+  "position": {
+    "x": 652,
+    "y": 192,
+    "z": 10000,
+    "width": 608,
+    "height": 250,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactUnemploymentAge"
+                    }
+                  },
+                  "Property": "AgeGroupLFS"
+                }
+              },
+              "queryRef": "FactUnemploymentAge.AgeGroupLFS",
+              "nativeQueryRef": "AgeGroupLFS"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Unemployment Rate by Age (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Unemployment Rate by Age (Sel)",
+              "nativeQueryRef": "Unemployment Rate by Age (Sel)",
+              "displayName": "Unemployment rate"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FactUnemploymentAge"
+                  }
+                },
+                "Property": "AgeGroupLFS"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Unemployment rate by age group (selected year)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

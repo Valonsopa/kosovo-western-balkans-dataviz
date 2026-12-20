@@ -1,0 +1,40 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder", "fnLoadCsv", "DimActivity", "DimAgeGroup", "DimCOICOP", "DimCountry", "DimDate", "DimGender", "DimHSSection", "DimIndicator", "DimMunicipality", "DimPartner", "DimYear", "FactCensus", "FactCPI", "FactCPIGroup", "FactEmployment", "FactGDP", "FactGVA", "FactIndicator", "FactLabour", "FactPopulation", "FactTradeHS", "FactTradePartner", "FactUnemploymentAge", "FactWages", "Year Selector", "_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DimActivity
+ref table DimAgeGroup
+ref table DimCOICOP
+ref table DimCountry
+ref table DimDate
+ref table DimGender
+ref table DimHSSection
+ref table DimIndicator
+ref table DimMunicipality
+ref table DimPartner
+ref table DimYear
+ref table FactCensus
+ref table FactCPI
+ref table FactCPIGroup
+ref table FactEmployment
+ref table FactGDP
+ref table FactGVA
+ref table FactIndicator
+ref table FactLabour
+ref table FactPopulation
+ref table FactTradeHS
+ref table FactTradePartner
+ref table FactUnemploymentAge
+ref table FactWages
+ref table 'Year Selector'
+ref table _Measures

@@ -1,0 +1,67 @@
+table DimDate
+	lineageTag: 5faa5f74-084a-5ea1-9917-00180103b945
+
+	column Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ad6611bc-3a16-5152-8dc2-382a62cd6e11
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 560d9f2a-1240-5d55-a575-eda4f9e32885
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthNo
+		dataType: int64
+		formatString: 0
+		lineageTag: bdfb40ef-2fa5-56a4-af8f-9b5d86a92ef9
+		summarizeBy: none
+		sourceColumn: MonthNo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 495f8b9f-f230-5adc-9c37-1fc3c841101a
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: MonthNo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: bc1c5d7a-283a-516b-b4b8-862bd53c050f
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearMonth
+		dataType: string
+		lineageTag: ba5b0242-50b1-5040-8947-edb85d84d53f
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimDate"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Year", Int64.Type}, {"MonthNo", Int64.Type}, {"Month", type text}, {"Quarter", type text}, {"YearMonth", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

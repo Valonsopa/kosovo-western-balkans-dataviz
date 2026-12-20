@@ -1,0 +1,40 @@
+table DimAgeGroup
+	lineageTag: 4b927ec7-6f1f-5199-9248-add3b6a43248
+
+	column AgeGroup
+		dataType: string
+		lineageTag: 8ca1daaf-9669-52a2-975e-3fcd6df99e26
+		summarizeBy: none
+		sourceColumn: AgeGroup
+		sortByColumn: SortOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 2dcda324-9383-5803-8120-dd4046c99476
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column BroadAgeGroup
+		dataType: string
+		lineageTag: aae6c171-5ef6-5c29-b6b3-576f06c7bcb6
+		summarizeBy: none
+		sourceColumn: BroadAgeGroup
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimAgeGroup = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimAgeGroup"),
+				    Typed = Table.TransformColumnTypes(Source, {{"AgeGroup", type text}, {"SortOrder", Int64.Type}, {"BroadAgeGroup", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

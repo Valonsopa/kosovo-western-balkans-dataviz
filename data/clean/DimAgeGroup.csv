@@ -1,0 +1,19 @@
+﻿AgeGroup,SortOrder,BroadAgeGroup
+0-4,1,0-14 Children
+5-9,2,0-14 Children
+10-14,3,0-14 Children
+15-19,4,15-64 Working age
+20-24,5,15-64 Working age
+25-29,6,15-64 Working age
+30-34,7,15-64 Working age
+35-39,8,15-64 Working age
+40-44,9,15-64 Working age
+45-49,10,15-64 Working age
+50-54,11,15-64 Working age
+55-59,12,15-64 Working age
+60-64,13,15-64 Working age
+65-69,14,65+ Elderly
+70-74,15,65+ Elderly
+75-79,16,65+ Elderly
+80-84,17,65+ Elderly
+85+,18,65+ Elderly

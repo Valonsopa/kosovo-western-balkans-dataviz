@@ -1,0 +1,101 @@
+table DimCountry
+	lineageTag: a50b984e-c809-595b-ba6d-8c74aa378cdf
+
+	column CountryKey
+		dataType: string
+		lineageTag: fa006b18-31dc-53c4-953c-1f242cff65cb
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: f545efae-8379-578c-b4e5-01bdb44bd24f
+		summarizeBy: none
+		sourceColumn: Country
+		sortByColumn: SortOrder
+		dataCategory: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column ISO2
+		dataType: string
+		lineageTag: 28b27102-1cf8-5780-ad90-4015aca25200
+		summarizeBy: none
+		sourceColumn: ISO2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Capital
+		dataType: string
+		lineageTag: b435977f-a02d-5d83-b37e-c79ad0c1d759
+		summarizeBy: none
+		sourceColumn: Capital
+
+		annotation SummarizationSetBy = Automatic
+
+	column Currency
+		dataType: string
+		lineageTag: 6a1b7c70-0584-5e8f-bcbe-b17cf17b4601
+		summarizeBy: none
+		sourceColumn: Currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column EUStatus
+		dataType: string
+		lineageTag: 70ebcf32-8210-57f0-b426-428c15b646fe
+		summarizeBy: none
+		sourceColumn: EUStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column AreaKm2
+		dataType: int64
+		formatString: #,0
+		lineageTag: 84400640-ce79-55ba-b7f2-f992af3bb89c
+		summarizeBy: none
+		sourceColumn: AreaKm2
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsKosovo
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 9d6e2282-3fc4-5a09-834f-d671dec017dc
+		summarizeBy: none
+		sourceColumn: IsKosovo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Color
+		dataType: string
+		isHidden
+		lineageTag: cfe6b258-ab11-5e86-a696-3b2f5c0562ed
+		summarizeBy: none
+		sourceColumn: Color
+
+		annotation SummarizationSetBy = Automatic
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 5193d6a9-6fe1-5c7e-93df-520e438b8f9a
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCountry = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimCountry"),
+				    Typed = Table.TransformColumnTypes(Source, {{"CountryKey", type text}, {"Country", type text}, {"ISO2", type text}, {"Capital", type text}, {"Currency", type text}, {"EUStatus", type text}, {"AreaKm2", Int64.Type}, {"IsKosovo", Int64.Type}, {"Color", type text}, {"SortOrder", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

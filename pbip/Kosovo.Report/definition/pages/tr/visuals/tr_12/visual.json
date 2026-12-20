@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "tr_12",
+  "position": {
+    "x": 646,
+    "y": 454,
+    "z": 12000,
+    "width": 614,
+    "height": 254,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimPartner"
+                    }
+                  },
+                  "Property": "PartnerCountry"
+                }
+              },
+              "queryRef": "DimPartner.PartnerCountry",
+              "nativeQueryRef": "PartnerCountry"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Top 12 Export Partners (€ m)"
+                }
+              },
+              "queryRef": "_Measures.Top 12 Export Partners (€ m)",
+              "nativeQueryRef": "Top 12 Export Partners (€ m)",
+              "displayName": "Exports (€ m)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Top 12 Export Partners (€ m)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top 12 export partners (selected year)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

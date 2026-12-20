@@ -1,0 +1,45 @@
+table DimActivity
+	lineageTag: 92a37d06-47cc-5762-98ab-1f4a83114a3e
+
+	column ActivityCode
+		dataType: string
+		lineageTag: d90ee83c-5d14-5893-8534-edb1bd4a233d
+		summarizeBy: none
+		sourceColumn: ActivityCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Activity
+		dataType: string
+		lineageTag: 824803a2-cbd7-5f58-9efd-91a7a909af0a
+		summarizeBy: none
+		sourceColumn: Activity
+
+		annotation SummarizationSetBy = Automatic
+
+	column ActivityShort
+		dataType: string
+		lineageTag: 892b51a1-a50c-54c1-a21b-94c94aac977b
+		summarizeBy: none
+		sourceColumn: ActivityShort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sector
+		dataType: string
+		lineageTag: 885d56e5-9bae-56c1-bb20-3f5d3915ca53
+		summarizeBy: none
+		sourceColumn: Sector
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimActivity = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimActivity"),
+				    Typed = Table.TransformColumnTypes(Source, {{"ActivityCode", type text}, {"Activity", type text}, {"ActivityShort", type text}, {"Sector", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

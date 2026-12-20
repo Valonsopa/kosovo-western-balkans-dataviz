@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "tr_10",
+  "position": {
+    "x": 864,
+    "y": 192,
+    "z": 10000,
+    "width": 396,
+    "height": 250,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "treemap",
+    "query": {
+      "queryState": {
+        "Group": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimHSSection"
+                    }
+                  },
+                  "Property": "HSSectionName"
+                }
+              },
+              "queryRef": "DimHSSection.HSSectionName",
+              "nativeQueryRef": "HSSectionName"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Imports by HS (€ m) (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Imports by HS (€ m) (Sel)",
+              "nativeQueryRef": "Imports by HS (€ m) (Sel)",
+              "displayName": "Imports (€ m)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Imports by product group (HS)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

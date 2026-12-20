@@ -1,0 +1,108 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "lab_12",
+  "position": {
+    "x": 652,
+    "y": 454,
+    "z": 12000,
+    "width": 608,
+    "height": 254,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimYear"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "DimYear.Year",
+              "nativeQueryRef": "Year"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Public Net Wage €"
+                }
+              },
+              "queryRef": "_Measures.Public Net Wage €",
+              "nativeQueryRef": "Public Net Wage €",
+              "displayName": "Public sector"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Private Net Wage €"
+                }
+              },
+              "queryRef": "_Measures.Private Net Wage €",
+              "nativeQueryRef": "Private Net Wage €",
+              "displayName": "Private sector"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Net Wage €"
+                }
+              },
+              "queryRef": "_Measures.Avg Net Wage €",
+              "nativeQueryRef": "Avg Net Wage €",
+              "displayName": "All sectors"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Average monthly net wage: public vs. private sector (€)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+table 'Year Selector'
+	lineageTag: 82c9a733-0b00-5320-94d2-43c301d10b68
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: f11549fe-76c7-5b53-ab10-443c82fbe17e
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Year Selector' = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimYear"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}}, "en-US"),
+				    Years = Table.SelectRows(Table.SelectColumns(Typed, {"Year"}), each [Year] >= 2010 and [Year] <= 2025)
+				in
+				    Years
+
+	annotation PBI_ResultType = Table

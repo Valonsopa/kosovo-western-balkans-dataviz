@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "cmp_07",
+  "position": {
+    "x": 20,
+    "y": 434,
+    "z": 7000,
+    "width": 620,
+    "height": 274,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCountry"
+                    }
+                  },
+                  "Property": "Country"
+                }
+              },
+              "queryRef": "DimCountry.Country",
+              "nativeQueryRef": "Country"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "GDP per capita PPP $ (Sel)"
+                }
+              },
+              "queryRef": "_Measures.GDP per capita PPP $ (Sel)",
+              "nativeQueryRef": "GDP per capita PPP $ (Sel)",
+              "displayName": "GDP per capita, PPP ($)"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Unemployment % (WB) (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Unemployment % (WB) (Sel)",
+              "nativeQueryRef": "Unemployment % (WB) (Sel)",
+              "displayName": "Unemployment %"
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Population (WB) (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Population (WB) (Sel)",
+              "nativeQueryRef": "Population (WB) (Sel)",
+              "displayName": "Population"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Prosperity vs. unemployment (bubble = population)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

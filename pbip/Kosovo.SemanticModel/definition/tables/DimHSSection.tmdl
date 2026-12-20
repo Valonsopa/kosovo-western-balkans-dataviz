@@ -1,0 +1,29 @@
+table DimHSSection
+	lineageTag: 88fd9b27-3be4-55d5-962c-9fa8ca899688
+
+	column HSSection
+		dataType: string
+		lineageTag: 4b189a5f-b8eb-5b7f-a993-4aed801133ef
+		summarizeBy: none
+		sourceColumn: HSSection
+
+		annotation SummarizationSetBy = Automatic
+
+	column HSSectionName
+		dataType: string
+		lineageTag: fe00d145-758c-5504-b837-483dc0756267
+		summarizeBy: none
+		sourceColumn: HSSectionName
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimHSSection = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimHSSection"),
+				    Typed = Table.TransformColumnTypes(Source, {{"HSSection", type text}, {"HSSectionName", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

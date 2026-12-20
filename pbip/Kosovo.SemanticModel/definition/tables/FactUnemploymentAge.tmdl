@@ -1,0 +1,58 @@
+table FactUnemploymentAge
+	lineageTag: c9946288-de79-54a9-920d-2c55fd3e183b
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 7cfe9a76-ef11-5a4a-bebf-4a1d04148696
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		isHidden
+		lineageTag: e7cc2cf7-0880-5aef-b9e5-48ca2d273b40
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column AgeGroupLFS
+		dataType: string
+		lineageTag: 861e3b04-5e33-5469-a27a-fb989b02b43e
+		summarizeBy: none
+		sourceColumn: AgeGroupLFS
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unemployed000
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: e4e03747-90e8-5a40-9136-83a1845a431e
+		summarizeBy: none
+		sourceColumn: Unemployed000
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnemploymentRate
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 61a1bfcf-7c3f-55f0-bc4f-ca80241764c7
+		summarizeBy: none
+		sourceColumn: UnemploymentRate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactUnemploymentAge = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactUnemploymentAge"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"Gender", type text}, {"AgeGroupLFS", type text}, {"Unemployed000", type number}, {"UnemploymentRate", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

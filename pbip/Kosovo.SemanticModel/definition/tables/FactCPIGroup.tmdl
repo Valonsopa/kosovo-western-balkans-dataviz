@@ -1,0 +1,41 @@
+table FactCPIGroup
+	lineageTag: 94caea3b-8371-5845-b347-80eff578fbfc
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 7867c2b3-cfdd-5bdd-a770-ebed7ea50751
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column COICOPCode
+		dataType: string
+		isHidden
+		lineageTag: 4798a019-90b5-5cbe-97e1-dfd3a82cc521
+		summarizeBy: none
+		sourceColumn: COICOPCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnnualChangePct
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 2e897831-e7d2-57e8-9a3a-fb6c58cb33ed
+		summarizeBy: none
+		sourceColumn: AnnualChangePct
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactCPIGroup = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactCPIGroup"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"COICOPCode", type text}, {"AnnualChangePct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

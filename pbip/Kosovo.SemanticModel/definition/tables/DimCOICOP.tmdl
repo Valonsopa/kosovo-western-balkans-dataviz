@@ -1,0 +1,29 @@
+table DimCOICOP
+	lineageTag: 54c05e5d-9fd2-5015-b9ab-96fc319fc15b
+
+	column COICOPCode
+		dataType: string
+		lineageTag: 5da597e6-8c50-56f9-95d1-056307d1ad47
+		summarizeBy: none
+		sourceColumn: COICOPCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column COICOPGroup
+		dataType: string
+		lineageTag: 9117e6cf-c2d3-5678-b019-dca2c11a5f45
+		summarizeBy: none
+		sourceColumn: COICOPGroup
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCOICOP = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimCOICOP"),
+				    Typed = Table.TransformColumnTypes(Source, {{"COICOPCode", type text}, {"COICOPGroup", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

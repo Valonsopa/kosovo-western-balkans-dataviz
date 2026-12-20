@@ -1,0 +1,74 @@
+table DimMunicipality
+	lineageTag: 05dd5edb-ac5a-596c-a064-7d81337253ac
+
+	column MunicipalityKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 18ac80c5-7aa2-5103-8b16-7f2f40ea1458
+		summarizeBy: none
+		sourceColumn: MunicipalityKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Municipality
+		dataType: string
+		lineageTag: 759e9e2f-ffac-5efc-bd9f-657182daccba
+		summarizeBy: none
+		sourceColumn: Municipality
+		dataCategory: Place
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 587c67a0-884f-537d-a485-c3854a1e47d6
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column AreaKm2
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 971d31a3-dbd2-51a5-bdd9-6a1b1d4e4a13
+		summarizeBy: none
+		sourceColumn: AreaKm2
+
+		annotation SummarizationSetBy = Automatic
+
+	column GeoName
+		dataType: string
+		lineageTag: bb3af208-77d1-5b79-a646-652baa451d4f
+		summarizeBy: none
+		sourceColumn: GeoName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Longitude
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 333d9740-f976-5bb0-a3d6-fda2fef38144
+		summarizeBy: none
+		sourceColumn: Longitude
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 9544c424-116f-533d-a5f5-33d4dc707bb4
+		summarizeBy: none
+		sourceColumn: Latitude
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimMunicipality = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimMunicipality"),
+				    Typed = Table.TransformColumnTypes(Source, {{"MunicipalityKey", Int64.Type}, {"Municipality", type text}, {"Region", type text}, {"AreaKm2", type number}, {"GeoName", type text}, {"Longitude", type number}, {"Latitude", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

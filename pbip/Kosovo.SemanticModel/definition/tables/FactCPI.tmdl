@@ -1,0 +1,52 @@
+table FactCPI
+	lineageTag: a2d91549-7663-5c63-8d1a-9b64ec8d73c8
+
+	column Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		lineageTag: eaba57a2-7eda-5e5b-a5b5-52ad91d3056d
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Index2015
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: f775d32d-f396-58de-b952-4bc09b54d022
+		summarizeBy: none
+		sourceColumn: Index2015
+
+		annotation SummarizationSetBy = Automatic
+
+	column MoMChange
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 28726b61-50fc-5d01-b202-fdb0189e6925
+		summarizeBy: none
+		sourceColumn: MoMChange
+
+		annotation SummarizationSetBy = Automatic
+
+	column YoYChange
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: ef381c76-e328-555a-bff7-cfb7d4319a98
+		summarizeBy: none
+		sourceColumn: YoYChange
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactCPI = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactCPI"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Index2015", type number}, {"MoMChange", type number}, {"YoYChange", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,49 @@
+table FactWages
+	lineageTag: 0f65e1d1-b673-5666-b798-c7b012c5b064
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f941b386-653a-5548-a56c-09fbf81eef84
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sector
+		dataType: string
+		lineageTag: 3ef42044-315e-58f8-a736-bdc3d367385b
+		summarizeBy: none
+		sourceColumn: Sector
+
+		annotation SummarizationSetBy = Automatic
+
+	column GrossWageEUR
+		dataType: int64
+		formatString: #,0
+		lineageTag: 9c9aacca-27c9-5684-9c40-7fb89e02b1ca
+		summarizeBy: none
+		sourceColumn: GrossWageEUR
+
+		annotation SummarizationSetBy = Automatic
+
+	column NetWageEUR
+		dataType: int64
+		formatString: #,0
+		lineageTag: e87b2dab-5038-5173-b281-ebffcc13f3dd
+		summarizeBy: none
+		sourceColumn: NetWageEUR
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactWages = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactWages"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"Sector", type text}, {"GrossWageEUR", Int64.Type}, {"NetWageEUR", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

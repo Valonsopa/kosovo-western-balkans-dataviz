@@ -1,0 +1,120 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "eco_09",
+  "position": {
+    "x": 652,
+    "y": 192,
+    "z": 9000,
+    "width": 608,
+    "height": 250,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Household consumption (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Household consumption (Sel)",
+              "nativeQueryRef": "Household consumption (Sel)",
+              "displayName": "Household consumption"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Government consumption (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Government consumption (Sel)",
+              "nativeQueryRef": "Government consumption (Sel)",
+              "displayName": "Government consumption"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Investment GFCF (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Investment GFCF (Sel)",
+              "nativeQueryRef": "Investment GFCF (Sel)",
+              "displayName": "Investment (GFCF)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Exports G&S (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Exports G&S (Sel)",
+              "nativeQueryRef": "Exports G&S (Sel)",
+              "displayName": "Exports of goods & services"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Imports G&S (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Imports G&S (Sel)",
+              "nativeQueryRef": "Imports G&S (Sel)",
+              "displayName": "Imports of goods & services"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'GDP by expenditure, € million (selected year)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

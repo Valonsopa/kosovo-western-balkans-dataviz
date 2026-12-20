@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "tr_09",
+  "position": {
+    "x": 552,
+    "y": 192,
+    "z": 9000,
+    "width": 300,
+    "height": 250,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimPartner"
+                    }
+                  },
+                  "Property": "Region"
+                }
+              },
+              "queryRef": "DimPartner.Region",
+              "nativeQueryRef": "Region"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Imports (€ m) (Sel)"
+                }
+              },
+              "queryRef": "_Measures.Imports (€ m) (Sel)",
+              "nativeQueryRef": "Imports (€ m) (Sel)",
+              "displayName": "Imports (€ m)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Imports by world region'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

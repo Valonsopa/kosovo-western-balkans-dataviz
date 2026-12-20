@@ -1,0 +1,10 @@
+node_modules/
+web/dist/
+__pycache__/
+
+# Power BI local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# tools
+.claude/
+.venv/

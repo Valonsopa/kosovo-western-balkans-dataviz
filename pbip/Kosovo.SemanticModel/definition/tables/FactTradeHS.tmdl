@@ -1,0 +1,50 @@
+table FactTradeHS
+	lineageTag: bda99218-4859-5091-b9cc-524d27ad2c2f
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: a6277581-992f-5b62-9450-f8f42d003b09
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column HSSection
+		dataType: string
+		isHidden
+		lineageTag: 8fcebdaf-850c-58e3-9034-73fbf09b8204
+		summarizeBy: none
+		sourceColumn: HSSection
+
+		annotation SummarizationSetBy = Automatic
+
+	column ExportsEURm
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: a4c76383-575f-5b52-a434-b6ebb7cb7a61
+		summarizeBy: none
+		sourceColumn: ExportsEURm
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportsEURm
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 6b5aa46e-934d-5d5d-99a8-1edc33f305da
+		summarizeBy: none
+		sourceColumn: ImportsEURm
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactTradeHS = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactTradeHS"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"HSSection", type text}, {"ExportsEURm", type number}, {"ImportsEURm", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

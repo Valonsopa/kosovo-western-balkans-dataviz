@@ -1,0 +1,59 @@
+table FactIndicator
+	lineageTag: f1a3b2c9-1d4d-5ce8-a5d8-6d1894f7e608
+
+	column CountryKey
+		dataType: string
+		isHidden
+		lineageTag: 8608b93a-5b3c-5f86-9375-e26a41d66559
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 37d455e4-b659-5eb3-b1ff-ab977d6369ec
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column IndicatorKey
+		dataType: string
+		isHidden
+		lineageTag: 5ab0b357-ed12-563d-a44a-f4af7caf63d2
+		summarizeBy: none
+		sourceColumn: IndicatorKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: ab8968b3-ea33-5168-8df2-4f73b48bf079
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	column ValueSource
+		dataType: string
+		isHidden
+		lineageTag: 5bf94564-6923-5901-9d04-9176456c6936
+		summarizeBy: none
+		sourceColumn: ValueSource
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactIndicator = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactIndicator"),
+				    Typed = Table.TransformColumnTypes(Source, {{"CountryKey", type text}, {"Year", Int64.Type}, {"IndicatorKey", type text}, {"Value", type number}, {"ValueSource", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

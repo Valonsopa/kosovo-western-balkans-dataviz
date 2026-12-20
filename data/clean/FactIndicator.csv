@@ -1,0 +1,2445 @@
+﻿CountryKey,Year,IndicatorKey,Value,ValueSource
+ALB,2010,population,2913021,World Bank
+ALB,2011,population,2905195,World Bank
+ALB,2012,population,2860708,World Bank
+ALB,2013,population,2816902,World Bank
+ALB,2014,population,2773767,World Bank
+ALB,2015,population,2731293,World Bank
+ALB,2016,population,2689469,World Bank
+ALB,2017,population,2648285,World Bank
+ALB,2018,population,2607733,World Bank
+ALB,2019,population,2567801,World Bank
+ALB,2020,population,2528480,World Bank
+ALB,2021,population,2489762,World Bank
+ALB,2022,population,2451636,World Bank
+ALB,2023,population,2411658,World Bank
+ALB,2024,population,2377128,World Bank
+ALB,2025,population,2349622,World Bank
+BIH,2010,population,3811472,World Bank
+BIH,2011,population,3741798,World Bank
+BIH,2012,population,3670113,World Bank
+BIH,2013,population,3610859,World Bank
+BIH,2014,population,3564829,World Bank
+BIH,2015,population,3518541,World Bank
+BIH,2016,population,3473003,World Bank
+BIH,2017,population,3428682,World Bank
+BIH,2018,population,3387000,World Bank
+BIH,2019,population,3345533,World Bank
+BIH,2020,population,3299349,World Bank
+BIH,2021,population,3244907,World Bank
+BIH,2022,population,3204802,World Bank
+BIH,2023,population,3185073,World Bank
+BIH,2024,population,3164253,World Bank
+BIH,2025,population,3140095,World Bank
+MKD,2010,population,1946298,World Bank
+MKD,2011,population,1937398,World Bank
+MKD,2012,population,1929821,World Bank
+MKD,2013,population,1922716,World Bank
+MKD,2014,population,1917557,World Bank
+MKD,2015,population,1912430,World Bank
+MKD,2016,population,1906313,World Bank
+MKD,2017,population,1898657,World Bank
+MKD,2018,population,1889051,World Bank
+MKD,2019,population,1876262,World Bank
+MKD,2020,population,1856124,World Bank
+MKD,2021,population,1837114,World Bank
+MKD,2022,population,1831712,World Bank
+MKD,2023,population,1827816,World Bank
+MKD,2024,population,1824359,World Bank
+MKD,2025,population,1820509,World Bank
+MNE,2010,population,619428,World Bank
+MNE,2011,population,620345,World Bank
+MNE,2012,population,621418,World Bank
+MNE,2013,population,622587,World Bank
+MNE,2014,population,623744,World Bank
+MNE,2015,population,624651,World Bank
+MNE,2016,population,625353,World Bank
+MNE,2017,population,625982,World Bank
+MNE,2018,population,626438,World Bank
+MNE,2019,population,626753,World Bank
+MNE,2020,population,626590,World Bank
+MNE,2021,population,625053,World Bank
+MNE,2022,population,623591,World Bank
+MNE,2023,population,623529,World Bank
+MNE,2024,population,623525,World Bank
+MNE,2025,population,623115,World Bank
+SRB,2010,population,7291436,World Bank
+SRB,2011,population,7236519,World Bank
+SRB,2012,population,7201497,World Bank
+SRB,2013,population,7166553,World Bank
+SRB,2014,population,7131787,World Bank
+SRB,2015,population,7095383,World Bank
+SRB,2016,population,7058322,World Bank
+SRB,2017,population,7020858,World Bank
+SRB,2018,population,6982604,World Bank
+SRB,2019,population,6945235,World Bank
+SRB,2020,population,6899126,World Bank
+SRB,2021,population,6834326,World Bank
+SRB,2022,population,6664449,World Bank
+SRB,2023,population,6623183,World Bank
+SRB,2024,population,6586476,World Bank
+SRB,2025,population,6549901,World Bank
+XKX,2010,population,1788743,World Bank
+XKX,2011,population,1791949,World Bank
+XKX,2012,population,1807126,World Bank
+XKX,2013,population,1818119,World Bank
+XKX,2014,population,1812788,World Bank
+XKX,2015,population,1788274,World Bank
+XKX,2016,population,1777568,World Bank
+XKX,2017,population,1791019,World Bank
+XKX,2018,population,1797086,World Bank
+XKX,2019,population,1788891,World Bank
+XKX,2020,population,1790151,World Bank
+XKX,2021,population,1786079,World Bank
+XKX,2022,population,1768096,World Bank
+XKX,2023,population,1682668,World Bank
+XKX,2024,population,1594353,World Bank
+XKX,2025,population,1583956,World Bank
+ALB,2010,pop_growth,-0.4965,World Bank
+ALB,2011,pop_growth,-0.269,World Bank
+ALB,2012,pop_growth,-1.5431,World Bank
+ALB,2013,pop_growth,-1.5431,World Bank
+ALB,2014,pop_growth,-1.5431,World Bank
+ALB,2015,pop_growth,-1.5431,World Bank
+ALB,2016,pop_growth,-1.5431,World Bank
+ALB,2017,pop_growth,-1.5432,World Bank
+ALB,2018,pop_growth,-1.5431,World Bank
+ALB,2019,pop_growth,-1.5431,World Bank
+ALB,2020,pop_growth,-1.5432,World Bank
+ALB,2021,pop_growth,-1.5431,World Bank
+ALB,2022,pop_growth,-1.5432,World Bank
+ALB,2023,pop_growth,-1.6441,World Bank
+ALB,2024,pop_growth,-1.4421,World Bank
+ALB,2025,pop_growth,-1.1639,World Bank
+BIH,2010,pop_growth,-1.7767,World Bank
+BIH,2011,pop_growth,-1.8449,World Bank
+BIH,2012,pop_growth,-1.9344,World Bank
+BIH,2013,pop_growth,-1.6277,World Bank
+BIH,2014,pop_growth,-1.283,World Bank
+BIH,2015,pop_growth,-1.307,World Bank
+BIH,2016,pop_growth,-1.3027,World Bank
+BIH,2017,pop_growth,-1.2844,World Bank
+BIH,2018,pop_growth,-1.2231,World Bank
+BIH,2019,pop_growth,-1.2319,World Bank
+BIH,2020,pop_growth,-1.3901,World Bank
+BIH,2021,pop_growth,-1.6638,World Bank
+BIH,2022,pop_growth,-1.2436,World Bank
+BIH,2023,pop_growth,-0.6175,World Bank
+BIH,2024,pop_growth,-0.6558,World Bank
+BIH,2025,pop_growth,-0.7664,World Bank
+MKD,2010,pop_growth,-0.6394,World Bank
+MKD,2011,pop_growth,-0.4583,World Bank
+MKD,2012,pop_growth,-0.3919,World Bank
+MKD,2013,pop_growth,-0.3688,World Bank
+MKD,2014,pop_growth,-0.2687,World Bank
+MKD,2015,pop_growth,-0.2677,World Bank
+MKD,2016,pop_growth,-0.3204,World Bank
+MKD,2017,pop_growth,-0.4024,World Bank
+MKD,2018,pop_growth,-0.5072,World Bank
+MKD,2019,pop_growth,-0.6793,World Bank
+MKD,2020,pop_growth,-1.0791,World Bank
+MKD,2021,pop_growth,-1.0295,World Bank
+MKD,2022,pop_growth,-0.2945,World Bank
+MKD,2023,pop_growth,-0.2129,World Bank
+MKD,2024,pop_growth,-0.1893,World Bank
+MKD,2025,pop_growth,-0.2113,World Bank
+MNE,2010,pop_growth,0.1832,World Bank
+MNE,2011,pop_growth,0.1479,World Bank
+MNE,2012,pop_growth,0.1728,World Bank
+MNE,2013,pop_growth,0.1879,World Bank
+MNE,2014,pop_growth,0.1857,World Bank
+MNE,2015,pop_growth,0.1453,World Bank
+MNE,2016,pop_growth,0.1123,World Bank
+MNE,2017,pop_growth,0.1005,World Bank
+MNE,2018,pop_growth,0.0728,World Bank
+MNE,2019,pop_growth,0.0503,World Bank
+MNE,2020,pop_growth,-0.026,World Bank
+MNE,2021,pop_growth,-0.2456,World Bank
+MNE,2022,pop_growth,-0.2342,World Bank
+MNE,2023,pop_growth,-0.0099,World Bank
+MNE,2024,pop_growth,-0.0006,World Bank
+MNE,2025,pop_growth,-0.0658,World Bank
+SRB,2010,pop_growth,-0.402,World Bank
+SRB,2011,pop_growth,-0.756,World Bank
+SRB,2012,pop_growth,-0.4851,World Bank
+SRB,2013,pop_growth,-0.4864,World Bank
+SRB,2014,pop_growth,-0.4863,World Bank
+SRB,2015,pop_growth,-0.5118,World Bank
+SRB,2016,pop_growth,-0.5237,World Bank
+SRB,2017,pop_growth,-0.5322,World Bank
+SRB,2018,pop_growth,-0.5464,World Bank
+SRB,2019,pop_growth,-0.5366,World Bank
+SRB,2020,pop_growth,-0.6661,World Bank
+SRB,2021,pop_growth,-0.9437,World Bank
+SRB,2022,pop_growth,-2.5171,World Bank
+SRB,2023,pop_growth,-0.6211,World Bank
+SRB,2024,pop_growth,-0.5558,World Bank
+SRB,2025,pop_growth,-0.5569,World Bank
+XKX,2010,pop_growth,-0.3314,World Bank
+XKX,2011,pop_growth,0.1791,World Bank
+XKX,2012,pop_growth,0.8434,World Bank
+XKX,2013,pop_growth,0.6065,World Bank
+XKX,2014,pop_growth,-0.2936,World Bank
+XKX,2015,pop_growth,-1.3615,World Bank
+XKX,2016,pop_growth,-0.6005,World Bank
+XKX,2017,pop_growth,0.7539,World Bank
+XKX,2018,pop_growth,0.3382,World Bank
+XKX,2019,pop_growth,-0.4571,World Bank
+XKX,2020,pop_growth,0.0704,World Bank
+XKX,2021,pop_growth,-0.2277,World Bank
+XKX,2022,pop_growth,-1.0119,World Bank
+XKX,2023,pop_growth,-4.9523,World Bank
+XKX,2024,pop_growth,-5.3913,World Bank
+XKX,2025,pop_growth,-0.6542,World Bank
+ALB,2010,life_expectancy,78.414,World Bank
+ALB,2011,life_expectancy,78.303,World Bank
+ALB,2012,life_expectancy,78.084,World Bank
+ALB,2013,life_expectancy,77.995,World Bank
+ALB,2014,life_expectancy,78.029,World Bank
+ALB,2015,life_expectancy,78.358,World Bank
+ALB,2016,life_expectancy,78.643,World Bank
+ALB,2017,life_expectancy,78.9,World Bank
+ALB,2018,life_expectancy,79.238,World Bank
+ALB,2019,life_expectancy,79.467,World Bank
+ALB,2020,life_expectancy,77.824,World Bank
+ALB,2021,life_expectancy,76.844,World Bank
+ALB,2022,life_expectancy,78.769,World Bank
+ALB,2023,life_expectancy,79.602,World Bank
+ALB,2024,life_expectancy,79.776,World Bank
+BIH,2010,life_expectancy,76.827,World Bank
+BIH,2011,life_expectancy,76.963,World Bank
+BIH,2012,life_expectancy,77.037,World Bank
+BIH,2013,life_expectancy,77.129,World Bank
+BIH,2014,life_expectancy,77.089,World Bank
+BIH,2015,life_expectancy,77.073,World Bank
+BIH,2016,life_expectancy,77.124,World Bank
+BIH,2017,life_expectancy,77.385,World Bank
+BIH,2018,life_expectancy,77.942,World Bank
+BIH,2019,life_expectancy,77.394,World Bank
+BIH,2020,life_expectancy,76.04,World Bank
+BIH,2021,life_expectancy,74.567,World Bank
+BIH,2022,life_expectancy,76.777,World Bank
+BIH,2023,life_expectancy,77.85,World Bank
+BIH,2024,life_expectancy,78.044,World Bank
+MKD,2010,life_expectancy,74.9976,World Bank
+MKD,2011,life_expectancy,75.1,World Bank
+MKD,2012,life_expectancy,74.9024,World Bank
+MKD,2013,life_expectancy,75.4,World Bank
+MKD,2014,life_expectancy,75.4512,World Bank
+MKD,2015,life_expectancy,75.4024,World Bank
+MKD,2016,life_expectancy,75.4,World Bank
+MKD,2017,life_expectancy,75.9537,World Bank
+MKD,2018,life_expectancy,76.6488,World Bank
+MKD,2019,life_expectancy,76.6024,World Bank
+MKD,2020,life_expectancy,74.3951,World Bank
+MKD,2021,life_expectancy,73.2463,World Bank
+MKD,2022,life_expectancy,74.4249,World Bank
+MKD,2023,life_expectancy,75.3161,World Bank
+MKD,2024,life_expectancy,76.6166,World Bank
+MNE,2010,life_expectancy,75.9902,World Bank
+MNE,2011,life_expectancy,76.0829,World Bank
+MNE,2012,life_expectancy,76.3,World Bank
+MNE,2013,life_expectancy,76.4902,World Bank
+MNE,2014,life_expectancy,76.339,World Bank
+MNE,2015,life_expectancy,76.6024,World Bank
+MNE,2016,life_expectancy,76.5415,World Bank
+MNE,2017,life_expectancy,76.6854,World Bank
+MNE,2018,life_expectancy,77.8854,World Bank
+MNE,2019,life_expectancy,76.6829,World Bank
+MNE,2020,life_expectancy,75.9317,World Bank
+MNE,2021,life_expectancy,73.8244,World Bank
+MNE,2022,life_expectancy,76.1878,World Bank
+MNE,2023,life_expectancy,77.5878,World Bank
+MNE,2024,life_expectancy,77.8902,World Bank
+SRB,2010,life_expectancy,74.3366,World Bank
+SRB,2011,life_expectancy,74.5366,World Bank
+SRB,2012,life_expectancy,74.8366,World Bank
+SRB,2013,life_expectancy,75.1854,World Bank
+SRB,2014,life_expectancy,75.3366,World Bank
+SRB,2015,life_expectancy,75.2878,World Bank
+SRB,2016,life_expectancy,75.6878,World Bank
+SRB,2017,life_expectancy,75.539,World Bank
+SRB,2018,life_expectancy,75.8902,World Bank
+SRB,2019,life_expectancy,75.9366,World Bank
+SRB,2020,life_expectancy,74.478,World Bank
+SRB,2021,life_expectancy,72.7805,World Bank
+SRB,2022,life_expectancy,75.2366,World Bank
+SRB,2023,life_expectancy,76.1415,World Bank
+SRB,2024,life_expectancy,75.9683,World Bank
+XKX,2010,life_expectancy,74.609,World Bank
+XKX,2011,life_expectancy,75.323,World Bank
+XKX,2012,life_expectancy,75.75,World Bank
+XKX,2013,life_expectancy,76.336,World Bank
+XKX,2014,life_expectancy,76.179,World Bank
+XKX,2015,life_expectancy,76.024,World Bank
+XKX,2016,life_expectancy,76.748,World Bank
+XKX,2017,life_expectancy,77.105,World Bank
+XKX,2018,life_expectancy,77.117,World Bank
+XKX,2019,life_expectancy,77.249,World Bank
+XKX,2020,life_expectancy,74.212,World Bank
+XKX,2021,life_expectancy,74.981,World Bank
+XKX,2022,life_expectancy,77.623,World Bank
+XKX,2023,life_expectancy,78.033,World Bank
+XKX,2024,life_expectancy,78.222,World Bank
+ALB,2010,fertility_rate,1.653,World Bank
+ALB,2011,fertility_rate,1.677,World Bank
+ALB,2012,fertility_rate,1.719,World Bank
+ALB,2013,fertility_rate,1.741,World Bank
+ALB,2014,fertility_rate,1.721,World Bank
+ALB,2015,fertility_rate,1.631,World Bank
+ALB,2016,fertility_rate,1.555,World Bank
+ALB,2017,fertility_rate,1.486,World Bank
+ALB,2018,fertility_rate,1.415,World Bank
+ALB,2019,fertility_rate,1.395,World Bank
+ALB,2020,fertility_rate,1.371,World Bank
+ALB,2021,fertility_rate,1.365,World Bank
+ALB,2022,fertility_rate,1.355,World Bank
+ALB,2023,fertility_rate,1.348,World Bank
+ALB,2024,fertility_rate,1.341,World Bank
+BIH,2010,fertility_rate,1.26,World Bank
+BIH,2011,fertility_rate,1.209,World Bank
+BIH,2012,fertility_rate,1.252,World Bank
+BIH,2013,fertility_rate,1.278,World Bank
+BIH,2014,fertility_rate,1.262,World Bank
+BIH,2015,fertility_rate,1.322,World Bank
+BIH,2016,fertility_rate,1.36,World Bank
+BIH,2017,fertility_rate,1.419,World Bank
+BIH,2018,fertility_rate,1.504,World Bank
+BIH,2019,fertility_rate,1.509,World Bank
+BIH,2020,fertility_rate,1.515,World Bank
+BIH,2021,fertility_rate,1.49,World Bank
+BIH,2022,fertility_rate,1.481,World Bank
+BIH,2023,fertility_rate,1.486,World Bank
+BIH,2024,fertility_rate,1.492,World Bank
+MKD,2010,fertility_rate,1.6,World Bank
+MKD,2011,fertility_rate,1.46,World Bank
+MKD,2012,fertility_rate,1.5,World Bank
+MKD,2013,fertility_rate,1.5,World Bank
+MKD,2014,fertility_rate,1.5,World Bank
+MKD,2015,fertility_rate,1.49,World Bank
+MKD,2016,fertility_rate,1.5,World Bank
+MKD,2017,fertility_rate,1.43,World Bank
+MKD,2018,fertility_rate,1.42,World Bank
+MKD,2019,fertility_rate,1.34,World Bank
+MKD,2020,fertility_rate,1.31,World Bank
+MKD,2021,fertility_rate,1.6,World Bank
+MKD,2022,fertility_rate,1.6,World Bank
+MKD,2023,fertility_rate,1.5,World Bank
+MKD,2024,fertility_rate,1.4,World Bank
+MNE,2010,fertility_rate,1.7,World Bank
+MNE,2011,fertility_rate,1.65,World Bank
+MNE,2012,fertility_rate,1.72,World Bank
+MNE,2013,fertility_rate,1.73,World Bank
+MNE,2014,fertility_rate,1.75,World Bank
+MNE,2015,fertility_rate,1.7,World Bank
+MNE,2016,fertility_rate,1.8,World Bank
+MNE,2017,fertility_rate,1.8,World Bank
+MNE,2018,fertility_rate,1.8,World Bank
+MNE,2019,fertility_rate,1.8,World Bank
+MNE,2020,fertility_rate,1.75,World Bank
+MNE,2021,fertility_rate,1.75,World Bank
+MNE,2022,fertility_rate,1.8,World Bank
+MNE,2023,fertility_rate,1.74,World Bank
+MNE,2024,fertility_rate,1.8,World Bank
+SRB,2010,fertility_rate,1.4,World Bank
+SRB,2011,fertility_rate,1.4,World Bank
+SRB,2012,fertility_rate,1.45,World Bank
+SRB,2013,fertility_rate,1.43,World Bank
+SRB,2014,fertility_rate,1.46,World Bank
+SRB,2015,fertility_rate,1.46,World Bank
+SRB,2016,fertility_rate,1.46,World Bank
+SRB,2017,fertility_rate,1.49,World Bank
+SRB,2018,fertility_rate,1.49,World Bank
+SRB,2019,fertility_rate,1.52,World Bank
+SRB,2020,fertility_rate,1.48,World Bank
+SRB,2021,fertility_rate,1.52,World Bank
+SRB,2022,fertility_rate,1.59,World Bank
+SRB,2023,fertility_rate,1.62,World Bank
+SRB,2024,fertility_rate,1.64,World Bank
+XKX,2010,fertility_rate,2.223,World Bank
+XKX,2011,fertility_rate,2.038,World Bank
+XKX,2012,fertility_rate,1.969,World Bank
+XKX,2013,fertility_rate,1.953,World Bank
+XKX,2014,fertility_rate,1.87,World Bank
+XKX,2015,fertility_rate,1.763,World Bank
+XKX,2016,fertility_rate,1.641,World Bank
+XKX,2017,fertility_rate,1.618,World Bank
+XKX,2018,fertility_rate,1.581,World Bank
+XKX,2019,fertility_rate,1.575,World Bank
+XKX,2020,fertility_rate,1.567,World Bank
+XKX,2021,fertility_rate,1.561,World Bank
+XKX,2022,fertility_rate,1.555,World Bank
+XKX,2023,fertility_rate,1.545,World Bank
+XKX,2024,fertility_rate,1.538,World Bank
+ALB,2010,urban_pct,51.8816,World Bank
+ALB,2011,urban_pct,53.2917,World Bank
+ALB,2012,urban_pct,53.8638,World Bank
+ALB,2013,urban_pct,54.298,World Bank
+ALB,2014,urban_pct,54.7326,World Bank
+ALB,2015,urban_pct,55.1579,World Bank
+ALB,2016,urban_pct,55.5739,World Bank
+ALB,2017,urban_pct,55.9803,World Bank
+ALB,2018,urban_pct,56.377,World Bank
+ALB,2019,urban_pct,56.7639,World Bank
+ALB,2020,urban_pct,57.1409,World Bank
+ALB,2021,urban_pct,57.5077,World Bank
+ALB,2022,urban_pct,57.8643,World Bank
+ALB,2023,urban_pct,58.2106,World Bank
+ALB,2024,urban_pct,58.5464,World Bank
+ALB,2025,urban_pct,58.8715,World Bank
+BIH,2010,urban_pct,45.7392,World Bank
+BIH,2011,urban_pct,46.0529,World Bank
+BIH,2012,urban_pct,46.3656,World Bank
+BIH,2013,urban_pct,46.6954,World Bank
+BIH,2014,urban_pct,47.1308,World Bank
+BIH,2015,urban_pct,47.5712,World Bank
+BIH,2016,urban_pct,48.0249,World Bank
+BIH,2017,urban_pct,48.4918,World Bank
+BIH,2018,urban_pct,48.9719,World Bank
+BIH,2019,urban_pct,49.465,World Bank
+BIH,2020,urban_pct,49.9711,World Bank
+BIH,2021,urban_pct,50.4899,World Bank
+BIH,2022,urban_pct,51.0215,World Bank
+BIH,2023,urban_pct,51.5657,World Bank
+BIH,2024,urban_pct,52.1224,World Bank
+BIH,2025,urban_pct,52.6915,World Bank
+MKD,2010,urban_pct,58.1207,World Bank
+MKD,2011,urban_pct,58.241,World Bank
+MKD,2012,urban_pct,58.3924,World Bank
+MKD,2013,urban_pct,58.5787,World Bank
+MKD,2014,urban_pct,58.8034,World Bank
+MKD,2015,urban_pct,59.07,World Bank
+MKD,2016,urban_pct,59.3823,World Bank
+MKD,2017,urban_pct,59.7438,World Bank
+MKD,2018,urban_pct,60.158,World Bank
+MKD,2019,urban_pct,60.6287,World Bank
+MKD,2020,urban_pct,61.1593,World Bank
+MKD,2021,urban_pct,61.6842,World Bank
+MKD,2022,urban_pct,61.9531,World Bank
+MKD,2023,urban_pct,62.2518,World Bank
+MKD,2024,urban_pct,62.5645,World Bank
+MKD,2025,urban_pct,62.891,World Bank
+MNE,2010,urban_pct,64.307,World Bank
+MNE,2011,urban_pct,64.4211,World Bank
+MNE,2012,urban_pct,64.5244,World Bank
+MNE,2013,urban_pct,64.6253,World Bank
+MNE,2014,urban_pct,64.7232,World Bank
+MNE,2015,urban_pct,64.8182,World Bank
+MNE,2016,urban_pct,64.9102,World Bank
+MNE,2017,urban_pct,64.9992,World Bank
+MNE,2018,urban_pct,65.0854,World Bank
+MNE,2019,urban_pct,65.1687,World Bank
+MNE,2020,urban_pct,65.2491,World Bank
+MNE,2021,urban_pct,65.3266,World Bank
+MNE,2022,urban_pct,65.4013,World Bank
+MNE,2023,urban_pct,65.4732,World Bank
+MNE,2024,urban_pct,65.5422,World Bank
+MNE,2025,urban_pct,65.6085,World Bank
+SRB,2010,urban_pct,59.3506,World Bank
+SRB,2011,urban_pct,59.4349,World Bank
+SRB,2012,urban_pct,59.3468,World Bank
+SRB,2013,urban_pct,59.6111,World Bank
+SRB,2014,urban_pct,59.8779,World Bank
+SRB,2015,urban_pct,60.1388,World Bank
+SRB,2016,urban_pct,60.3854,World Bank
+SRB,2017,urban_pct,60.6212,World Bank
+SRB,2018,urban_pct,60.8434,World Bank
+SRB,2019,urban_pct,61.0492,World Bank
+SRB,2020,urban_pct,61.2232,World Bank
+SRB,2021,urban_pct,61.3639,World Bank
+SRB,2022,urban_pct,61.9014,World Bank
+SRB,2023,urban_pct,62.1435,World Bank
+SRB,2024,urban_pct,62.383,World Bank
+SRB,2025,urban_pct,62.638,World Bank
+XKX,2010,urban_pct,37.9299,World Bank
+XKX,2011,urban_pct,38.0255,World Bank
+XKX,2012,urban_pct,38.2297,World Bank
+XKX,2013,urban_pct,38.6252,World Bank
+XKX,2014,urban_pct,39.1939,World Bank
+XKX,2015,urban_pct,39.9177,World Bank
+XKX,2016,urban_pct,40.7784,World Bank
+XKX,2017,urban_pct,41.7578,World Bank
+XKX,2018,urban_pct,42.8378,World Bank
+XKX,2019,urban_pct,44.0002,World Bank
+XKX,2020,urban_pct,45.2269,World Bank
+XKX,2021,urban_pct,46.4996,World Bank
+XKX,2022,urban_pct,47.8002,World Bank
+XKX,2023,urban_pct,49.1106,World Bank
+XKX,2024,urban_pct,50.3214,World Bank
+XKX,2025,urban_pct,50.9261,World Bank
+ALB,2010,age_0_14_pct,21.6961,World Bank
+ALB,2011,age_0_14_pct,20.9264,World Bank
+ALB,2012,age_0_14_pct,20.2921,World Bank
+ALB,2013,age_0_14_pct,19.7942,World Bank
+ALB,2014,age_0_14_pct,19.3865,World Bank
+ALB,2015,age_0_14_pct,18.9936,World Bank
+ALB,2016,age_0_14_pct,18.6063,World Bank
+ALB,2017,age_0_14_pct,18.2834,World Bank
+ALB,2018,age_0_14_pct,18.0053,World Bank
+ALB,2019,age_0_14_pct,17.7443,World Bank
+ALB,2020,age_0_14_pct,17.522,World Bank
+ALB,2021,age_0_14_pct,17.3674,World Bank
+ALB,2022,age_0_14_pct,17.2225,World Bank
+ALB,2023,age_0_14_pct,17.042,World Bank
+ALB,2024,age_0_14_pct,16.8408,World Bank
+ALB,2025,age_0_14_pct,16.6062,World Bank
+BIH,2010,age_0_14_pct,15.5753,World Bank
+BIH,2011,age_0_14_pct,15.4119,World Bank
+BIH,2012,age_0_14_pct,15.1242,World Bank
+BIH,2013,age_0_14_pct,14.7763,World Bank
+BIH,2014,age_0_14_pct,14.4854,World Bank
+BIH,2015,age_0_14_pct,14.279,World Bank
+BIH,2016,age_0_14_pct,14.1155,World Bank
+BIH,2017,age_0_14_pct,13.9625,World Bank
+BIH,2018,age_0_14_pct,13.8188,World Bank
+BIH,2019,age_0_14_pct,13.6841,World Bank
+BIH,2020,age_0_14_pct,13.5634,World Bank
+BIH,2021,age_0_14_pct,13.482,World Bank
+BIH,2022,age_0_14_pct,13.3765,World Bank
+BIH,2023,age_0_14_pct,13.2199,World Bank
+BIH,2024,age_0_14_pct,13.0378,World Bank
+BIH,2025,age_0_14_pct,12.8485,World Bank
+MKD,2010,age_0_14_pct,19.3412,World Bank
+MKD,2011,age_0_14_pct,19.0448,World Bank
+MKD,2012,age_0_14_pct,18.785,World Bank
+MKD,2013,age_0_14_pct,18.5822,World Bank
+MKD,2014,age_0_14_pct,18.3346,World Bank
+MKD,2015,age_0_14_pct,18.0457,World Bank
+MKD,2016,age_0_14_pct,17.7837,World Bank
+MKD,2017,age_0_14_pct,17.5458,World Bank
+MKD,2018,age_0_14_pct,17.3523,World Bank
+MKD,2019,age_0_14_pct,17.2421,World Bank
+MKD,2020,age_0_14_pct,17.2117,World Bank
+MKD,2021,age_0_14_pct,17.222,World Bank
+MKD,2022,age_0_14_pct,17.1988,World Bank
+MKD,2023,age_0_14_pct,17.0678,World Bank
+MKD,2024,age_0_14_pct,16.8227,World Bank
+MKD,2025,age_0_14_pct,16.5298,World Bank
+MNE,2010,age_0_14_pct,19.2249,World Bank
+MNE,2011,age_0_14_pct,19.0046,World Bank
+MNE,2012,age_0_14_pct,18.8271,World Bank
+MNE,2013,age_0_14_pct,18.7105,World Bank
+MNE,2014,age_0_14_pct,18.6494,World Bank
+MNE,2015,age_0_14_pct,18.608,World Bank
+MNE,2016,age_0_14_pct,18.5531,World Bank
+MNE,2017,age_0_14_pct,18.4919,World Bank
+MNE,2018,age_0_14_pct,18.4355,World Bank
+MNE,2019,age_0_14_pct,18.4171,World Bank
+MNE,2020,age_0_14_pct,18.4381,World Bank
+MNE,2021,age_0_14_pct,18.4867,World Bank
+MNE,2022,age_0_14_pct,18.4714,World Bank
+MNE,2023,age_0_14_pct,18.3327,World Bank
+MNE,2024,age_0_14_pct,18.1268,World Bank
+MNE,2025,age_0_14_pct,17.8805,World Bank
+SRB,2010,age_0_14_pct,14.461,World Bank
+SRB,2011,age_0_14_pct,14.36,World Bank
+SRB,2012,age_0_14_pct,14.3119,World Bank
+SRB,2013,age_0_14_pct,14.3063,World Bank
+SRB,2014,age_0_14_pct,14.3194,World Bank
+SRB,2015,age_0_14_pct,14.3412,World Bank
+SRB,2016,age_0_14_pct,14.3333,World Bank
+SRB,2017,age_0_14_pct,14.2964,World Bank
+SRB,2018,age_0_14_pct,14.2678,World Bank
+SRB,2019,age_0_14_pct,14.2533,World Bank
+SRB,2020,age_0_14_pct,14.261,World Bank
+SRB,2021,age_0_14_pct,14.3077,World Bank
+SRB,2022,age_0_14_pct,14.3546,World Bank
+SRB,2023,age_0_14_pct,14.3503,World Bank
+SRB,2024,age_0_14_pct,14.311,World Bank
+SRB,2025,age_0_14_pct,14.2579,World Bank
+XKX,2010,age_0_14_pct,28.0103,World Bank
+XKX,2011,age_0_14_pct,27.6834,World Bank
+XKX,2012,age_0_14_pct,27.1205,World Bank
+XKX,2013,age_0_14_pct,26.622,World Bank
+XKX,2014,age_0_14_pct,26.2665,World Bank
+XKX,2015,age_0_14_pct,25.9339,World Bank
+XKX,2016,age_0_14_pct,25.282,World Bank
+XKX,2017,age_0_14_pct,24.4022,World Bank
+XKX,2018,age_0_14_pct,23.6886,World Bank
+XKX,2019,age_0_14_pct,23.1477,World Bank
+XKX,2020,age_0_14_pct,22.5998,World Bank
+XKX,2021,age_0_14_pct,22.1331,World Bank
+XKX,2022,age_0_14_pct,21.748,World Bank
+XKX,2023,age_0_14_pct,21.2943,World Bank
+XKX,2024,age_0_14_pct,20.7108,World Bank
+XKX,2025,age_0_14_pct,19.9864,World Bank
+ALB,2010,age_65_plus_pct,10.9201,World Bank
+ALB,2011,age_65_plus_pct,11.2282,World Bank
+ALB,2012,age_65_plus_pct,11.5093,World Bank
+ALB,2013,age_65_plus_pct,11.8201,World Bank
+ALB,2014,age_65_plus_pct,12.1668,World Bank
+ALB,2015,age_65_plus_pct,12.5431,World Bank
+ALB,2016,age_65_plus_pct,12.9202,World Bank
+ALB,2017,age_65_plus_pct,13.3054,World Bank
+ALB,2018,age_65_plus_pct,13.7395,World Bank
+ALB,2019,age_65_plus_pct,14.2481,World Bank
+ALB,2020,age_65_plus_pct,14.767,World Bank
+ALB,2021,age_65_plus_pct,15.266,World Bank
+ALB,2022,age_65_plus_pct,15.7763,World Bank
+ALB,2023,age_65_plus_pct,16.302,World Bank
+ALB,2024,age_65_plus_pct,16.9228,World Bank
+ALB,2025,age_65_plus_pct,17.6221,World Bank
+BIH,2010,age_65_plus_pct,15.1145,World Bank
+BIH,2011,age_65_plus_pct,15.4537,World Bank
+BIH,2012,age_65_plus_pct,15.8713,World Bank
+BIH,2013,age_65_plus_pct,16.323,World Bank
+BIH,2014,age_65_plus_pct,16.7738,World Bank
+BIH,2015,age_65_plus_pct,17.2535,World Bank
+BIH,2016,age_65_plus_pct,17.7718,World Bank
+BIH,2017,age_65_plus_pct,18.3389,World Bank
+BIH,2018,age_65_plus_pct,18.976,World Bank
+BIH,2019,age_65_plus_pct,19.6457,World Bank
+BIH,2020,age_65_plus_pct,20.2427,World Bank
+BIH,2021,age_65_plus_pct,20.6777,World Bank
+BIH,2022,age_65_plus_pct,21.1033,World Bank
+BIH,2023,age_65_plus_pct,21.6424,World Bank
+BIH,2024,age_65_plus_pct,22.2302,World Bank
+BIH,2025,age_65_plus_pct,22.8599,World Bank
+MKD,2010,age_65_plus_pct,11.6141,World Bank
+MKD,2011,age_65_plus_pct,11.809,World Bank
+MKD,2012,age_65_plus_pct,12.0724,World Bank
+MKD,2013,age_65_plus_pct,12.4586,World Bank
+MKD,2014,age_65_plus_pct,12.9264,World Bank
+MKD,2015,age_65_plus_pct,13.4043,World Bank
+MKD,2016,age_65_plus_pct,13.9041,World Bank
+MKD,2017,age_65_plus_pct,14.4581,World Bank
+MKD,2018,age_65_plus_pct,15.085,World Bank
+MKD,2019,age_65_plus_pct,15.7588,World Bank
+MKD,2020,age_65_plus_pct,16.3463,World Bank
+MKD,2021,age_65_plus_pct,16.7244,World Bank
+MKD,2022,age_65_plus_pct,17.0477,World Bank
+MKD,2023,age_65_plus_pct,17.5017,World Bank
+MKD,2024,age_65_plus_pct,18.0248,World Bank
+MKD,2025,age_65_plus_pct,18.5237,World Bank
+MNE,2010,age_65_plus_pct,13.3196,World Bank
+MNE,2011,age_65_plus_pct,13.3253,World Bank
+MNE,2012,age_65_plus_pct,13.4747,World Bank
+MNE,2013,age_65_plus_pct,13.694,World Bank
+MNE,2014,age_65_plus_pct,14.0036,World Bank
+MNE,2015,age_65_plus_pct,14.4205,World Bank
+MNE,2016,age_65_plus_pct,14.8258,World Bank
+MNE,2017,age_65_plus_pct,15.2379,World Bank
+MNE,2018,age_65_plus_pct,15.7081,World Bank
+MNE,2019,age_65_plus_pct,16.2013,World Bank
+MNE,2020,age_65_plus_pct,16.6407,World Bank
+MNE,2021,age_65_plus_pct,16.9129,World Bank
+MNE,2022,age_65_plus_pct,17.1459,World Bank
+MNE,2023,age_65_plus_pct,17.4661,World Bank
+MNE,2024,age_65_plus_pct,17.8321,World Bank
+MNE,2025,age_65_plus_pct,18.294,World Bank
+SRB,2010,age_65_plus_pct,17.376,World Bank
+SRB,2011,age_65_plus_pct,17.3958,World Bank
+SRB,2012,age_65_plus_pct,17.5892,World Bank
+SRB,2013,age_65_plus_pct,17.95,World Bank
+SRB,2014,age_65_plus_pct,18.3903,World Bank
+SRB,2015,age_65_plus_pct,18.884,World Bank
+SRB,2016,age_65_plus_pct,19.3854,World Bank
+SRB,2017,age_65_plus_pct,19.9074,World Bank
+SRB,2018,age_65_plus_pct,20.4864,World Bank
+SRB,2019,age_65_plus_pct,21.0644,World Bank
+SRB,2020,age_65_plus_pct,21.5709,World Bank
+SRB,2021,age_65_plus_pct,21.8886,World Bank
+SRB,2022,age_65_plus_pct,22.0777,World Bank
+SRB,2023,age_65_plus_pct,22.3384,World Bank
+SRB,2024,age_65_plus_pct,22.686,World Bank
+SRB,2025,age_65_plus_pct,23.0504,World Bank
+XKX,2010,age_65_plus_pct,6.7912,World Bank
+XKX,2011,age_65_plus_pct,6.8383,World Bank
+XKX,2012,age_65_plus_pct,6.9467,World Bank
+XKX,2013,age_65_plus_pct,7.0743,World Bank
+XKX,2014,age_65_plus_pct,7.2658,World Bank
+XKX,2015,age_65_plus_pct,7.5375,World Bank
+XKX,2016,age_65_plus_pct,7.7941,World Bank
+XKX,2017,age_65_plus_pct,7.9917,World Bank
+XKX,2018,age_65_plus_pct,8.2304,World Bank
+XKX,2019,age_65_plus_pct,8.5398,World Bank
+XKX,2020,age_65_plus_pct,8.7215,World Bank
+XKX,2021,age_65_plus_pct,8.8901,World Bank
+XKX,2022,age_65_plus_pct,9.2392,World Bank
+XKX,2023,age_65_plus_pct,9.6439,World Bank
+XKX,2024,age_65_plus_pct,10.0741,World Bank
+XKX,2025,age_65_plus_pct,10.51,World Bank
+ALB,2010,net_migration,-51907,World Bank
+ALB,2011,net_migration,-18630,World Bank
+ALB,2012,net_migration,-19845,World Bank
+ALB,2013,net_migration,-20681,World Bank
+ALB,2014,net_migration,-21706,World Bank
+ALB,2015,net_migration,-20500,World Bank
+ALB,2016,net_migration,-9347,World Bank
+ALB,2017,net_migration,-14901,World Bank
+ALB,2018,net_migration,-15032,World Bank
+ALB,2019,net_migration,-23094,World Bank
+ALB,2020,net_migration,-16680,World Bank
+ALB,2021,net_migration,-32848,World Bank
+ALB,2022,net_migration,-16426,World Bank
+ALB,2023,net_migration,-25357,World Bank
+ALB,2024,net_migration,-24472,World Bank
+ALB,2025,net_migration,-24230,World Bank
+BIH,2010,net_migration,-67228,World Bank
+BIH,2011,net_migration,-64875,World Bank
+BIH,2012,net_migration,-66378,World Bank
+BIH,2013,net_migration,-37002,World Bank
+BIH,2014,net_migration,-35683,World Bank
+BIH,2015,net_migration,-33948,World Bank
+BIH,2016,net_migration,-32173,World Bank
+BIH,2017,net_migration,-30650,World Bank
+BIH,2018,net_migration,-29147,World Bank
+BIH,2019,net_migration,-27841,World Bank
+BIH,2020,net_migration,-26840,World Bank
+BIH,2021,net_migration,-25865,World Bank
+BIH,2022,net_migration,-485,World Bank
+BIH,2023,net_migration,-485,World Bank
+BIH,2024,net_migration,-4497,World Bank
+BIH,2025,net_migration,-6994,World Bank
+MKD,2010,net_migration,-16668,World Bank
+MKD,2011,net_migration,-17871,World Bank
+MKD,2012,net_migration,-19083,World Bank
+MKD,2013,net_migration,-20297,World Bank
+MKD,2014,net_migration,-22132,World Bank
+MKD,2015,net_migration,-23010,World Bank
+MKD,2016,net_migration,-24144,World Bank
+MKD,2017,net_migration,-24227,World Bank
+MKD,2018,net_migration,-24878,World Bank
+MKD,2019,net_migration,-24204,World Bank
+MKD,2020,net_migration,-23458,World Bank
+MKD,2021,net_migration,-5483,World Bank
+MKD,2022,net_migration,-5296,World Bank
+MKD,2023,net_migration,-5597,World Bank
+MKD,2024,net_migration,-5728,World Bank
+MKD,2025,net_migration,-5645,World Bank
+MNE,2010,net_migration,-2276,World Bank
+MNE,2011,net_migration,0,World Bank
+MNE,2012,net_migration,-1583,World Bank
+MNE,2013,net_migration,-2478,World Bank
+MNE,2014,net_migration,-4357,World Bank
+MNE,2015,net_migration,-4863,World Bank
+MNE,2016,net_migration,-5274,World Bank
+MNE,2017,net_migration,-4948,World Bank
+MNE,2018,net_migration,-5058,World Bank
+MNE,2019,net_migration,-4083,World Bank
+MNE,2020,net_migration,-3310,World Bank
+MNE,2021,net_migration,-2344,World Bank
+MNE,2022,net_migration,26332,World Bank
+MNE,2023,net_migration,12000,World Bank
+MNE,2024,net_migration,-1686,World Bank
+MNE,2025,net_migration,-9279,World Bank
+SRB,2010,net_migration,3632,World Bank
+SRB,2011,net_migration,611,World Bank
+SRB,2012,net_migration,-18513,World Bank
+SRB,2013,net_migration,-17866,World Bank
+SRB,2014,net_migration,-18846,World Bank
+SRB,2015,net_migration,-18789,World Bank
+SRB,2016,net_migration,-18322,World Bank
+SRB,2017,net_migration,-18651,World Bank
+SRB,2018,net_migration,-18883,World Bank
+SRB,2019,net_migration,-18891,World Bank
+SRB,2020,net_migration,-10220,World Bank
+SRB,2021,net_migration,-8974,World Bank
+SRB,2022,net_migration,40118,World Bank
+SRB,2023,net_migration,4348,World Bank
+SRB,2024,net_migration,-8132,World Bank
+SRB,2025,net_migration,-13086,World Bank
+XKX,2010,net_migration,-29433,World Bank
+XKX,2011,net_migration,-9064,World Bank
+XKX,2012,net_migration,-3403,World Bank
+XKX,2013,net_migration,-16367,World Bank
+XKX,2014,net_migration,-39586,World Bank
+XKX,2015,net_migration,-55524,World Bank
+XKX,2016,net_migration,-8937,World Bank
+XKX,2017,net_migration,-5428,World Bank
+XKX,2018,net_migration,-21386,World Bank
+XKX,2019,net_migration,-28829,World Bank
+XKX,2020,net_migration,2815,World Bank
+XKX,2021,net_migration,-38584,World Bank
+XKX,2022,net_migration,-28588,World Bank
+XKX,2023,net_migration,-28754,World Bank
+XKX,2024,net_migration,-22178,World Bank
+XKX,2025,net_migration,-18380,World Bank
+ALB,2010,gdp_usd,12145650677.8306,World Bank
+ALB,2011,gdp_usd,13061393823.8658,World Bank
+ALB,2012,gdp_usd,12310513977.5213,World Bank
+ALB,2013,gdp_usd,12835185593.9207,World Bank
+ALB,2014,gdp_usd,13293652351.1566,World Bank
+ALB,2015,gdp_usd,11506008252.4948,World Bank
+ALB,2016,gdp_usd,12085615965.5235,World Bank
+ALB,2017,gdp_usd,13246037899.3398,World Bank
+ALB,2018,gdp_usd,15382295337.0869,World Bank
+ALB,2019,gdp_usd,15544557044.9156,World Bank
+ALB,2020,gdp_usd,15299152416.0147,World Bank
+ALB,2021,gdp_usd,18066250772.7975,World Bank
+ALB,2022,gdp_usd,19024469623.2231,World Bank
+ALB,2023,gdp_usd,23500287445.9735,World Bank
+ALB,2024,gdp_usd,27031671106.5314,World Bank
+ALB,2025,gdp_usd,30511562038.7526,World Bank
+BIH,2010,gdp_usd,17176315803.7298,World Bank
+BIH,2011,gdp_usd,18644233537.1093,World Bank
+BIH,2012,gdp_usd,17226735995.6905,World Bank
+BIH,2013,gdp_usd,18179109209.3892,World Bank
+BIH,2014,gdp_usd,18558734107.1478,World Bank
+BIH,2015,gdp_usd,16404348361.0926,World Bank
+BIH,2016,gdp_usd,17116926553.8513,World Bank
+BIH,2017,gdp_usd,18326373135.6099,World Bank
+BIH,2018,gdp_usd,20484058033.1144,World Bank
+BIH,2019,gdp_usd,20482608984.3316,World Bank
+BIH,2020,gdp_usd,20226038369.9191,World Bank
+BIH,2021,gdp_usd,23672712242.2149,World Bank
+BIH,2022,gdp_usd,24534663636.1778,World Bank
+BIH,2023,gdp_usd,27592361387.8597,World Bank
+BIH,2024,gdp_usd,29737363103.0492,World Bank
+BIH,2025,gdp_usd,33509972470.0722,World Bank
+MKD,2010,gdp_usd,9407159847.2131,World Bank
+MKD,2011,gdp_usd,10494634228.5047,World Bank
+MKD,2012,gdp_usd,9745255036.2548,World Bank
+MKD,2013,gdp_usd,10817702423.0114,World Bank
+MKD,2014,gdp_usd,11362265294.3737,World Bank
+MKD,2015,gdp_usd,10064513120.2895,World Bank
+MKD,2016,gdp_usd,10672464561.253,World Bank
+MKD,2017,gdp_usd,11307057489.0029,World Bank
+MKD,2018,gdp_usd,12875632931.9033,World Bank
+MKD,2019,gdp_usd,12882166880.205,World Bank
+MKD,2020,gdp_usd,12745287710.2079,World Bank
+MKD,2021,gdp_usd,14616688145.1723,World Bank
+MKD,2022,gdp_usd,14850380434.1772,World Bank
+MKD,2023,gdp_usd,16753556620.117,World Bank
+MKD,2024,gdp_usd,18140148250.4556,World Bank
+MKD,2025,gdp_usd,20222114609.8816,World Bank
+MNE,2010,gdp_usd,4136936243.5433,World Bank
+MNE,2011,gdp_usd,4507127584.9057,World Bank
+MNE,2012,gdp_usd,4071828832.3111,World Bank
+MNE,2013,gdp_usd,4422097042.1476,World Bank
+MNE,2014,gdp_usd,4579635403.6525,World Bank
+MNE,2015,gdp_usd,4010884106.8014,World Bank
+MNE,2016,gdp_usd,4357467226.269,World Bank
+MNE,2017,gdp_usd,4803964684.2165,World Bank
+MNE,2018,gdp_usd,5433469310.8518,World Bank
+MNE,2019,gdp_usd,5483622632.131,World Bank
+MNE,2020,gdp_usd,4734192593.2917,World Bank
+MNE,2021,gdp_usd,5822908963.5805,World Bank
+MNE,2022,gdp_usd,6259721790.0652,World Bank
+MNE,2023,gdp_usd,7643318276.4035,World Bank
+MNE,2024,gdp_usd,8274290505.9637,World Bank
+MNE,2025,gdp_usd,9343898473.9473,World Bank
+SRB,2010,gdp_usd,43536629233.1424,World Bank
+SRB,2011,gdp_usd,51251098408.0924,World Bank
+SRB,2012,gdp_usd,45103269969.4112,World Bank
+SRB,2013,gdp_usd,50455529604.0696,World Bank
+SRB,2014,gdp_usd,49114321280.3466,World Bank
+SRB,2015,gdp_usd,41297410634.9586,World Bank
+SRB,2016,gdp_usd,42225495909.5633,World Bank
+SRB,2017,gdp_usd,45972834713.8077,World Bank
+SRB,2018,gdp_usd,52787520248.9242,World Bank
+SRB,2019,gdp_usd,53864693664.5568,World Bank
+SRB,2020,gdp_usd,55874017668.998,World Bank
+SRB,2021,gdp_usd,66159884072.5308,World Bank
+SRB,2022,gdp_usd,66809895701.2152,World Bank
+SRB,2023,gdp_usd,81350770329.5782,World Bank
+SRB,2024,gdp_usd,90222579452.7715,World Bank
+SRB,2025,gdp_usd,101547466035.235,World Bank
+XKX,2010,gdp_usd,5343950626.1667,World Bank
+XKX,2011,gdp_usd,6341614504.5914,World Bank
+XKX,2012,gdp_usd,6163483291.0805,World Bank
+XKX,2013,gdp_usd,6735327512.0518,World Bank
+XKX,2014,gdp_usd,7074392884.0451,World Bank
+XKX,2015,gdp_usd,6295845465.359,World Bank
+XKX,2016,gdp_usd,6682674062.9615,World Bank
+XKX,2017,gdp_usd,7180768692.2635,World Bank
+XKX,2018,gdp_usd,7878762812.2016,World Bank
+XKX,2019,gdp_usd,7899204690.7921,World Bank
+XKX,2020,gdp_usd,7734497455.7541,World Bank
+XKX,2021,gdp_usd,9412099545.058,World Bank
+XKX,2022,gdp_usd,9367633202.5467,World Bank
+XKX,2023,gdp_usd,10466753839.9923,World Bank
+XKX,2024,gdp_usd,11203038332.3359,World Bank
+XKX,2025,gdp_usd,12481308383.7605,World Bank
+ALB,2010,gdp_pc_usd,4169.4346,World Bank
+ALB,2011,gdp_pc_usd,4495.8751,World Bank
+ALB,2012,gdp_pc_usd,4303.3102,World Bank
+ALB,2013,gdp_pc_usd,4556.4899,World Bank
+ALB,2014,gdp_pc_usd,4792.6348,World Bank
+ALB,2015,gdp_pc_usd,4212.6598,World Bank
+ALB,2016,gdp_pc_usd,4493.6811,World Bank
+ALB,2017,gdp_pc_usd,5001.7418,World Bank
+ALB,2018,gdp_pc_usd,5898.7233,World Bank
+ALB,2019,gdp_pc_usd,6053.6455,World Bank
+ALB,2020,gdp_pc_usd,6050.731,World Bank
+ALB,2021,gdp_pc_usd,7256.216,World Bank
+ALB,2022,gdp_pc_usd,7759.9079,World Bank
+ALB,2023,gdp_pc_usd,9744.4528,World Bank
+ALB,2024,gdp_pc_usd,11371.5673,World Bank
+ALB,2025,gdp_pc_usd,12985.7322,World Bank
+BIH,2010,gdp_pc_usd,4506.4783,World Bank
+BIH,2011,gdp_pc_usd,4982.6938,World Bank
+BIH,2012,gdp_pc_usd,4693.789,World Bank
+BIH,2013,gdp_pc_usd,5034.5663,World Bank
+BIH,2014,gdp_pc_usd,5206.0657,World Bank
+BIH,2015,gdp_pc_usd,4662.2587,World Bank
+BIH,2016,gdp_pc_usd,4928.5666,World Bank
+BIH,2017,gdp_pc_usd,5345.0198,World Bank
+BIH,2018,gdp_pc_usd,6047.8471,World Bank
+BIH,2019,gdp_pc_usd,6122.3754,World Bank
+BIH,2020,gdp_pc_usd,6130.3119,World Bank
+BIH,2021,gdp_pc_usd,7295.3438,World Bank
+BIH,2022,gdp_pc_usd,7655.5942,World Bank
+BIH,2023,gdp_pc_usd,8663.0232,World Bank
+BIH,2024,gdp_pc_usd,9397.9094,World Bank
+BIH,2025,gdp_pc_usd,10671.6429,World Bank
+MKD,2010,gdp_pc_usd,4833.3605,World Bank
+MKD,2011,gdp_pc_usd,5416.8706,World Bank
+MKD,2012,gdp_pc_usd,5049.8233,World Bank
+MKD,2013,gdp_pc_usd,5626.2612,World Bank
+MKD,2014,gdp_pc_usd,5925.3859,World Bank
+MKD,2015,gdp_pc_usd,5262.6831,World Bank
+MKD,2016,gdp_pc_usd,5598.4849,World Bank
+MKD,2017,gdp_pc_usd,5955.2923,World Bank
+MKD,2018,gdp_pc_usd,6815.9266,World Bank
+MKD,2019,gdp_pc_usd,6865.8678,World Bank
+MKD,2020,gdp_pc_usd,6866.6144,World Bank
+MKD,2021,gdp_pc_usd,7956.3316,World Bank
+MKD,2022,gdp_pc_usd,8107.3774,World Bank
+MKD,2023,gdp_pc_usd,9165.8879,World Bank
+MKD,2024,gdp_pc_usd,9943.2997,World Bank
+MKD,2025,gdp_pc_usd,11107.9454,World Bank
+MNE,2010,gdp_pc_usd,6678.6394,World Bank
+MNE,2011,gdp_pc_usd,7265.5177,World Bank
+MNE,2012,gdp_pc_usd,6552.4797,World Bank
+MNE,2013,gdp_pc_usd,7102.7777,World Bank
+MNE,2014,gdp_pc_usd,7342.1715,World Bank
+MNE,2015,gdp_pc_usd,6421.0001,World Bank
+MNE,2016,gdp_pc_usd,6968.012,World Bank
+MNE,2017,gdp_pc_usd,7674.2857,World Bank
+MNE,2018,gdp_pc_usd,8673.5947,World Bank
+MNE,2019,gdp_pc_usd,8749.2563,World Bank
+MNE,2020,gdp_pc_usd,7555.487,World Bank
+MNE,2021,gdp_pc_usd,9315.8644,World Bank
+MNE,2022,gdp_pc_usd,10038.1849,World Bank
+MNE,2023,gdp_pc_usd,12258.16,World Bank
+MNE,2024,gdp_pc_usd,13270.1824,World Bank
+MNE,2025,gdp_pc_usd,14995.4639,World Bank
+SRB,2010,gdp_pc_usd,5970.9266,World Bank
+SRB,2011,gdp_pc_usd,7082.2862,World Bank
+SRB,2012,gdp_pc_usd,6263.0409,World Bank
+SRB,2013,gdp_pc_usd,7040.4181,World Bank
+SRB,2014,gdp_pc_usd,6886.6781,World Bank
+SRB,2015,gdp_pc_usd,5820.3216,World Bank
+SRB,2016,gdp_pc_usd,5982.3703,World Bank
+SRB,2017,gdp_pc_usd,6548.0365,World Bank
+SRB,2018,gdp_pc_usd,7559.8617,World Bank
+SRB,2019,gdp_pc_usd,7755.633,World Bank
+SRB,2020,gdp_pc_usd,8098.7096,World Bank
+SRB,2021,gdp_pc_usd,9680.528,World Bank
+SRB,2022,gdp_pc_usd,10024.8191,World Bank
+SRB,2023,gdp_pc_usd,12282.7303,World Bank
+SRB,2024,gdp_pc_usd,13698.1566,World Bank
+SRB,2025,gdp_pc_usd,15503.6643,World Bank
+XKX,2010,gdp_pc_usd,2987.5452,World Bank
+XKX,2011,gdp_pc_usd,3538.9481,World Bank
+XKX,2012,gdp_pc_usd,3410.655,World Bank
+XKX,2013,gdp_pc_usd,3704.5581,World Bank
+XKX,2014,gdp_pc_usd,3902.4932,World Bank
+XKX,2015,gdp_pc_usd,3520.6269,World Bank
+XKX,2016,gdp_pc_usd,3759.4478,World Bank
+XKX,2017,gdp_pc_usd,4009.3202,World Bank
+XKX,2018,gdp_pc_usd,4384.188,World Bank
+XKX,2019,gdp_pc_usd,4415.6993,World Bank
+XKX,2020,gdp_pc_usd,4320.5838,World Bank
+XKX,2021,gdp_pc_usd,5269.6995,World Bank
+XKX,2022,gdp_pc_usd,5298.1474,World Bank
+XKX,2023,gdp_pc_usd,6220.3321,World Bank
+XKX,2024,gdp_pc_usd,7026.6988,World Bank
+XKX,2025,gdp_pc_usd,7879.8328,World Bank
+ALB,2010,gdp_pc_ppp,9802.569,World Bank
+ALB,2011,gdp_pc_ppp,10342.8249,World Bank
+ALB,2012,gdp_pc_ppp,10664.2327,World Bank
+ALB,2013,gdp_pc_ppp,10914.5258,World Bank
+ALB,2014,gdp_pc_ppp,11785.503,World Bank
+ALB,2015,gdp_pc_ppp,12425.3,World Bank
+ALB,2016,gdp_pc_ppp,13161.4686,World Bank
+ALB,2017,gdp_pc_ppp,14097.6552,World Bank
+ALB,2018,gdp_pc_ppp,15058.0756,World Bank
+ALB,2019,gdp_pc_ppp,16399.2411,World Bank
+ALB,2020,gdp_pc_ppp,16349.2674,World Bank
+ALB,2021,gdp_pc_ppp,18247.3995,World Bank
+ALB,2022,gdp_pc_ppp,22146.9047,World Bank
+ALB,2023,gdp_pc_ppp,24857.0727,World Bank
+ALB,2024,gdp_pc_ppp,26696.0338,World Bank
+ALB,2025,gdp_pc_ppp,28193.8389,World Bank
+BIH,2010,gdp_pc_ppp,9085.7647,World Bank
+BIH,2011,gdp_pc_ppp,9761.4836,World Bank
+BIH,2012,gdp_pc_ppp,10121.1278,World Bank
+BIH,2013,gdp_pc_ppp,10808.2876,World Bank
+BIH,2014,gdp_pc_ppp,11167.8525,World Bank
+BIH,2015,gdp_pc_ppp,11845.46,World Bank
+BIH,2016,gdp_pc_ppp,12899.4451,World Bank
+BIH,2017,gdp_pc_ppp,13627.0837,World Bank
+BIH,2018,gdp_pc_ppp,14858.6248,World Bank
+BIH,2019,gdp_pc_ppp,16428.7133,World Bank
+BIH,2020,gdp_pc_ppp,16369.9392,World Bank
+BIH,2021,gdp_pc_ppp,18286.6616,World Bank
+BIH,2022,gdp_pc_ppp,21651.3044,World Bank
+BIH,2023,gdp_pc_ppp,23376.3068,World Bank
+BIH,2024,gdp_pc_ppp,25148.0128,World Bank
+BIH,2025,gdp_pc_ppp,26553.8522,World Bank
+MKD,2010,gdp_pc_ppp,12174.2901,World Bank
+MKD,2011,gdp_pc_ppp,12609.4312,World Bank
+MKD,2012,gdp_pc_ppp,12919.124,World Bank
+MKD,2013,gdp_pc_ppp,13870.2367,World Bank
+MKD,2014,gdp_pc_ppp,14705.087,World Bank
+MKD,2015,gdp_pc_ppp,15262.4506,World Bank
+MKD,2016,gdp_pc_ppp,16707.5212,World Bank
+MKD,2017,gdp_pc_ppp,17421.5991,World Bank
+MKD,2018,gdp_pc_ppp,18740.8274,World Bank
+MKD,2019,gdp_pc_ppp,20664.9424,World Bank
+MKD,2020,gdp_pc_ppp,20582.6894,World Bank
+MKD,2021,gdp_pc_ppp,23119.1568,World Bank
+MKD,2022,gdp_pc_ppp,25807.6146,World Bank
+MKD,2023,gdp_pc_ppp,26790.8276,World Bank
+MKD,2024,gdp_pc_ppp,28888.1544,World Bank
+MKD,2025,gdp_pc_ppp,29682.5826,World Bank
+MNE,2010,gdp_pc_ppp,13612.3242,World Bank
+MNE,2011,gdp_pc_ppp,14347.4565,World Bank
+MNE,2012,gdp_pc_ppp,13792.4877,World Bank
+MNE,2013,gdp_pc_ppp,14692.0793,World Bank
+MNE,2014,gdp_pc_ppp,15276.0532,World Bank
+MNE,2015,gdp_pc_ppp,16091.7231,World Bank
+MNE,2016,gdp_pc_ppp,18030.1592,World Bank
+MNE,2017,gdp_pc_ppp,19356.6673,World Bank
+MNE,2018,gdp_pc_ppp,21083.6815,World Bank
+MNE,2019,gdp_pc_ppp,23705.38,World Bank
+MNE,2020,gdp_pc_ppp,20624.7888,World Bank
+MNE,2021,gdp_pc_ppp,23689.9791,World Bank
+MNE,2022,gdp_pc_ppp,28049.7293,World Bank
+MNE,2023,gdp_pc_ppp,31862.8736,World Bank
+MNE,2024,gdp_pc_ppp,34062.8242,World Bank
+MNE,2025,gdp_pc_ppp,35849.6862,World Bank
+SRB,2010,gdp_pc_ppp,13320.0602,World Bank
+SRB,2011,gdp_pc_ppp,14298.2785,World Bank
+SRB,2012,gdp_pc_ppp,14506.148,World Bank
+SRB,2013,gdp_pc_ppp,15246.9549,World Bank
+SRB,2014,gdp_pc_ppp,15296.1683,World Bank
+SRB,2015,gdp_pc_ppp,15546.3083,World Bank
+SRB,2016,gdp_pc_ppp,16455.4885,World Bank
+SRB,2017,gdp_pc_ppp,17285.4135,World Bank
+SRB,2018,gdp_pc_ppp,18469.1043,World Bank
+SRB,2019,gdp_pc_ppp,20587.2567,World Bank
+SRB,2020,gdp_pc_ppp,21013.0563,World Bank
+SRB,2021,gdp_pc_ppp,23406.3066,World Bank
+SRB,2022,gdp_pc_ppp,26142.9143,World Bank
+SRB,2023,gdp_pc_ppp,29779.453,World Bank
+SRB,2024,gdp_pc_ppp,32881.1878,World Bank
+SRB,2025,gdp_pc_ppp,34446.5957,World Bank
+XKX,2010,gdp_pc_ppp,7179.2228,World Bank
+XKX,2011,gdp_pc_ppp,7776.4739,World Bank
+XKX,2012,gdp_pc_ppp,7897.5669,World Bank
+XKX,2013,gdp_pc_ppp,8090.7594,World Bank
+XKX,2014,gdp_pc_ppp,8200.4742,World Bank
+XKX,2015,gdp_pc_ppp,8714.9197,World Bank
+XKX,2016,gdp_pc_ppp,9157.0463,World Bank
+XKX,2017,gdp_pc_ppp,9380.9401,World Bank
+XKX,2018,gdp_pc_ppp,10018.7387,World Bank
+XKX,2019,gdp_pc_ppp,10861.0532,World Bank
+XKX,2020,gdp_pc_ppp,10532.5055,World Bank
+XKX,2021,gdp_pc_ppp,12362.421,World Bank
+XKX,2022,gdp_pc_ppp,13948.6858,World Bank
+XKX,2023,gdp_pc_ppp,15817.4329,World Bank
+XKX,2024,gdp_pc_ppp,17890.3601,World Bank
+XKX,2025,gdp_pc_ppp,19212.0999,World Bank
+ALB,2010,gdp_growth,3.0412,World Bank
+ALB,2011,gdp_growth,2.7192,World Bank
+ALB,2012,gdp_growth,0.866,World Bank
+ALB,2013,gdp_growth,1.3206,World Bank
+ALB,2014,gdp_growth,1.9041,World Bank
+ALB,2015,gdp_growth,2.5525,World Bank
+ALB,2016,gdp_growth,4.5019,World Bank
+ALB,2017,gdp_growth,2.363,World Bank
+ALB,2018,gdp_growth,3.8024,World Bank
+ALB,2019,gdp_growth,1.814,World Bank
+ALB,2020,gdp_growth,-2.6562,World Bank
+ALB,2021,gdp_growth,8.9243,World Bank
+ALB,2022,gdp_growth,4.4896,World Bank
+ALB,2023,gdp_growth,4.011,World Bank
+ALB,2024,gdp_growth,4.0286,World Bank
+ALB,2025,gdp_growth,3.6601,World Bank
+BIH,2010,gdp_growth,0.8657,World Bank
+BIH,2011,gdp_growth,0.9595,World Bank
+BIH,2012,gdp_growth,-0.8218,World Bank
+BIH,2013,gdp_growth,2.3499,World Bank
+BIH,2014,gdp_growth,1.1538,World Bank
+BIH,2015,gdp_growth,4.2841,World Bank
+BIH,2016,gdp_growth,3.2423,World Bank
+BIH,2017,gdp_growth,3.2441,World Bank
+BIH,2018,gdp_growth,3.829,World Bank
+BIH,2019,gdp_growth,2.8859,World Bank
+BIH,2020,gdp_growth,-3.0151,World Bank
+BIH,2021,gdp_growth,7.3916,World Bank
+BIH,2022,gdp_growth,4.2268,World Bank
+BIH,2023,gdp_growth,1.9944,World Bank
+BIH,2024,gdp_growth,3.2268,World Bank
+BIH,2025,gdp_growth,2.4291,World Bank
+MKD,2010,gdp_growth,3.3588,World Bank
+MKD,2011,gdp_growth,2.3399,World Bank
+MKD,2012,gdp_growth,-0.4562,World Bank
+MKD,2013,gdp_growth,2.9253,World Bank
+MKD,2014,gdp_growth,3.6291,World Bank
+MKD,2015,gdp_growth,3.8559,World Bank
+MKD,2016,gdp_growth,2.8482,World Bank
+MKD,2017,gdp_growth,1.0818,World Bank
+MKD,2018,gdp_growth,2.8805,World Bank
+MKD,2019,gdp_growth,4.4237,World Bank
+MKD,2020,gdp_growth,-3.9924,World Bank
+MKD,2021,gdp_growth,5.2358,World Bank
+MKD,2022,gdp_growth,2.8449,World Bank
+MKD,2023,gdp_growth,2.5708,World Bank
+MKD,2024,gdp_growth,3.8207,World Bank
+MKD,2025,gdp_growth,3.8483,World Bank
+MNE,2010,gdp_growth,2.7756,World Bank
+MNE,2011,gdp_growth,3.4098,World Bank
+MNE,2012,gdp_growth,-2.4873,World Bank
+MNE,2013,gdp_growth,3.3861,World Bank
+MNE,2014,gdp_growth,2.3703,World Bank
+MNE,2015,gdp_growth,2.5231,World Bank
+MNE,2016,gdp_growth,3.4393,World Bank
+MNE,2017,gdp_growth,3.2167,World Bank
+MNE,2018,gdp_growth,4.7329,World Bank
+MNE,2019,gdp_growth,4.3939,World Bank
+MNE,2020,gdp_growth,-14.9926,World Bank
+MNE,2021,gdp_growth,13.0463,World Bank
+MNE,2022,gdp_growth,7.7395,World Bank
+MNE,2023,gdp_growth,6.4784,World Bank
+MNE,2024,gdp_growth,3.1641,World Bank
+MNE,2025,gdp_growth,3.3286,World Bank
+SRB,2010,gdp_growth,1.611,World Bank
+SRB,2011,gdp_growth,0.0543,World Bank
+SRB,2012,gdp_growth,-0.444,World Bank
+SRB,2013,gdp_growth,0.4516,World Bank
+SRB,2014,gdp_growth,-1.8043,World Bank
+SRB,2015,gdp_growth,1.2957,World Bank
+SRB,2016,gdp_growth,2.9752,World Bank
+SRB,2017,gdp_growth,2.3634,World Bank
+SRB,2018,gdp_growth,4.6494,World Bank
+SRB,2019,gdp_growth,4.7502,World Bank
+SRB,2020,gdp_growth,-0.95,World Bank
+SRB,2021,gdp_growth,7.9491,World Bank
+SRB,2022,gdp_growth,2.7035,World Bank
+SRB,2023,gdp_growth,3.7427,World Bank
+SRB,2024,gdp_growth,4.0375,World Bank
+SRB,2025,gdp_growth,2.15,World Bank
+XKX,2010,gdp_growth,4.94,World Bank
+XKX,2011,gdp_growth,6.3198,World Bank
+XKX,2012,gdp_growth,1.7122,World Bank
+XKX,2013,gdp_growth,5.3408,World Bank
+XKX,2014,gdp_growth,3.3488,World Bank
+XKX,2015,gdp_growth,5.9162,World Bank
+XKX,2016,gdp_growth,5.5718,World Bank
+XKX,2017,gdp_growth,4.8257,World Bank
+XKX,2018,gdp_growth,3.4066,World Bank
+XKX,2019,gdp_growth,4.7568,World Bank
+XKX,2020,gdp_growth,-5.3403,World Bank
+XKX,2021,gdp_growth,10.7457,World Bank
+XKX,2022,gdp_growth,4.2785,World Bank
+XKX,2023,gdp_growth,4.0676,World Bank
+XKX,2024,gdp_growth,4.5731,World Bank
+XKX,2025,gdp_growth,3.7806,World Bank
+ALB,2010,inflation,3.6271,World Bank
+ALB,2011,inflation,3.4281,World Bank
+ALB,2012,inflation,2.0316,World Bank
+ALB,2013,inflation,1.9376,World Bank
+ALB,2014,inflation,1.6259,World Bank
+ALB,2015,inflation,1.8962,World Bank
+ALB,2016,inflation,1.2754,World Bank
+ALB,2017,inflation,1.9867,World Bank
+ALB,2018,inflation,2.0281,World Bank
+ALB,2019,inflation,1.4111,World Bank
+ALB,2020,inflation,1.6209,World Bank
+ALB,2021,inflation,2.0415,World Bank
+ALB,2022,inflation,6.7252,World Bank
+ALB,2023,inflation,4.7583,World Bank
+ALB,2024,inflation,2.2159,World Bank
+ALB,2025,inflation,2.1462,World Bank
+BIH,2010,inflation,1.9962,World Bank
+BIH,2011,inflation,3.6712,World Bank
+BIH,2012,inflation,2.0527,World Bank
+BIH,2013,inflation,-0.093,World Bank
+BIH,2014,inflation,-0.8972,World Bank
+BIH,2015,inflation,-1.036,World Bank
+BIH,2016,inflation,-1.5841,World Bank
+BIH,2017,inflation,0.8101,World Bank
+BIH,2018,inflation,1.4171,World Bank
+BIH,2019,inflation,0.5628,World Bank
+BIH,2020,inflation,-1.0513,World Bank
+BIH,2021,inflation,1.9816,World Bank
+BIH,2022,inflation,14.0208,World Bank
+BIH,2023,inflation,6.1059,World Bank
+BIH,2024,inflation,1.6921,World Bank
+BIH,2025,inflation,3.9782,World Bank
+MKD,2010,inflation,1.51,World Bank
+MKD,2011,inflation,3.9048,World Bank
+MKD,2012,inflation,3.3161,World Bank
+MKD,2013,inflation,2.785,World Bank
+MKD,2014,inflation,-0.2817,World Bank
+MKD,2015,inflation,-0.2999,World Bank
+MKD,2016,inflation,-0.2393,World Bank
+MKD,2017,inflation,1.3516,World Bank
+MKD,2018,inflation,1.4583,World Bank
+MKD,2019,inflation,0.7664,World Bank
+MKD,2020,inflation,1.2001,World Bank
+MKD,2021,inflation,3.2307,World Bank
+MKD,2022,inflation,14.2047,World Bank
+MKD,2023,inflation,9.3619,World Bank
+MKD,2024,inflation,3.4897,World Bank
+MKD,2025,inflation,4.0725,World Bank
+MNE,2010,inflation,0.6549,World Bank
+MNE,2011,inflation,3.4501,World Bank
+MNE,2012,inflation,4.1452,World Bank
+MNE,2013,inflation,2.2059,World Bank
+MNE,2014,inflation,-0.7105,World Bank
+MNE,2015,inflation,1.5487,World Bank
+MNE,2016,inflation,-0.2714,World Bank
+MNE,2017,inflation,2.3802,World Bank
+MNE,2018,inflation,2.6112,World Bank
+MNE,2019,inflation,0.3616,World Bank
+MNE,2020,inflation,-0.2557,World Bank
+MNE,2021,inflation,2.4108,World Bank
+MNE,2022,inflation,13.0403,World Bank
+MNE,2023,inflation,8.5848,World Bank
+MNE,2024,inflation,3.3368,World Bank
+MNE,2025,inflation,3.8992,World Bank
+SRB,2010,inflation,6.1426,World Bank
+SRB,2011,inflation,11.1374,World Bank
+SRB,2012,inflation,7.3304,World Bank
+SRB,2013,inflation,7.6943,World Bank
+SRB,2014,inflation,2.0824,World Bank
+SRB,2015,inflation,1.3924,World Bank
+SRB,2016,inflation,1.1223,World Bank
+SRB,2017,inflation,3.1311,World Bank
+SRB,2018,inflation,1.9598,World Bank
+SRB,2019,inflation,1.8492,World Bank
+SRB,2020,inflation,1.5755,World Bank
+SRB,2021,inflation,4.0851,World Bank
+SRB,2022,inflation,11.9815,World Bank
+SRB,2023,inflation,12.3719,World Bank
+SRB,2024,inflation,4.6705,World Bank
+SRB,2025,inflation,3.8904,World Bank
+XKX,2010,inflation,3.4805,World Bank
+XKX,2011,inflation,7.3364,World Bank
+XKX,2012,inflation,2.4767,World Bank
+XKX,2013,inflation,1.7673,World Bank
+XKX,2014,inflation,0.429,World Bank
+XKX,2015,inflation,-0.5369,World Bank
+XKX,2016,inflation,0.2732,World Bank
+XKX,2017,inflation,1.4882,World Bank
+XKX,2018,inflation,1.0565,World Bank
+XKX,2019,inflation,2.675,World Bank
+XKX,2020,inflation,0.1954,World Bank
+XKX,2021,inflation,3.3548,World Bank
+XKX,2022,inflation,11.5805,World Bank
+XKX,2023,inflation,4.9443,World Bank
+XKX,2024,inflation,1.6194,World Bank
+XKX,2025,inflation,3.8595,World Bank
+ALB,2010,unemployment,14.086,World Bank (ILO modelled)
+ALB,2011,unemployment,13.481,World Bank (ILO modelled)
+ALB,2012,unemployment,13.376,World Bank (ILO modelled)
+ALB,2013,unemployment,15.866,World Bank (ILO modelled)
+ALB,2014,unemployment,18.055,World Bank (ILO modelled)
+ALB,2015,unemployment,17.193,World Bank (ILO modelled)
+ALB,2016,unemployment,15.418,World Bank (ILO modelled)
+ALB,2017,unemployment,13.616,World Bank (ILO modelled)
+ALB,2018,unemployment,12.304,World Bank (ILO modelled)
+ALB,2019,unemployment,11.466,World Bank (ILO modelled)
+ALB,2020,unemployment,11.639,World Bank (ILO modelled)
+ALB,2021,unemployment,11.474,World Bank (ILO modelled)
+ALB,2022,unemployment,10.785,World Bank (ILO modelled)
+ALB,2023,unemployment,10.669,World Bank (ILO modelled)
+ALB,2024,unemployment,10.689,World Bank (ILO modelled)
+ALB,2025,unemployment,10.926,World Bank (ILO modelled)
+BIH,2010,unemployment,27.312,World Bank (ILO modelled)
+BIH,2011,unemployment,27.582,World Bank (ILO modelled)
+BIH,2012,unemployment,28.01,World Bank (ILO modelled)
+BIH,2013,unemployment,27.49,World Bank (ILO modelled)
+BIH,2014,unemployment,27.517,World Bank (ILO modelled)
+BIH,2015,unemployment,27.695,World Bank (ILO modelled)
+BIH,2016,unemployment,25.408,World Bank (ILO modelled)
+BIH,2017,unemployment,20.527,World Bank (ILO modelled)
+BIH,2018,unemployment,18.4,World Bank (ILO modelled)
+BIH,2019,unemployment,15.692,World Bank (ILO modelled)
+BIH,2020,unemployment,15.868,World Bank (ILO modelled)
+BIH,2021,unemployment,14.897,World Bank (ILO modelled)
+BIH,2022,unemployment,12.657,World Bank (ILO modelled)
+BIH,2023,unemployment,10.668,World Bank (ILO modelled)
+BIH,2024,unemployment,10.69,World Bank (ILO modelled)
+BIH,2025,unemployment,11.037,World Bank (ILO modelled)
+MKD,2010,unemployment,33.135,World Bank (ILO modelled)
+MKD,2011,unemployment,31.502,World Bank (ILO modelled)
+MKD,2012,unemployment,31.096,World Bank (ILO modelled)
+MKD,2013,unemployment,29.017,World Bank (ILO modelled)
+MKD,2014,unemployment,28.215,World Bank (ILO modelled)
+MKD,2015,unemployment,26.395,World Bank (ILO modelled)
+MKD,2016,unemployment,24.312,World Bank (ILO modelled)
+MKD,2017,unemployment,22.857,World Bank (ILO modelled)
+MKD,2018,unemployment,21.208,World Bank (ILO modelled)
+MKD,2019,unemployment,17.414,World Bank (ILO modelled)
+MKD,2020,unemployment,16.575,World Bank (ILO modelled)
+MKD,2021,unemployment,15.801,World Bank (ILO modelled)
+MKD,2022,unemployment,14.476,World Bank (ILO modelled)
+MKD,2023,unemployment,13.174,World Bank (ILO modelled)
+MKD,2024,unemployment,12.265,World Bank (ILO modelled)
+MKD,2025,unemployment,12.256,World Bank (ILO modelled)
+MNE,2010,unemployment,19.649,World Bank (ILO modelled)
+MNE,2011,unemployment,19.759,World Bank (ILO modelled)
+MNE,2012,unemployment,19.808,World Bank (ILO modelled)
+MNE,2013,unemployment,19.585,World Bank (ILO modelled)
+MNE,2014,unemployment,18.054,World Bank (ILO modelled)
+MNE,2015,unemployment,17.555,World Bank (ILO modelled)
+MNE,2016,unemployment,17.732,World Bank (ILO modelled)
+MNE,2017,unemployment,16.082,World Bank (ILO modelled)
+MNE,2018,unemployment,15.19,World Bank (ILO modelled)
+MNE,2019,unemployment,15.128,World Bank (ILO modelled)
+MNE,2020,unemployment,17.878,World Bank (ILO modelled)
+MNE,2021,unemployment,16.543,World Bank (ILO modelled)
+MNE,2022,unemployment,14.851,World Bank (ILO modelled)
+MNE,2023,unemployment,13.146,World Bank (ILO modelled)
+MNE,2024,unemployment,13.206,World Bank (ILO modelled)
+MNE,2025,unemployment,13.572,World Bank (ILO modelled)
+SRB,2010,unemployment,19.204,World Bank (ILO modelled)
+SRB,2011,unemployment,22.959,World Bank (ILO modelled)
+SRB,2012,unemployment,24,World Bank (ILO modelled)
+SRB,2013,unemployment,22.154,World Bank (ILO modelled)
+SRB,2014,unemployment,19.223,World Bank (ILO modelled)
+SRB,2015,unemployment,17.66,World Bank (ILO modelled)
+SRB,2016,unemployment,15.257,World Bank (ILO modelled)
+SRB,2017,unemployment,13.477,World Bank (ILO modelled)
+SRB,2018,unemployment,12.733,World Bank (ILO modelled)
+SRB,2019,unemployment,10.395,World Bank (ILO modelled)
+SRB,2020,unemployment,9.011,World Bank (ILO modelled)
+SRB,2021,unemployment,9.843,World Bank (ILO modelled)
+SRB,2022,unemployment,8.439,World Bank (ILO modelled)
+SRB,2023,unemployment,8.268,World Bank (ILO modelled)
+SRB,2024,unemployment,7.24,World Bank (ILO modelled)
+SRB,2025,unemployment,7.123,World Bank (ILO modelled)
+XKX,2012,unemployment,30.879,World Bank (national estimate)
+XKX,2013,unemployment,29.767,World Bank (national estimate)
+XKX,2014,unemployment,35.264,World Bank (national estimate)
+XKX,2015,unemployment,32.84,World Bank (national estimate)
+XKX,2016,unemployment,27.491,World Bank (national estimate)
+XKX,2017,unemployment,30.344,World Bank (national estimate)
+XKX,2018,unemployment,27.761,World Bank (national estimate)
+XKX,2019,unemployment,25.069,World Bank (national estimate)
+XKX,2020,unemployment,25.459,World Bank (national estimate)
+XKX,2021,unemployment,20.392,World Bank (national estimate)
+XKX,2022,unemployment,12.093,World Bank (national estimate)
+XKX,2023,unemployment,10.533,World Bank (national estimate)
+XKX,2024,unemployment,10.834,World Bank (national estimate)
+ALB,2010,youth_unemployment,30.867,World Bank (ILO modelled)
+ALB,2011,youth_unemployment,22.697,World Bank (ILO modelled)
+ALB,2012,youth_unemployment,28.871,World Bank (ILO modelled)
+ALB,2013,youth_unemployment,31.207,World Bank (ILO modelled)
+ALB,2014,youth_unemployment,39.554,World Bank (ILO modelled)
+ALB,2015,youth_unemployment,39.628,World Bank (ILO modelled)
+ALB,2016,youth_unemployment,35.918,World Bank (ILO modelled)
+ALB,2017,youth_unemployment,31.184,World Bank (ILO modelled)
+ALB,2018,youth_unemployment,28.109,World Bank (ILO modelled)
+ALB,2019,youth_unemployment,26.942,World Bank (ILO modelled)
+ALB,2020,youth_unemployment,26.422,World Bank (ILO modelled)
+ALB,2021,youth_unemployment,27.089,World Bank (ILO modelled)
+ALB,2022,youth_unemployment,24.543,World Bank (ILO modelled)
+ALB,2023,youth_unemployment,25.41,World Bank (ILO modelled)
+ALB,2024,youth_unemployment,25.582,World Bank (ILO modelled)
+ALB,2025,youth_unemployment,25.567,World Bank (ILO modelled)
+BIH,2010,youth_unemployment,59.665,World Bank (ILO modelled)
+BIH,2011,youth_unemployment,59.568,World Bank (ILO modelled)
+BIH,2012,youth_unemployment,65.019,World Bank (ILO modelled)
+BIH,2013,youth_unemployment,60.919,World Bank (ILO modelled)
+BIH,2014,youth_unemployment,64.598,World Bank (ILO modelled)
+BIH,2015,youth_unemployment,65.239,World Bank (ILO modelled)
+BIH,2016,youth_unemployment,56.261,World Bank (ILO modelled)
+BIH,2017,youth_unemployment,47.925,World Bank (ILO modelled)
+BIH,2018,youth_unemployment,40.535,World Bank (ILO modelled)
+BIH,2019,youth_unemployment,35.263,World Bank (ILO modelled)
+BIH,2020,youth_unemployment,37.924,World Bank (ILO modelled)
+BIH,2021,youth_unemployment,35.816,World Bank (ILO modelled)
+BIH,2022,youth_unemployment,31.728,World Bank (ILO modelled)
+BIH,2023,youth_unemployment,27.27,World Bank (ILO modelled)
+BIH,2024,youth_unemployment,27.334,World Bank (ILO modelled)
+BIH,2025,youth_unemployment,28.201,World Bank (ILO modelled)
+MKD,2010,youth_unemployment,55.198,World Bank (ILO modelled)
+MKD,2011,youth_unemployment,55.109,World Bank (ILO modelled)
+MKD,2012,youth_unemployment,53.713,World Bank (ILO modelled)
+MKD,2013,youth_unemployment,51.588,World Bank (ILO modelled)
+MKD,2014,youth_unemployment,53.073,World Bank (ILO modelled)
+MKD,2015,youth_unemployment,47.478,World Bank (ILO modelled)
+MKD,2016,youth_unemployment,48.48,World Bank (ILO modelled)
+MKD,2017,youth_unemployment,46.759,World Bank (ILO modelled)
+MKD,2018,youth_unemployment,45.495,World Bank (ILO modelled)
+MKD,2019,youth_unemployment,35.353,World Bank (ILO modelled)
+MKD,2020,youth_unemployment,35.622,World Bank (ILO modelled)
+MKD,2021,youth_unemployment,36.097,World Bank (ILO modelled)
+MKD,2022,youth_unemployment,32.595,World Bank (ILO modelled)
+MKD,2023,youth_unemployment,29.685,World Bank (ILO modelled)
+MKD,2024,youth_unemployment,28.656,World Bank (ILO modelled)
+MKD,2025,youth_unemployment,28.75,World Bank (ILO modelled)
+MNE,2010,youth_unemployment,36.707,World Bank (ILO modelled)
+MNE,2011,youth_unemployment,37.039,World Bank (ILO modelled)
+MNE,2012,youth_unemployment,44.038,World Bank (ILO modelled)
+MNE,2013,youth_unemployment,41.825,World Bank (ILO modelled)
+MNE,2014,youth_unemployment,36.008,World Bank (ILO modelled)
+MNE,2015,youth_unemployment,37.722,World Bank (ILO modelled)
+MNE,2016,youth_unemployment,36.061,World Bank (ILO modelled)
+MNE,2017,youth_unemployment,31.846,World Bank (ILO modelled)
+MNE,2018,youth_unemployment,29.61,World Bank (ILO modelled)
+MNE,2019,youth_unemployment,25.305,World Bank (ILO modelled)
+MNE,2020,youth_unemployment,36.216,World Bank (ILO modelled)
+MNE,2021,youth_unemployment,37.399,World Bank (ILO modelled)
+MNE,2022,youth_unemployment,29.795,World Bank (ILO modelled)
+MNE,2023,youth_unemployment,23.335,World Bank (ILO modelled)
+MNE,2024,youth_unemployment,23.952,World Bank (ILO modelled)
+MNE,2025,youth_unemployment,24.438,World Bank (ILO modelled)
+SRB,2010,youth_unemployment,46.439,World Bank (ILO modelled)
+SRB,2011,youth_unemployment,51.182,World Bank (ILO modelled)
+SRB,2012,youth_unemployment,51.244,World Bank (ILO modelled)
+SRB,2013,youth_unemployment,49.464,World Bank (ILO modelled)
+SRB,2014,youth_unemployment,47.632,World Bank (ILO modelled)
+SRB,2015,youth_unemployment,43.23,World Bank (ILO modelled)
+SRB,2016,youth_unemployment,34.962,World Bank (ILO modelled)
+SRB,2017,youth_unemployment,31.905,World Bank (ILO modelled)
+SRB,2018,youth_unemployment,29.696,World Bank (ILO modelled)
+SRB,2019,youth_unemployment,27.495,World Bank (ILO modelled)
+SRB,2020,youth_unemployment,26.608,World Bank (ILO modelled)
+SRB,2021,youth_unemployment,24.498,World Bank (ILO modelled)
+SRB,2022,youth_unemployment,23.27,World Bank (ILO modelled)
+SRB,2023,youth_unemployment,24.129,World Bank (ILO modelled)
+SRB,2024,youth_unemployment,21.448,World Bank (ILO modelled)
+SRB,2025,youth_unemployment,20.926,World Bank (ILO modelled)
+XKX,2012,youth_unemployment,55.314,World Bank (national estimate)
+XKX,2013,youth_unemployment,55.874,World Bank (national estimate)
+XKX,2014,youth_unemployment,60.998,World Bank (national estimate)
+XKX,2015,youth_unemployment,57.709,World Bank (national estimate)
+XKX,2016,youth_unemployment,52.419,World Bank (national estimate)
+XKX,2017,youth_unemployment,52.749,World Bank (national estimate)
+XKX,2018,youth_unemployment,53.82,World Bank (national estimate)
+XKX,2019,youth_unemployment,49.041,World Bank (national estimate)
+XKX,2020,youth_unemployment,48.85,World Bank (national estimate)
+XKX,2021,youth_unemployment,37.792,World Bank (national estimate)
+XKX,2022,youth_unemployment,21.322,World Bank (national estimate)
+XKX,2023,youth_unemployment,17.207,World Bank (national estimate)
+XKX,2024,youth_unemployment,19.037,World Bank (national estimate)
+ALB,2010,lf_participation,55.202,World Bank (ILO modelled)
+ALB,2011,lf_participation,59.938,World Bank (ILO modelled)
+ALB,2012,lf_participation,56.995,World Bank (ILO modelled)
+ALB,2013,lf_participation,52.418,World Bank (ILO modelled)
+ALB,2014,lf_participation,53.42,World Bank (ILO modelled)
+ALB,2015,lf_participation,55.497,World Bank (ILO modelled)
+ALB,2016,lf_participation,57.314,World Bank (ILO modelled)
+ALB,2017,lf_participation,58.057,World Bank (ILO modelled)
+ALB,2018,lf_participation,59.296,World Bank (ILO modelled)
+ALB,2019,lf_participation,60.306,World Bank (ILO modelled)
+ALB,2020,lf_participation,59.367,World Bank (ILO modelled)
+ALB,2021,lf_participation,59.684,World Bank (ILO modelled)
+ALB,2022,lf_participation,62.161,World Bank (ILO modelled)
+ALB,2023,lf_participation,63.882,World Bank (ILO modelled)
+ALB,2024,lf_participation,64.006,World Bank (ILO modelled)
+ALB,2025,lf_participation,64.263,World Bank (ILO modelled)
+BIH,2010,lf_participation,51.154,World Bank (ILO modelled)
+BIH,2011,lf_participation,50.91,World Bank (ILO modelled)
+BIH,2012,lf_participation,50.68,World Bank (ILO modelled)
+BIH,2013,lf_participation,50.361,World Bank (ILO modelled)
+BIH,2014,lf_participation,50.065,World Bank (ILO modelled)
+BIH,2015,lf_participation,49.864,World Bank (ILO modelled)
+BIH,2016,lf_participation,49.624,World Bank (ILO modelled)
+BIH,2017,lf_participation,49.408,World Bank (ILO modelled)
+BIH,2018,lf_participation,49.129,World Bank (ILO modelled)
+BIH,2019,lf_participation,48.796,World Bank (ILO modelled)
+BIH,2020,lf_participation,47.468,World Bank (ILO modelled)
+BIH,2021,lf_participation,47.716,World Bank (ILO modelled)
+BIH,2022,lf_participation,48.838,World Bank (ILO modelled)
+BIH,2023,lf_participation,49.428,World Bank (ILO modelled)
+BIH,2024,lf_participation,49.241,World Bank (ILO modelled)
+BIH,2025,lf_participation,48.991,World Bank (ILO modelled)
+MKD,2010,lf_participation,53.189,World Bank (ILO modelled)
+MKD,2011,lf_participation,54.525,World Bank (ILO modelled)
+MKD,2012,lf_participation,54.271,World Bank (ILO modelled)
+MKD,2013,lf_participation,54.665,World Bank (ILO modelled)
+MKD,2014,lf_participation,54.613,World Bank (ILO modelled)
+MKD,2015,lf_participation,54.004,World Bank (ILO modelled)
+MKD,2016,lf_participation,53.44,World Bank (ILO modelled)
+MKD,2017,lf_participation,53.157,World Bank (ILO modelled)
+MKD,2018,lf_participation,52.796,World Bank (ILO modelled)
+MKD,2019,lf_participation,53.023,World Bank (ILO modelled)
+MKD,2020,lf_participation,52.107,World Bank (ILO modelled)
+MKD,2021,lf_participation,51.617,World Bank (ILO modelled)
+MKD,2022,lf_participation,52.925,World Bank (ILO modelled)
+MKD,2023,lf_participation,51.751,World Bank (ILO modelled)
+MKD,2024,lf_participation,52.202,World Bank (ILO modelled)
+MKD,2025,lf_participation,51.935,World Bank (ILO modelled)
+MNE,2010,lf_participation,48.26,World Bank (ILO modelled)
+MNE,2011,lf_participation,48.268,World Bank (ILO modelled)
+MNE,2012,lf_participation,49.436,World Bank (ILO modelled)
+MNE,2013,lf_participation,49.42,World Bank (ILO modelled)
+MNE,2014,lf_participation,51.638,World Bank (ILO modelled)
+MNE,2015,lf_participation,52.374,World Bank (ILO modelled)
+MNE,2016,lf_participation,52.748,World Bank (ILO modelled)
+MNE,2017,lf_participation,52.64,World Bank (ILO modelled)
+MNE,2018,lf_participation,53.566,World Bank (ILO modelled)
+MNE,2019,lf_participation,54.558,World Bank (ILO modelled)
+MNE,2020,lf_participation,50.373,World Bank (ILO modelled)
+MNE,2021,lf_participation,48.102,World Bank (ILO modelled)
+MNE,2022,lf_participation,55.484,World Bank (ILO modelled)
+MNE,2023,lf_participation,58.564,World Bank (ILO modelled)
+MNE,2024,lf_participation,58.234,World Bank (ILO modelled)
+MNE,2025,lf_participation,57.966,World Bank (ILO modelled)
+SRB,2010,lf_participation,49.653,World Bank (ILO modelled)
+SRB,2011,lf_participation,49.749,World Bank (ILO modelled)
+SRB,2012,lf_participation,50.154,World Bank (ILO modelled)
+SRB,2013,lf_participation,51.154,World Bank (ILO modelled)
+SRB,2014,lf_participation,51.602,World Bank (ILO modelled)
+SRB,2015,lf_participation,51.222,World Bank (ILO modelled)
+SRB,2016,lf_participation,52.972,World Bank (ILO modelled)
+SRB,2017,lf_participation,53.554,World Bank (ILO modelled)
+SRB,2018,lf_participation,53.962,World Bank (ILO modelled)
+SRB,2019,lf_participation,54.063,World Bank (ILO modelled)
+SRB,2020,lf_participation,53.373,World Bank (ILO modelled)
+SRB,2021,lf_participation,56.178,World Bank (ILO modelled)
+SRB,2022,lf_participation,57.066,World Bank (ILO modelled)
+SRB,2023,lf_participation,58.095,World Bank (ILO modelled)
+SRB,2024,lf_participation,59.162,World Bank (ILO modelled)
+SRB,2025,lf_participation,59.142,World Bank (ILO modelled)
+XKX,2012,lf_participation,33.481,World Bank (national estimate)
+XKX,2013,lf_participation,36.546,World Bank (national estimate)
+XKX,2014,lf_participation,37.158,World Bank (national estimate)
+XKX,2015,lf_participation,33.484,World Bank (national estimate)
+XKX,2016,lf_participation,34.124,World Bank (national estimate)
+XKX,2017,lf_participation,37.232,World Bank (national estimate)
+XKX,2018,lf_participation,36.252,World Bank (national estimate)
+XKX,2019,lf_participation,35.696,World Bank (national estimate)
+XKX,2020,lf_participation,33.658,World Bank (national estimate)
+XKX,2021,lf_participation,34.573,World Bank (national estimate)
+XKX,2022,lf_participation,34.035,World Bank (national estimate)
+XKX,2023,lf_participation,35.637,World Bank (national estimate)
+XKX,2024,lf_participation,37.948,World Bank (national estimate)
+ALB,2010,lf_participation_female,46.835,World Bank
+ALB,2011,lf_participation_female,52.561,World Bank
+ALB,2012,lf_participation_female,48.936,World Bank
+ALB,2013,lf_participation_female,43.783,World Bank
+ALB,2014,lf_participation_female,43.958,World Bank
+ALB,2015,lf_participation_female,47.117,World Bank
+ALB,2016,lf_participation_female,49.888,World Bank
+ALB,2017,lf_participation_female,49.736,World Bank
+ALB,2018,lf_participation_female,51.406,World Bank
+ALB,2019,lf_participation_female,52.931,World Bank
+ALB,2020,lf_participation_female,52.252,World Bank
+ALB,2021,lf_participation_female,52.523,World Bank
+ALB,2022,lf_participation_female,56.407,World Bank
+ALB,2023,lf_participation_female,57.963,World Bank
+ALB,2024,lf_participation_female,58.154,World Bank
+ALB,2025,lf_participation_female,58.567,World Bank
+BIH,2010,lf_participation_female,40.214,World Bank
+BIH,2011,lf_participation_female,39.774,World Bank
+BIH,2012,lf_participation_female,39.563,World Bank
+BIH,2013,lf_participation_female,39.306,World Bank
+BIH,2014,lf_participation_female,38.994,World Bank
+BIH,2015,lf_participation_female,38.824,World Bank
+BIH,2016,lf_participation_female,38.632,World Bank
+BIH,2017,lf_participation_female,38.558,World Bank
+BIH,2018,lf_participation_female,38.384,World Bank
+BIH,2019,lf_participation_female,38.209,World Bank
+BIH,2020,lf_participation_female,37.115,World Bank
+BIH,2021,lf_participation_female,37.416,World Bank
+BIH,2022,lf_participation_female,38.537,World Bank
+BIH,2023,lf_participation_female,39.533,World Bank
+BIH,2024,lf_participation_female,39.399,World Bank
+BIH,2025,lf_participation_female,39.241,World Bank
+MKD,2010,lf_participation_female,40.714,World Bank
+MKD,2011,lf_participation_female,42.815,World Bank
+MKD,2012,lf_participation_female,42.408,World Bank
+MKD,2013,lf_participation_female,43.551,World Bank
+MKD,2014,lf_participation_female,42.995,World Bank
+MKD,2015,lf_participation_female,42.307,World Bank
+MKD,2016,lf_participation_female,41.114,World Bank
+MKD,2017,lf_participation_female,41.241,World Bank
+MKD,2018,lf_participation_female,41.277,World Bank
+MKD,2019,lf_participation_female,42.856,World Bank
+MKD,2020,lf_participation_female,41.861,World Bank
+MKD,2021,lf_participation_female,40.931,World Bank
+MKD,2022,lf_participation_female,42.206,World Bank
+MKD,2023,lf_participation_female,42.158,World Bank
+MKD,2024,lf_participation_female,42.884,World Bank
+MKD,2025,lf_participation_female,42.742,World Bank
+MNE,2010,lf_participation_female,41.589,World Bank
+MNE,2011,lf_participation_female,41.589,World Bank
+MNE,2012,lf_participation_female,42.801,World Bank
+MNE,2013,lf_participation_female,42.866,World Bank
+MNE,2014,lf_participation_female,45.008,World Bank
+MNE,2015,lf_participation_female,46.123,World Bank
+MNE,2016,lf_participation_female,45.699,World Bank
+MNE,2017,lf_participation_female,45.296,World Bank
+MNE,2018,lf_participation_female,45.52,World Bank
+MNE,2019,lf_participation_female,46.888,World Bank
+MNE,2020,lf_participation_female,43.343,World Bank
+MNE,2021,lf_participation_female,41.433,World Bank
+MNE,2022,lf_participation_female,48.489,World Bank
+MNE,2023,lf_participation_female,51.777,World Bank
+MNE,2024,lf_participation_female,51.429,World Bank
+MNE,2025,lf_participation_female,51.246,World Bank
+SRB,2010,lf_participation_female,41.802,World Bank
+SRB,2011,lf_participation_female,41.669,World Bank
+SRB,2012,lf_participation_female,42.013,World Bank
+SRB,2013,lf_participation_female,43.063,World Bank
+SRB,2014,lf_participation_female,43.683,World Bank
+SRB,2015,lf_participation_female,43.295,World Bank
+SRB,2016,lf_participation_female,45.271,World Bank
+SRB,2017,lf_participation_female,46.067,World Bank
+SRB,2018,lf_participation_female,46.379,World Bank
+SRB,2019,lf_participation_female,46.746,World Bank
+SRB,2020,lf_participation_female,46.159,World Bank
+SRB,2021,lf_participation_female,49.002,World Bank
+SRB,2022,lf_participation_female,50.142,World Bank
+SRB,2023,lf_participation_female,51.414,World Bank
+SRB,2024,lf_participation_female,52.619,World Bank
+SRB,2025,lf_participation_female,52.629,World Bank
+ALB,2010,remittances_pct_gdp,13.0629,World Bank
+ALB,2011,remittances_pct_gdp,11.8829,World Bank
+ALB,2012,remittances_pct_gdp,11.533,World Bank
+ALB,2013,remittances_pct_gdp,9.987,World Bank
+ALB,2014,remittances_pct_gdp,10.6894,World Bank
+ALB,2015,remittances_pct_gdp,11.219,World Bank
+ALB,2016,remittances_pct_gdp,10.8063,World Bank
+ALB,2017,remittances_pct_gdp,9.9035,World Bank
+ALB,2018,remittances_pct_gdp,9.4798,World Bank
+ALB,2019,remittances_pct_gdp,9.4748,World Bank
+ALB,2020,remittances_pct_gdp,9.5821,World Bank
+ALB,2021,remittances_pct_gdp,9.5114,World Bank
+ALB,2022,remittances_pct_gdp,9.1737,World Bank
+ALB,2023,remittances_pct_gdp,8.6644,World Bank
+ALB,2024,remittances_pct_gdp,8.414,World Bank
+ALB,2025,remittances_pct_gdp,8.3987,World Bank
+BIH,2010,remittances_pct_gdp,10.6094,World Bank
+BIH,2011,remittances_pct_gdp,10.5031,World Bank
+BIH,2012,remittances_pct_gdp,10.7142,World Bank
+BIH,2013,remittances_pct_gdp,10.7705,World Bank
+BIH,2014,remittances_pct_gdp,11.3539,World Bank
+BIH,2015,remittances_pct_gdp,10.9795,World Bank
+BIH,2016,remittances_pct_gdp,10.7846,World Bank
+BIH,2017,remittances_pct_gdp,11.0053,World Bank
+BIH,2018,remittances_pct_gdp,11.047,World Bank
+BIH,2019,remittances_pct_gdp,11.3881,World Bank
+BIH,2020,remittances_pct_gdp,9.5473,World Bank
+BIH,2021,remittances_pct_gdp,10.4675,World Bank
+BIH,2022,remittances_pct_gdp,10.496,World Bank
+BIH,2023,remittances_pct_gdp,10.2333,World Bank
+BIH,2024,remittances_pct_gdp,10.5063,World Bank
+BIH,2025,remittances_pct_gdp,10.4294,World Bank
+MKD,2010,remittances_pct_gdp,13.7356,World Bank
+MKD,2011,remittances_pct_gdp,13.7313,World Bank
+MKD,2012,remittances_pct_gdp,15.1657,World Bank
+MKD,2013,remittances_pct_gdp,13.7492,World Bank
+MKD,2014,remittances_pct_gdp,13.6721,World Bank
+MKD,2015,remittances_pct_gdp,12.9495,World Bank
+MKD,2016,remittances_pct_gdp,12.4023,World Bank
+MKD,2017,remittances_pct_gdp,12.0154,World Bank
+MKD,2018,remittances_pct_gdp,12.0343,World Bank
+MKD,2019,remittances_pct_gdp,11.8181,World Bank
+MKD,2020,remittances_pct_gdp,10.0026,World Bank
+MKD,2021,remittances_pct_gdp,11.5202,World Bank
+MKD,2022,remittances_pct_gdp,12.4449,World Bank
+MKD,2023,remittances_pct_gdp,11.678,World Bank
+MKD,2024,remittances_pct_gdp,10.6393,World Bank
+MKD,2025,remittances_pct_gdp,9.9277,World Bank
+MNE,2010,remittances_pct_gdp,10.055,World Bank
+MNE,2011,remittances_pct_gdp,11.3067,World Bank
+MNE,2012,remittances_pct_gdp,12.4637,World Bank
+MNE,2013,remittances_pct_gdp,12.3314,World Bank
+MNE,2014,remittances_pct_gdp,11.8646,World Bank
+MNE,2015,remittances_pct_gdp,11.7115,World Bank
+MNE,2016,remittances_pct_gdp,11.0349,World Bank
+MNE,2017,remittances_pct_gdp,10.8868,World Bank
+MNE,2018,remittances_pct_gdp,10.8385,World Bank
+MNE,2019,remittances_pct_gdp,10.6556,World Bank
+MNE,2020,remittances_pct_gdp,12.6886,World Bank
+MNE,2021,remittances_pct_gdp,13.605,World Bank
+MNE,2022,remittances_pct_gdp,13.2617,World Bank
+MNE,2023,remittances_pct_gdp,10.5316,World Bank
+MNE,2024,remittances_pct_gdp,10.3356,World Bank
+MNE,2025,remittances_pct_gdp,9.6,World Bank
+SRB,2010,remittances_pct_gdp,9.4574,World Bank
+SRB,2011,remittances_pct_gdp,7.7286,World Bank
+SRB,2012,remittances_pct_gdp,7.863,World Bank
+SRB,2013,remittances_pct_gdp,7.9769,World Bank
+SRB,2014,remittances_pct_gdp,7.5254,World Bank
+SRB,2015,remittances_pct_gdp,8.1614,World Bank
+SRB,2016,remittances_pct_gdp,7.5911,World Bank
+SRB,2017,remittances_pct_gdp,7.8082,World Bank
+SRB,2018,remittances_pct_gdp,8.4217,World Bank
+SRB,2019,remittances_pct_gdp,7.8677,World Bank
+SRB,2020,remittances_pct_gdp,6.9237,World Bank
+SRB,2021,remittances_pct_gdp,6.9494,World Bank
+SRB,2022,remittances_pct_gdp,8.5379,World Bank
+SRB,2023,remittances_pct_gdp,7.0955,World Bank
+SRB,2024,remittances_pct_gdp,6.416,World Bank
+SRB,2025,remittances_pct_gdp,6.4577,World Bank
+XKX,2010,remittances_pct_gdp,18.8377,World Bank
+XKX,2011,remittances_pct_gdp,15.6644,World Bank
+XKX,2012,remittances_pct_gdp,15.3422,World Bank
+XKX,2013,remittances_pct_gdp,15.7141,World Bank
+XKX,2014,remittances_pct_gdp,15.5341,World Bank
+XKX,2015,remittances_pct_gdp,15.4295,World Bank
+XKX,2016,remittances_pct_gdp,14.7516,World Bank
+XKX,2017,remittances_pct_gdp,15.4869,World Bank
+XKX,2018,remittances_pct_gdp,15.6843,World Bank
+XKX,2019,remittances_pct_gdp,15.8116,World Bank
+XKX,2020,remittances_pct_gdp,18.5673,World Bank
+XKX,2021,remittances_pct_gdp,18.0095,World Bank
+XKX,2022,remittances_pct_gdp,17.2173,World Bank
+XKX,2023,remittances_pct_gdp,17.509,World Bank
+XKX,2024,remittances_pct_gdp,17.2874,World Bank
+XKX,2025,remittances_pct_gdp,17.2751,World Bank
+ALB,2010,remittances_usd,1586574271.3564,World Bank
+ALB,2011,remittances_usd,1552078514.3404,World Bank
+ALB,2012,remittances_usd,1419772515.4303,World Bank
+ALB,2013,remittances_usd,1281848113.7531,World Bank
+ALB,2014,remittances_usd,1421007454.3659,World Bank
+ALB,2015,remittances_usd,1290863508.094,World Bank
+ALB,2016,remittances_usd,1306009166.925,World Bank
+ALB,2017,remittances_usd,1311822432.138,World Bank
+ALB,2018,remittances_usd,1458210055.8531,World Bank
+ALB,2019,remittances_usd,1472812241.6104,World Bank
+ALB,2020,remittances_usd,1465987212.491,World Bank
+ALB,2021,remittances_usd,1718355918.3218,World Bank
+ALB,2022,remittances_usd,1745245135.7665,World Bank
+ALB,2023,remittances_usd,2036169283.2904,World Bank
+ALB,2024,remittances_usd,2274440593.6003,World Bank
+ALB,2025,remittances_usd,2562575021.9663,World Bank
+BIH,2010,remittances_usd,1822304847.0247,World Bank
+BIH,2011,remittances_usd,1958230199.6297,World Bank
+BIH,2012,remittances_usd,1845715376.7001,World Bank
+BIH,2013,remittances_usd,1957987470.1827,World Bank
+BIH,2014,remittances_usd,2107139724.5689,World Bank
+BIH,2015,remittances_usd,1801111957.9125,World Bank
+BIH,2016,remittances_usd,1845995097.1248,World Bank
+BIH,2017,remittances_usd,2016872694.9404,World Bank
+BIH,2018,remittances_usd,2262876954.4991,World Bank
+BIH,2019,remittances_usd,2332570551.4136,World Bank
+BIH,2020,remittances_usd,1931039749.0551,World Bank
+BIH,2021,remittances_usd,2477948499.8138,World Bank
+BIH,2022,remittances_usd,2575161876.7613,World Bank
+BIH,2023,remittances_usd,2823600740.5249,World Bank
+BIH,2024,remittances_usd,3124286487.1551,World Bank
+BIH,2025,remittances_usd,3494873604.3993,World Bank
+MKD,2010,remittances_usd,1292130847.4744,World Bank
+MKD,2011,remittances_usd,1441053319.6792,World Bank
+MKD,2012,remittances_usd,1477933050.6316,World Bank
+MKD,2013,remittances_usd,1487342939.3844,World Bank
+MKD,2014,remittances_usd,1553465521.2217,World Bank
+MKD,2015,remittances_usd,1303299332.5338,World Bank
+MKD,2016,remittances_usd,1323630247.9151,World Bank
+MKD,2017,remittances_usd,1358588262.1202,World Bank
+MKD,2018,remittances_usd,1549497971.9151,World Bank
+MKD,2019,remittances_usd,1522427611.0571,World Bank
+MKD,2020,remittances_usd,1274863256.3333,World Bank
+MKD,2021,remittances_usd,1683869375.8326,World Bank
+MKD,2022,remittances_usd,1848107740.7643,World Bank
+MKD,2023,remittances_usd,1956472958.417,World Bank
+MKD,2024,remittances_usd,1929976831.1196,World Bank
+MKD,2025,remittances_usd,2007585664.6569,World Bank
+MNE,2010,remittances_usd,415967090.4468,World Bank
+MNE,2011,remittances_usd,509607732.2205,World Bank
+MNE,2012,remittances_usd,507500921.4435,World Bank
+MNE,2013,remittances_usd,545308440.0536,World Bank
+MNE,2014,remittances_usd,543354188.5527,World Bank
+MNE,2015,remittances_usd,469734652.3346,World Bank
+MNE,2016,remittances_usd,480844129.1013,World Bank
+MNE,2017,remittances_usd,522997313.491,World Bank
+MNE,2018,remittances_usd,588907941.5675,World Bank
+MNE,2019,remittances_usd,584315521.9174,World Bank
+MNE,2020,remittances_usd,600703223.7551,World Bank
+MNE,2021,remittances_usd,792208806.4856,World Bank
+MNE,2022,remittances_usd,830145183.7271,World Bank
+MNE,2023,remittances_usd,804960776.4831,World Bank
+MNE,2024,remittances_usd,855194696.7014,World Bank
+MNE,2025,remittances_usd,897010791.234,World Bank
+SRB,2010,remittances_usd,4117446496.1143,World Bank
+SRB,2011,remittances_usd,3960970272.1748,World Bank
+SRB,2012,remittances_usd,3546455139.876,World Bank
+SRB,2013,remittances_usd,4024794307.0054,World Bank
+SRB,2014,remittances_usd,3696031997.1713,World Bank
+SRB,2015,remittances_usd,3370435504.0596,World Bank
+SRB,2016,remittances_usd,3205371733.8394,World Bank
+SRB,2017,remittances_usd,3589629282.3923,World Bank
+SRB,2018,remittances_usd,4445606867.0872,World Bank
+SRB,2019,remittances_usd,4237925900.8037,World Bank
+SRB,2020,remittances_usd,3868521647.5131,World Bank
+SRB,2021,remittances_usd,4597739283.3837,World Bank
+SRB,2022,remittances_usd,5704184319.3169,World Bank
+SRB,2023,remittances_usd,5772222602.6082,World Bank
+SRB,2024,remittances_usd,5788685952.6026,World Bank
+SRB,2025,remittances_usd,6557615144.8215,World Bank
+XKX,2010,remittances_usd,1006678234.7252,World Bank
+XKX,2011,remittances_usd,993376669.8146,World Bank
+XKX,2012,remittances_usd,945613495.6509,World Bank
+XKX,2013,remittances_usd,1058396182.1613,World Bank
+XKX,2014,remittances_usd,1098945957.0148,World Bank
+XKX,2015,remittances_usd,971416387.7501,World Bank
+XKX,2016,remittances_usd,985798459.3482,World Bank
+XKX,2017,remittances_usd,1112078353.8424,World Bank
+XKX,2018,remittances_usd,1235727938.3115,World Bank
+XKX,2019,remittances_usd,1248990731.0196,World Bank
+XKX,2020,remittances_usd,1436087663.9719,World Bank
+XKX,2021,remittances_usd,1695069653.7904,World Bank
+XKX,2022,remittances_usd,1612854276.2532,World Bank
+XKX,2023,remittances_usd,1832626789.9885,World Bank
+XKX,2024,remittances_usd,1936719155.0645,World Bank
+XKX,2025,remittances_usd,2156160683.3101,World Bank
+ALB,2010,exports_pct_gdp,27.4756,World Bank
+ALB,2011,exports_pct_gdp,28.8595,World Bank
+ALB,2012,exports_pct_gdp,28.9594,World Bank
+ALB,2013,exports_pct_gdp,28.7835,World Bank
+ALB,2014,exports_pct_gdp,28.074,World Bank
+ALB,2015,exports_pct_gdp,26.985,World Bank
+ALB,2016,exports_pct_gdp,28.4398,World Bank
+ALB,2017,exports_pct_gdp,31.0304,World Bank
+ALB,2018,exports_pct_gdp,31.1084,World Bank
+ALB,2019,exports_pct_gdp,31.0168,World Bank
+ALB,2020,exports_pct_gdp,22.4558,World Bank
+ALB,2021,exports_pct_gdp,30.9789,World Bank
+ALB,2022,exports_pct_gdp,36.8768,World Bank
+ALB,2023,exports_pct_gdp,37.9538,World Bank
+ALB,2024,exports_pct_gdp,36.2927,World Bank
+ALB,2025,exports_pct_gdp,37.0489,World Bank
+BIH,2010,exports_pct_gdp,29.6955,World Bank
+BIH,2011,exports_pct_gdp,32.036,World Bank
+BIH,2012,exports_pct_gdp,32.3505,World Bank
+BIH,2013,exports_pct_gdp,33.743,World Bank
+BIH,2014,exports_pct_gdp,33.9891,World Bank
+BIH,2015,exports_pct_gdp,35.1149,World Bank
+BIH,2016,exports_pct_gdp,35.9087,World Bank
+BIH,2017,exports_pct_gdp,40.3244,World Bank
+BIH,2018,exports_pct_gdp,41.9846,World Bank
+BIH,2019,exports_pct_gdp,40.0401,World Bank
+BIH,2020,exports_pct_gdp,34.5919,World Bank
+BIH,2021,exports_pct_gdp,42.8226,World Bank
+BIH,2022,exports_pct_gdp,48.3099,World Bank
+BIH,2023,exports_pct_gdp,43.9394,World Bank
+BIH,2024,exports_pct_gdp,40.7186,World Bank
+BIH,2025,exports_pct_gdp,39.8548,World Bank
+MKD,2010,exports_pct_gdp,39.7899,World Bank
+MKD,2011,exports_pct_gdp,47.1244,World Bank
+MKD,2012,exports_pct_gdp,45.3745,World Bank
+MKD,2013,exports_pct_gdp,43.3964,World Bank
+MKD,2014,exports_pct_gdp,47.6629,World Bank
+MKD,2015,exports_pct_gdp,48.7381,World Bank
+MKD,2016,exports_pct_gdp,50.6639,World Bank
+MKD,2017,exports_pct_gdp,55.1459,World Bank
+MKD,2018,exports_pct_gdp,65.0191,World Bank
+MKD,2019,exports_pct_gdp,65.8116,World Bank
+MKD,2020,exports_pct_gdp,59.2804,World Bank
+MKD,2021,exports_pct_gdp,67.4567,World Bank
+MKD,2022,exports_pct_gdp,73.4175,World Bank
+MKD,2023,exports_pct_gdp,68.9714,World Bank
+MKD,2024,exports_pct_gdp,62.9413,World Bank
+MKD,2025,exports_pct_gdp,60.8024,World Bank
+MNE,2010,exports_pct_gdp,36.7148,World Bank
+MNE,2011,exports_pct_gdp,42.4417,World Bank
+MNE,2012,exports_pct_gdp,42.2205,World Bank
+MNE,2013,exports_pct_gdp,41.7507,World Bank
+MNE,2014,exports_pct_gdp,40.2683,World Bank
+MNE,2015,exports_pct_gdp,42.7284,World Bank
+MNE,2016,exports_pct_gdp,40.782,World Bank
+MNE,2017,exports_pct_gdp,41.5011,World Bank
+MNE,2018,exports_pct_gdp,43.4586,World Bank
+MNE,2019,exports_pct_gdp,44.3238,World Bank
+MNE,2020,exports_pct_gdp,26.2522,World Bank
+MNE,2021,exports_pct_gdp,43.1194,World Bank
+MNE,2022,exports_pct_gdp,51.3449,World Bank
+MNE,2023,exports_pct_gdp,49.229,World Bank
+MNE,2024,exports_pct_gdp,43.7471,World Bank
+MNE,2025,exports_pct_gdp,39.5977,World Bank
+SRB,2010,exports_pct_gdp,30.9882,World Bank
+SRB,2011,exports_pct_gdp,31.7236,World Bank
+SRB,2012,exports_pct_gdp,34.4246,World Bank
+SRB,2013,exports_pct_gdp,38.2273,World Bank
+SRB,2014,exports_pct_gdp,40.3232,World Bank
+SRB,2015,exports_pct_gdp,43.3851,World Bank
+SRB,2016,exports_pct_gdp,46.4537,World Bank
+SRB,2017,exports_pct_gdp,48.1325,World Bank
+SRB,2018,exports_pct_gdp,48.6702,World Bank
+SRB,2019,exports_pct_gdp,48.961,World Bank
+SRB,2020,exports_pct_gdp,46.1051,World Bank
+SRB,2021,exports_pct_gdp,52.3404,World Bank
+SRB,2022,exports_pct_gdp,60.7382,World Bank
+SRB,2023,exports_pct_gdp,55.0701,World Bank
+SRB,2024,exports_pct_gdp,53.5041,World Bank
+SRB,2025,exports_pct_gdp,53.5532,World Bank
+XKX,2010,exports_pct_gdp,21.6692,World Bank
+XKX,2011,exports_pct_gdp,24.952,World Bank
+XKX,2012,exports_pct_gdp,24.522,World Bank
+XKX,2013,exports_pct_gdp,23.0039,World Bank
+XKX,2014,exports_pct_gdp,23.5269,World Bank
+XKX,2015,exports_pct_gdp,22.4514,World Bank
+XKX,2016,exports_pct_gdp,23.8274,World Bank
+XKX,2017,exports_pct_gdp,27.3288,World Bank
+XKX,2018,exports_pct_gdp,29.0535,World Bank
+XKX,2019,exports_pct_gdp,29.3126,World Bank
+XKX,2020,exports_pct_gdp,21.6951,World Bank
+XKX,2021,exports_pct_gdp,33.4092,World Bank
+XKX,2022,exports_pct_gdp,38.6257,World Bank
+XKX,2023,exports_pct_gdp,39.6405,World Bank
+XKX,2024,exports_pct_gdp,41.7484,World Bank
+XKX,2025,exports_pct_gdp,47.6034,World Bank
+ALB,2010,imports_pct_gdp,47.6894,World Bank
+ALB,2011,imports_pct_gdp,51.298,World Bank
+ALB,2012,imports_pct_gdp,47.6087,World Bank
+ALB,2013,imports_pct_gdp,46.7417,World Bank
+ALB,2014,imports_pct_gdp,46.9623,World Bank
+ALB,2015,imports_pct_gdp,44.0724,World Bank
+ALB,2016,imports_pct_gdp,44.9809,World Bank
+ALB,2017,imports_pct_gdp,45.8279,World Bank
+ALB,2018,imports_pct_gdp,44.572,World Bank
+ALB,2019,imports_pct_gdp,44.562,World Bank
+ALB,2020,imports_pct_gdp,36.8405,World Bank
+ALB,2021,imports_pct_gdp,44.373,World Bank
+ALB,2022,imports_pct_gdp,47.4829,World Bank
+ALB,2023,imports_pct_gdp,43.9168,World Bank
+ALB,2024,imports_pct_gdp,43.179,World Bank
+ALB,2025,imports_pct_gdp,42.5586,World Bank
+BIH,2010,imports_pct_gdp,51.2727,World Bank
+BIH,2011,imports_pct_gdp,55.8004,World Bank
+BIH,2012,imports_pct_gdp,55.7946,World Bank
+BIH,2013,imports_pct_gdp,54.1882,World Bank
+BIH,2014,imports_pct_gdp,56.5632,World Bank
+BIH,2015,imports_pct_gdp,53.1771,World Bank
+BIH,2016,imports_pct_gdp,52.3353,World Bank
+BIH,2017,imports_pct_gdp,56.3215,World Bank
+BIH,2018,imports_pct_gdp,56.4475,World Bank
+BIH,2019,imports_pct_gdp,54.4761,World Bank
+BIH,2020,imports_pct_gdp,47.9298,World Bank
+BIH,2021,imports_pct_gdp,53.9165,World Bank
+BIH,2022,imports_pct_gdp,61.9612,World Bank
+BIH,2023,imports_pct_gdp,55.7935,World Bank
+BIH,2024,imports_pct_gdp,54.2222,World Bank
+BIH,2025,imports_pct_gdp,52.5415,World Bank
+MKD,2010,imports_pct_gdp,58.0914,World Bank
+MKD,2011,imports_pct_gdp,66.0676,World Bank
+MKD,2012,imports_pct_gdp,66.8407,World Bank
+MKD,2013,imports_pct_gdp,61.4607,World Bank
+MKD,2014,imports_pct_gdp,64.8752,World Bank
+MKD,2015,imports_pct_gdp,64.9605,World Bank
+MKD,2016,imports_pct_gdp,65.5217,World Bank
+MKD,2017,imports_pct_gdp,68.9916,World Bank
+MKD,2018,imports_pct_gdp,75.3336,World Bank
+MKD,2019,imports_pct_gdp,77.973,World Bank
+MKD,2020,imports_pct_gdp,71.1438,World Bank
+MKD,2021,imports_pct_gdp,80.96,World Bank
+MKD,2022,imports_pct_gdp,90.8389,World Bank
+MKD,2023,imports_pct_gdp,78.9362,World Bank
+MKD,2024,imports_pct_gdp,73.1166,World Bank
+MKD,2025,imports_pct_gdp,72.4618,World Bank
+MNE,2010,imports_pct_gdp,62.1537,World Bank
+MNE,2011,imports_pct_gdp,64.311,World Bank
+MNE,2012,imports_pct_gdp,66.5595,World Bank
+MNE,2013,imports_pct_gdp,62.0353,World Bank
+MNE,2014,imports_pct_gdp,60.1701,World Bank
+MNE,2015,imports_pct_gdp,61.3967,World Bank
+MNE,2016,imports_pct_gdp,63.354,World Bank
+MNE,2017,imports_pct_gdp,65.2103,World Bank
+MNE,2018,imports_pct_gdp,67.6404,World Bank
+MNE,2019,imports_pct_gdp,65.6923,World Bank
+MNE,2020,imports_pct_gdp,61.609,World Bank
+MNE,2021,imports_pct_gdp,62.5999,World Bank
+MNE,2022,imports_pct_gdp,74.111,World Bank
+MNE,2023,imports_pct_gdp,67.5776,World Bank
+MNE,2024,imports_pct_gdp,66.197,World Bank
+MNE,2025,imports_pct_gdp,65.6151,World Bank
+SRB,2010,imports_pct_gdp,42.7206,World Bank
+SRB,2011,imports_pct_gdp,44.0258,World Bank
+SRB,2012,imports_pct_gdp,47.6521,World Bank
+SRB,2013,imports_pct_gdp,46.105,World Bank
+SRB,2014,imports_pct_gdp,48.0583,World Bank
+SRB,2015,imports_pct_gdp,50.143,World Bank
+SRB,2016,imports_pct_gdp,51.237,World Bank
+SRB,2017,imports_pct_gdp,54.608,World Bank
+SRB,2018,imports_pct_gdp,56.8935,World Bank
+SRB,2019,imports_pct_gdp,58.6163,World Bank
+SRB,2020,imports_pct_gdp,54.2194,World Bank
+SRB,2021,imports_pct_gdp,60.0019,World Bank
+SRB,2022,imports_pct_gdp,71.1751,World Bank
+SRB,2023,imports_pct_gdp,59.4126,World Bank
+SRB,2024,imports_pct_gdp,58.0548,World Bank
+SRB,2025,imports_pct_gdp,57.7973,World Bank
+XKX,2010,imports_pct_gdp,60.5083,World Bank
+XKX,2011,imports_pct_gdp,61.1997,World Bank
+XKX,2012,imports_pct_gdp,56.8419,World Bank
+XKX,2013,imports_pct_gdp,52.0996,World Bank
+XKX,2014,imports_pct_gdp,53.5492,World Bank
+XKX,2015,imports_pct_gdp,51.569,World Bank
+XKX,2016,imports_pct_gdp,51.1914,World Bank
+XKX,2017,imports_pct_gdp,53.0813,World Bank
+XKX,2018,imports_pct_gdp,57.2616,World Bank
+XKX,2019,imports_pct_gdp,56.4408,World Bank
+XKX,2020,imports_pct_gdp,53.9129,World Bank
+XKX,2021,imports_pct_gdp,65.2292,World Bank
+XKX,2022,imports_pct_gdp,71.3864,World Bank
+XKX,2023,imports_pct_gdp,70.3114,World Bank
+XKX,2024,imports_pct_gdp,72.0413,World Bank
+XKX,2025,imports_pct_gdp,76.6416,World Bank
+ALB,2010,fdi_pct_gdp,8.9736,World Bank
+ALB,2011,fdi_pct_gdp,8.0291,World Bank
+ALB,2012,fdi_pct_gdp,7.457,World Bank
+ALB,2013,fdi_pct_gdp,9.7712,World Bank
+ALB,2014,fdi_pct_gdp,8.6502,World Bank
+ALB,2015,fdi_pct_gdp,8.6005,World Bank
+ALB,2016,fdi_pct_gdp,8.6416,World Bank
+ALB,2017,fdi_pct_gdp,7.7212,World Bank
+ALB,2018,fdi_pct_gdp,7.8297,World Bank
+ALB,2019,fdi_pct_gdp,7.7263,World Bank
+ALB,2020,fdi_pct_gdp,6.9922,World Bank
+ALB,2021,fdi_pct_gdp,6.7451,World Bank
+ALB,2022,fdi_pct_gdp,7.5765,World Bank
+ALB,2023,fdi_pct_gdp,6.8977,World Bank
+ALB,2024,fdi_pct_gdp,6.3269,World Bank
+ALB,2025,fdi_pct_gdp,6.0731,World Bank
+BIH,2010,fdi_pct_gdp,2.584,World Bank
+BIH,2011,fdi_pct_gdp,2.5295,World Bank
+BIH,2012,fdi_pct_gdp,2.2754,World Bank
+BIH,2013,fdi_pct_gdp,1.7234,World Bank
+BIH,2014,fdi_pct_gdp,2.9359,World Bank
+BIH,2015,fdi_pct_gdp,2.3353,World Bank
+BIH,2016,fdi_pct_gdp,1.8298,World Bank
+BIH,2017,fdi_pct_gdp,2.7798,World Bank
+BIH,2018,fdi_pct_gdp,2.9378,World Bank
+BIH,2019,fdi_pct_gdp,2.1866,World Bank
+BIH,2020,fdi_pct_gdp,2.3894,World Bank
+BIH,2021,fdi_pct_gdp,3.2423,World Bank
+BIH,2022,fdi_pct_gdp,3.7883,World Bank
+BIH,2023,fdi_pct_gdp,4.1792,World Bank
+BIH,2024,fdi_pct_gdp,3.2696,World Bank
+BIH,2025,fdi_pct_gdp,2.5411,World Bank
+MKD,2010,fdi_pct_gdp,3.2044,World Bank
+MKD,2011,fdi_pct_gdp,4.8398,World Bank
+MKD,2012,fdi_pct_gdp,3.4674,World Bank
+MKD,2013,fdi_pct_gdp,3.7204,World Bank
+MKD,2014,fdi_pct_gdp,0.5358,World Bank
+MKD,2015,fdi_pct_gdp,2.947,World Bank
+MKD,2016,fdi_pct_gdp,5.1476,World Bank
+MKD,2017,fdi_pct_gdp,3.3673,World Bank
+MKD,2018,fdi_pct_gdp,5.0385,World Bank
+MKD,2019,fdi_pct_gdp,4.2656,World Bank
+MKD,2020,fdi_pct_gdp,0.0604,World Bank
+MKD,2021,fdi_pct_gdp,4.7634,World Bank
+MKD,2022,fdi_pct_gdp,5.7517,World Bank
+MKD,2023,fdi_pct_gdp,3.829,World Bank
+MKD,2024,fdi_pct_gdp,5.826,World Bank
+MKD,2025,fdi_pct_gdp,3.1799,World Bank
+MNE,2010,fdi_pct_gdp,18.3289,World Bank
+MNE,2011,fdi_pct_gdp,12.3507,World Bank
+MNE,2012,fdi_pct_gdp,15.1806,World Bank
+MNE,2013,fdi_pct_gdp,10.096,World Bank
+MNE,2014,fdi_pct_gdp,10.8523,World Bank
+MNE,2015,fdi_pct_gdp,17.4489,World Bank
+MNE,2016,fdi_pct_gdp,5.2026,World Bank
+MNE,2017,fdi_pct_gdp,11.6709,World Bank
+MNE,2018,fdi_pct_gdp,8.9382,World Bank
+MNE,2019,fdi_pct_gdp,7.6152,World Bank
+MNE,2020,fdi_pct_gdp,11.2142,World Bank
+MNE,2021,fdi_pct_gdp,11.914,World Bank
+MNE,2022,fdi_pct_gdp,13.9393,World Bank
+MNE,2023,fdi_pct_gdp,6.8801,World Bank
+MNE,2024,fdi_pct_gdp,7.2445,World Bank
+MNE,2025,fdi_pct_gdp,7.2555,World Bank
+SRB,2010,fdi_pct_gdp,3.8893,World Bank
+SRB,2011,fdi_pct_gdp,9.6203,World Bank
+SRB,2012,fdi_pct_gdp,2.8276,World Bank
+SRB,2013,fdi_pct_gdp,4.0814,World Bank
+SRB,2014,fdi_pct_gdp,4.0712,World Bank
+SRB,2015,fdi_pct_gdp,5.6738,World Bank
+SRB,2016,fdi_pct_gdp,5.5777,World Bank
+SRB,2017,fdi_pct_gdp,6.2964,World Bank
+SRB,2018,fdi_pct_gdp,7.7137,World Bank
+SRB,2019,fdi_pct_gdp,7.9249,World Bank
+SRB,2020,fdi_pct_gdp,6.2387,World Bank
+SRB,2021,fdi_pct_gdp,6.9531,World Bank
+SRB,2022,fdi_pct_gdp,6.9035,World Bank
+SRB,2023,fdi_pct_gdp,6.0694,World Bank
+SRB,2024,fdi_pct_gdp,6.272,World Bank
+SRB,2025,fdi_pct_gdp,3.6358,World Bank
+XKX,2010,fdi_pct_gdp,9.1702,World Bank
+XKX,2011,fdi_pct_gdp,8.4415,World Bank
+XKX,2012,fdi_pct_gdp,4.7553,World Bank
+XKX,2013,fdi_pct_gdp,5.5156,World Bank
+XKX,2014,fdi_pct_gdp,2.8255,World Bank
+XKX,2015,fdi_pct_gdp,5.4536,World Bank
+XKX,2016,fdi_pct_gdp,3.648,World Bank
+XKX,2017,fdi_pct_gdp,3.9945,World Bank
+XKX,2018,fdi_pct_gdp,4.0431,World Bank
+XKX,2019,fdi_pct_gdp,3.609,World Bank
+XKX,2020,fdi_pct_gdp,5.1021,World Bank
+XKX,2021,fdi_pct_gdp,5.3222,World Bank
+XKX,2022,fdi_pct_gdp,8.1575,World Bank
+XKX,2023,fdi_pct_gdp,8.6814,World Bank
+XKX,2024,fdi_pct_gdp,7.6748,World Bank
+XKX,2025,fdi_pct_gdp,9.5915,World Bank
+ALB,2010,agriculture_pct_gdp,15.9294,World Bank
+ALB,2011,agriculture_pct_gdp,16.2514,World Bank
+ALB,2012,agriculture_pct_gdp,17.1236,World Bank
+ALB,2013,agriculture_pct_gdp,18.4707,World Bank
+ALB,2014,agriculture_pct_gdp,18.8359,World Bank
+ALB,2015,agriculture_pct_gdp,18.2944,World Bank
+ALB,2016,agriculture_pct_gdp,18.6125,World Bank
+ALB,2017,agriculture_pct_gdp,17.7149,World Bank
+ALB,2018,agriculture_pct_gdp,17.5327,World Bank
+ALB,2019,agriculture_pct_gdp,17.8216,World Bank
+ALB,2020,agriculture_pct_gdp,18.3388,World Bank
+ALB,2021,agriculture_pct_gdp,17.384,World Bank
+ALB,2022,agriculture_pct_gdp,16.6182,World Bank
+ALB,2023,agriculture_pct_gdp,16.0012,World Bank
+ALB,2024,agriculture_pct_gdp,15.308,World Bank
+ALB,2025,agriculture_pct_gdp,14.5882,World Bank
+BIH,2010,agriculture_pct_gdp,6.7968,World Bank
+BIH,2011,agriculture_pct_gdp,6.7577,World Bank
+BIH,2012,agriculture_pct_gdp,6.1377,World Bank
+BIH,2013,agriculture_pct_gdp,6.8414,World Bank
+BIH,2014,agriculture_pct_gdp,5.9511,World Bank
+BIH,2015,agriculture_pct_gdp,6.0376,World Bank
+BIH,2016,agriculture_pct_gdp,6.1656,World Bank
+BIH,2017,agriculture_pct_gdp,5.431,World Bank
+BIH,2018,agriculture_pct_gdp,5.7188,World Bank
+BIH,2019,agriculture_pct_gdp,5.45,World Bank
+BIH,2020,agriculture_pct_gdp,5.9144,World Bank
+BIH,2021,agriculture_pct_gdp,5.0193,World Bank
+BIH,2022,agriculture_pct_gdp,4.8262,World Bank
+BIH,2023,agriculture_pct_gdp,4.6532,World Bank
+BIH,2024,agriculture_pct_gdp,4.496,World Bank
+BIH,2025,agriculture_pct_gdp,4.2804,World Bank
+MKD,2010,agriculture_pct_gdp,10.1208,World Bank
+MKD,2011,agriculture_pct_gdp,9.3509,World Bank
+MKD,2012,agriculture_pct_gdp,9.1049,World Bank
+MKD,2013,agriculture_pct_gdp,10.0275,World Bank
+MKD,2014,agriculture_pct_gdp,10.1778,World Bank
+MKD,2015,agriculture_pct_gdp,9.727,World Bank
+MKD,2016,agriculture_pct_gdp,9.1727,World Bank
+MKD,2017,agriculture_pct_gdp,7.8732,World Bank
+MKD,2018,agriculture_pct_gdp,8.3023,World Bank
+MKD,2019,agriculture_pct_gdp,7.792,World Bank
+MKD,2020,agriculture_pct_gdp,7.817,World Bank
+MKD,2021,agriculture_pct_gdp,6.707,World Bank
+MKD,2022,agriculture_pct_gdp,6.8485,World Bank
+MKD,2023,agriculture_pct_gdp,5.7787,World Bank
+MKD,2024,agriculture_pct_gdp,5.7619,World Bank
+MKD,2025,agriculture_pct_gdp,5.5344,World Bank
+MNE,2010,agriculture_pct_gdp,5.4672,World Bank
+MNE,2011,agriculture_pct_gdp,5.171,World Bank
+MNE,2012,agriculture_pct_gdp,4.8954,World Bank
+MNE,2013,agriculture_pct_gdp,5.2096,World Bank
+MNE,2014,agriculture_pct_gdp,5.1157,World Bank
+MNE,2015,agriculture_pct_gdp,4.9637,World Bank
+MNE,2016,agriculture_pct_gdp,4.8061,World Bank
+MNE,2017,agriculture_pct_gdp,4.4361,World Bank
+MNE,2018,agriculture_pct_gdp,4.027,World Bank
+MNE,2019,agriculture_pct_gdp,3.7035,World Bank
+MNE,2020,agriculture_pct_gdp,4.1839,World Bank
+MNE,2021,agriculture_pct_gdp,3.7713,World Bank
+MNE,2022,agriculture_pct_gdp,3.9967,World Bank
+MNE,2023,agriculture_pct_gdp,3.7692,World Bank
+MNE,2024,agriculture_pct_gdp,3.4934,World Bank
+MNE,2025,agriculture_pct_gdp,3.3374,World Bank
+SRB,2010,agriculture_pct_gdp,6.1165,World Bank
+SRB,2011,agriculture_pct_gdp,6.348,World Bank
+SRB,2012,agriculture_pct_gdp,6.0436,World Bank
+SRB,2013,agriculture_pct_gdp,6.2997,World Bank
+SRB,2014,agriculture_pct_gdp,6.1174,World Bank
+SRB,2015,agriculture_pct_gdp,5.606,World Bank
+SRB,2016,agriculture_pct_gdp,5.7066,World Bank
+SRB,2017,agriculture_pct_gdp,5.0578,World Bank
+SRB,2018,agriculture_pct_gdp,5.2047,World Bank
+SRB,2019,agriculture_pct_gdp,4.7647,World Bank
+SRB,2020,agriculture_pct_gdp,5.0537,World Bank
+SRB,2021,agriculture_pct_gdp,5.1559,World Bank
+SRB,2022,agriculture_pct_gdp,5.3379,World Bank
+SRB,2023,agriculture_pct_gdp,3.7935,World Bank
+SRB,2024,agriculture_pct_gdp,3.1675,World Bank
+SRB,2025,agriculture_pct_gdp,3.5418,World Bank
+XKX,2010,agriculture_pct_gdp,9.4568,World Bank
+XKX,2011,agriculture_pct_gdp,8.1326,World Bank
+XKX,2012,agriculture_pct_gdp,7.4455,World Bank
+XKX,2013,agriculture_pct_gdp,8.4316,World Bank
+XKX,2014,agriculture_pct_gdp,8.2987,World Bank
+XKX,2015,agriculture_pct_gdp,7.6772,World Bank
+XKX,2016,agriculture_pct_gdp,8.1715,World Bank
+XKX,2017,agriculture_pct_gdp,7.4087,World Bank
+XKX,2018,agriculture_pct_gdp,6.5312,World Bank
+XKX,2019,agriculture_pct_gdp,7.2387,World Bank
+XKX,2020,agriculture_pct_gdp,7.362,World Bank
+XKX,2021,agriculture_pct_gdp,6.9233,World Bank
+XKX,2022,agriculture_pct_gdp,7.3926,World Bank
+XKX,2023,agriculture_pct_gdp,7.2205,World Bank
+XKX,2024,agriculture_pct_gdp,7.3352,World Bank
+XKX,2025,agriculture_pct_gdp,7.3477,World Bank
+ALB,2010,industry_pct_gdp,29.3509,World Bank
+ALB,2011,industry_pct_gdp,29.5329,World Bank
+ALB,2012,industry_pct_gdp,28.3645,World Bank
+ALB,2013,industry_pct_gdp,27.053,World Bank
+ALB,2014,industry_pct_gdp,25.2795,World Bank
+ALB,2015,industry_pct_gdp,25.8732,World Bank
+ALB,2016,industry_pct_gdp,24.9815,World Bank
+ALB,2017,industry_pct_gdp,24.3081,World Bank
+ALB,2018,industry_pct_gdp,24.9451,World Bank
+ALB,2019,industry_pct_gdp,24.3418,World Bank
+ALB,2020,industry_pct_gdp,24.7586,World Bank
+ALB,2021,industry_pct_gdp,23.7859,World Bank
+ALB,2022,industry_pct_gdp,23.9913,World Bank
+ALB,2023,industry_pct_gdp,23.8776,World Bank
+ALB,2024,industry_pct_gdp,23.3102,World Bank
+ALB,2025,industry_pct_gdp,22.6363,World Bank
+BIH,2010,industry_pct_gdp,22.454,World Bank
+BIH,2011,industry_pct_gdp,22.1933,World Bank
+BIH,2012,industry_pct_gdp,21.6232,World Bank
+BIH,2013,industry_pct_gdp,22.3237,World Bank
+BIH,2014,industry_pct_gdp,22.1564,World Bank
+BIH,2015,industry_pct_gdp,21.7265,World Bank
+BIH,2016,industry_pct_gdp,22.3444,World Bank
+BIH,2017,industry_pct_gdp,23.1211,World Bank
+BIH,2018,industry_pct_gdp,23.7114,World Bank
+BIH,2019,industry_pct_gdp,23.2038,World Bank
+BIH,2020,industry_pct_gdp,23.7776,World Bank
+BIH,2021,industry_pct_gdp,24.7994,World Bank
+BIH,2022,industry_pct_gdp,24.6632,World Bank
+BIH,2023,industry_pct_gdp,23.7219,World Bank
+BIH,2024,industry_pct_gdp,22.4415,World Bank
+BIH,2025,industry_pct_gdp,22.5868,World Bank
+MKD,2010,industry_pct_gdp,21.0427,World Bank
+MKD,2011,industry_pct_gdp,21.5922,World Bank
+MKD,2012,industry_pct_gdp,21.0806,World Bank
+MKD,2013,industry_pct_gdp,22.1407,World Bank
+MKD,2014,industry_pct_gdp,22.8228,World Bank
+MKD,2015,industry_pct_gdp,23.9222,World Bank
+MKD,2016,industry_pct_gdp,23.9631,World Bank
+MKD,2017,industry_pct_gdp,24.2591,World Bank
+MKD,2018,industry_pct_gdp,24.2938,World Bank
+MKD,2019,industry_pct_gdp,23.7304,World Bank
+MKD,2020,industry_pct_gdp,23.3684,World Bank
+MKD,2021,industry_pct_gdp,23.112,World Bank
+MKD,2022,industry_pct_gdp,23.4858,World Bank
+MKD,2023,industry_pct_gdp,24.3615,World Bank
+MKD,2024,industry_pct_gdp,24.5953,World Bank
+MKD,2025,industry_pct_gdp,24.6422,World Bank
+MNE,2010,industry_pct_gdp,17.1885,World Bank
+MNE,2011,industry_pct_gdp,15.1881,World Bank
+MNE,2012,industry_pct_gdp,14.8926,World Bank
+MNE,2013,industry_pct_gdp,15.5406,World Bank
+MNE,2014,industry_pct_gdp,14.3321,World Bank
+MNE,2015,industry_pct_gdp,14.4315,World Bank
+MNE,2016,industry_pct_gdp,15.5802,World Bank
+MNE,2017,industry_pct_gdp,14.8317,World Bank
+MNE,2018,industry_pct_gdp,16.108,World Bank
+MNE,2019,industry_pct_gdp,16.4354,World Bank
+MNE,2020,industry_pct_gdp,17.6118,World Bank
+MNE,2021,industry_pct_gdp,14.8673,World Bank
+MNE,2022,industry_pct_gdp,13.4328,World Bank
+MNE,2023,industry_pct_gdp,12.7499,World Bank
+MNE,2024,industry_pct_gdp,12.1792,World Bank
+MNE,2025,industry_pct_gdp,11.0692,World Bank
+SRB,2010,industry_pct_gdp,25.0306,World Bank
+SRB,2011,industry_pct_gdp,26.2793,World Bank
+SRB,2012,industry_pct_gdp,26.5789,World Bank
+SRB,2013,industry_pct_gdp,27.8783,World Bank
+SRB,2014,industry_pct_gdp,26.546,World Bank
+SRB,2015,industry_pct_gdp,26.64,World Bank
+SRB,2016,industry_pct_gdp,26.5319,World Bank
+SRB,2017,industry_pct_gdp,26.6031,World Bank
+SRB,2018,industry_pct_gdp,25.8097,World Bank
+SRB,2019,industry_pct_gdp,25.5321,World Bank
+SRB,2020,industry_pct_gdp,24.2815,World Bank
+SRB,2021,industry_pct_gdp,24.3848,World Bank
+SRB,2022,industry_pct_gdp,25.2216,World Bank
+SRB,2023,industry_pct_gdp,23.7493,World Bank
+SRB,2024,industry_pct_gdp,23.1133,World Bank
+SRB,2025,industry_pct_gdp,22.1009,World Bank
+XKX,2010,industry_pct_gdp,27.0412,World Bank
+XKX,2011,industry_pct_gdp,27.5148,World Bank
+XKX,2012,industry_pct_gdp,27.5085,World Bank
+XKX,2013,industry_pct_gdp,27.1872,World Bank
+XKX,2014,industry_pct_gdp,26.5171,World Bank
+XKX,2015,industry_pct_gdp,26.9432,World Bank
+XKX,2016,industry_pct_gdp,26.8584,World Bank
+XKX,2017,industry_pct_gdp,27.5276,World Bank
+XKX,2018,industry_pct_gdp,27.9084,World Bank
+XKX,2019,industry_pct_gdp,27.0884,World Bank
+XKX,2020,industry_pct_gdp,27.5585,World Bank
+XKX,2021,industry_pct_gdp,27.4492,World Bank
+XKX,2022,industry_pct_gdp,27.2442,World Bank
+XKX,2023,industry_pct_gdp,26.3457,World Bank
+XKX,2024,industry_pct_gdp,25.8029,World Bank
+XKX,2025,industry_pct_gdp,24.9216,World Bank
+ALB,2010,services_pct_gdp,39.908,World Bank
+ALB,2011,services_pct_gdp,40.2103,World Bank
+ALB,2012,services_pct_gdp,41.0873,World Bank
+ALB,2013,services_pct_gdp,41.5753,World Bank
+ALB,2014,services_pct_gdp,41.6926,World Bank
+ALB,2015,services_pct_gdp,41.9254,World Bank
+ALB,2016,services_pct_gdp,42.2978,World Bank
+ALB,2017,services_pct_gdp,43.6435,World Bank
+ALB,2018,services_pct_gdp,43.5473,World Bank
+ALB,2019,services_pct_gdp,44.5998,World Bank
+ALB,2020,services_pct_gdp,44.6442,World Bank
+ALB,2021,services_pct_gdp,44.3636,World Bank
+ALB,2022,services_pct_gdp,45.7045,World Bank
+ALB,2023,services_pct_gdp,47.2141,World Bank
+ALB,2024,services_pct_gdp,47.9714,World Bank
+ALB,2025,services_pct_gdp,49.0979,World Bank
+BIH,2010,services_pct_gdp,55.5087,World Bank
+BIH,2011,services_pct_gdp,55.8147,World Bank
+BIH,2012,services_pct_gdp,56.7862,World Bank
+BIH,2013,services_pct_gdp,56.1571,World Bank
+BIH,2014,services_pct_gdp,56.7835,World Bank
+BIH,2015,services_pct_gdp,54.9288,World Bank
+BIH,2016,services_pct_gdp,54.175,World Bank
+BIH,2017,services_pct_gdp,54.4501,World Bank
+BIH,2018,services_pct_gdp,53.7328,World Bank
+BIH,2019,services_pct_gdp,54.5708,World Bank
+BIH,2020,services_pct_gdp,54.6562,World Bank
+BIH,2021,services_pct_gdp,53.8615,World Bank
+BIH,2022,services_pct_gdp,54.5017,World Bank
+BIH,2023,services_pct_gdp,55.9111,World Bank
+BIH,2024,services_pct_gdp,56.6512,World Bank
+BIH,2025,services_pct_gdp,57.0366,World Bank
+MKD,2010,services_pct_gdp,55.094,World Bank
+MKD,2011,services_pct_gdp,55.0947,World Bank
+MKD,2012,services_pct_gdp,56.3115,World Bank
+MKD,2013,services_pct_gdp,54.844,World Bank
+MKD,2014,services_pct_gdp,53.8268,World Bank
+MKD,2015,services_pct_gdp,53.7297,World Bank
+MKD,2016,services_pct_gdp,53.5497,World Bank
+MKD,2017,services_pct_gdp,54.54,World Bank
+MKD,2018,services_pct_gdp,54.4516,World Bank
+MKD,2019,services_pct_gdp,55.5501,World Bank
+MKD,2020,services_pct_gdp,57.2056,World Bank
+MKD,2021,services_pct_gdp,57.1457,World Bank
+MKD,2022,services_pct_gdp,57.1606,World Bank
+MKD,2023,services_pct_gdp,57.7162,World Bank
+MKD,2024,services_pct_gdp,56.9332,World Bank
+MKD,2025,services_pct_gdp,57.0155,World Bank
+MNE,2010,services_pct_gdp,60.7889,World Bank
+MNE,2011,services_pct_gdp,63.2915,World Bank
+MNE,2012,services_pct_gdp,64.0176,World Bank
+MNE,2013,services_pct_gdp,61.1311,World Bank
+MNE,2014,services_pct_gdp,61.4509,World Bank
+MNE,2015,services_pct_gdp,63.108,World Bank
+MNE,2016,services_pct_gdp,62.2582,World Bank
+MNE,2017,services_pct_gdp,62.3775,World Bank
+MNE,2018,services_pct_gdp,61.4558,World Bank
+MNE,2019,services_pct_gdp,60.9085,World Bank
+MNE,2020,services_pct_gdp,60.8814,World Bank
+MNE,2021,services_pct_gdp,62.3981,World Bank
+MNE,2022,services_pct_gdp,63.155,World Bank
+MNE,2023,services_pct_gdp,63.9625,World Bank
+MNE,2024,services_pct_gdp,63.7696,World Bank
+MNE,2025,services_pct_gdp,63.8561,World Bank
+SRB,2010,services_pct_gdp,52.9129,World Bank
+SRB,2011,services_pct_gdp,52.2713,World Bank
+SRB,2012,services_pct_gdp,52.3043,World Bank
+SRB,2013,services_pct_gdp,51.069,World Bank
+SRB,2014,services_pct_gdp,51.9408,World Bank
+SRB,2015,services_pct_gdp,51.8159,World Bank
+SRB,2016,services_pct_gdp,51.3292,World Bank
+SRB,2017,services_pct_gdp,52.0476,World Bank
+SRB,2018,services_pct_gdp,52.5466,World Bank
+SRB,2019,services_pct_gdp,53.189,World Bank
+SRB,2020,services_pct_gdp,54.5312,World Bank
+SRB,2021,services_pct_gdp,54.2585,World Bank
+SRB,2022,services_pct_gdp,54.2741,World Bank
+SRB,2023,services_pct_gdp,57.8043,World Bank
+SRB,2024,services_pct_gdp,58.7668,World Bank
+SRB,2025,services_pct_gdp,59.4644,World Bank
+XKX,2010,services_pct_gdp,45.8581,World Bank
+XKX,2011,services_pct_gdp,45.3546,World Bank
+XKX,2012,services_pct_gdp,46.57,World Bank
+XKX,2013,services_pct_gdp,46.7976,World Bank
+XKX,2014,services_pct_gdp,47.0438,World Bank
+XKX,2015,services_pct_gdp,46.6393,World Bank
+XKX,2016,services_pct_gdp,45.2579,World Bank
+XKX,2017,services_pct_gdp,45.3911,World Bank
+XKX,2018,services_pct_gdp,46.1986,World Bank
+XKX,2019,services_pct_gdp,46.4339,World Bank
+XKX,2020,services_pct_gdp,47.6379,World Bank
+XKX,2021,services_pct_gdp,45.8721,World Bank
+XKX,2022,services_pct_gdp,45.6824,World Bank
+XKX,2023,services_pct_gdp,46.5647,World Bank
+XKX,2024,services_pct_gdp,45.6806,World Bank
+XKX,2025,services_pct_gdp,46.1288,World Bank
+ALB,2010,internet_users_pct,45,World Bank
+ALB,2011,internet_users_pct,47,World Bank
+ALB,2012,internet_users_pct,49.4,World Bank
+ALB,2013,internet_users_pct,51.8,World Bank
+ALB,2014,internet_users_pct,54.3,World Bank
+ALB,2015,internet_users_pct,56.9,World Bank
+ALB,2016,internet_users_pct,59.6,World Bank
+ALB,2017,internet_users_pct,62.4,World Bank
+ALB,2018,internet_users_pct,65.4,World Bank
+ALB,2019,internet_users_pct,68.5504,World Bank
+ALB,2020,internet_users_pct,72.2377,World Bank
+ALB,2021,internet_users_pct,79.3237,World Bank
+ALB,2022,internet_users_pct,82.6137,World Bank
+ALB,2023,internet_users_pct,83.1356,World Bank
+ALB,2024,internet_users_pct,85.8639,World Bank
+BIH,2010,internet_users_pct,42.75,World Bank
+BIH,2011,internet_users_pct,43.8877,World Bank
+BIH,2012,internet_users_pct,45.0645,World Bank
+BIH,2013,internet_users_pct,48.5213,World Bank
+BIH,2014,internet_users_pct,49.9177,World Bank
+BIH,2015,internet_users_pct,52.6,World Bank
+BIH,2016,internet_users_pct,60.2565,World Bank
+BIH,2017,internet_users_pct,64.892,World Bank
+BIH,2018,internet_users_pct,70.1201,World Bank
+BIH,2019,internet_users_pct,69.9463,World Bank
+BIH,2020,internet_users_pct,73.2118,World Bank
+BIH,2021,internet_users_pct,75.6762,World Bank
+BIH,2022,internet_users_pct,78.8455,World Bank
+BIH,2023,internet_users_pct,83.3772,World Bank
+BIH,2024,internet_users_pct,86.1009,World Bank
+BIH,2025,internet_users_pct,90.1084,World Bank
+MKD,2010,internet_users_pct,51.9,World Bank
+MKD,2011,internet_users_pct,56.7,World Bank
+MKD,2012,internet_users_pct,57.4499,World Bank
+MKD,2013,internet_users_pct,65.24,World Bank
+MKD,2014,internet_users_pct,68.0585,World Bank
+MKD,2015,internet_users_pct,70.3802,World Bank
+MKD,2016,internet_users_pct,72.1568,World Bank
+MKD,2017,internet_users_pct,74.5168,World Bank
+MKD,2018,internet_users_pct,79.1678,World Bank
+MKD,2019,internet_users_pct,81.4129,World Bank
+MKD,2020,internet_users_pct,81.4055,World Bank
+MKD,2021,internet_users_pct,81.8737,World Bank
+MKD,2022,internet_users_pct,83.8503,World Bank
+MKD,2023,internet_users_pct,88.5,World Bank
+MKD,2024,internet_users_pct,93.6,World Bank
+MKD,2025,internet_users_pct,93.1,World Bank
+MNE,2010,internet_users_pct,37.5,World Bank
+MNE,2011,internet_users_pct,35.6115,World Bank
+MNE,2012,internet_users_pct,56.8388,World Bank
+MNE,2013,internet_users_pct,60.31,World Bank
+MNE,2014,internet_users_pct,63.8869,World Bank
+MNE,2015,internet_users_pct,68.1198,World Bank
+MNE,2016,internet_users_pct,69.8816,World Bank
+MNE,2017,internet_users_pct,71.2723,World Bank
+MNE,2018,internet_users_pct,71.5171,World Bank
+MNE,2019,internet_users_pct,73.4767,World Bank
+MNE,2020,internet_users_pct,77.6088,World Bank
+MNE,2021,internet_users_pct,82.2197,World Bank
+MNE,2022,internet_users_pct,88.2219,World Bank
+MNE,2023,internet_users_pct,88.5516,World Bank
+MNE,2024,internet_users_pct,88.8826,World Bank
+MNE,2025,internet_users_pct,94.1079,World Bank
+SRB,2010,internet_users_pct,40.9,World Bank
+SRB,2011,internet_users_pct,42.2,World Bank
+SRB,2012,internet_users_pct,48.1,World Bank
+SRB,2013,internet_users_pct,53.4504,World Bank
+SRB,2014,internet_users_pct,62.0751,World Bank
+SRB,2015,internet_users_pct,65.317,World Bank
+SRB,2016,internet_users_pct,67.0568,World Bank
+SRB,2017,internet_users_pct,70.3308,World Bank
+SRB,2018,internet_users_pct,73.3607,World Bank
+SRB,2019,internet_users_pct,77.4168,World Bank
+SRB,2020,internet_users_pct,78.368,World Bank
+SRB,2021,internet_users_pct,81.1659,World Bank
+SRB,2022,internet_users_pct,83.5383,World Bank
+SRB,2023,internet_users_pct,85.3575,World Bank
+SRB,2024,internet_users_pct,87.6907,World Bank
+SRB,2025,internet_users_pct,90.0439,World Bank
+XKX,2017,internet_users_pct,83.8936,World Bank
+XKX,2018,internet_users_pct,89.443,World Bank

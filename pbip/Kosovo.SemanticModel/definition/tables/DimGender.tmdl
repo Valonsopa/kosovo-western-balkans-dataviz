@@ -1,0 +1,42 @@
+table DimGender
+	lineageTag: d03ed3b2-f09f-551d-9d7c-af75b04be2d0
+
+	column Gender
+		dataType: string
+		lineageTag: 352b52bc-1a03-5e54-80f5-78045261641a
+		summarizeBy: none
+		sourceColumn: Gender
+		sortByColumn: SortOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: b53588c7-8914-553b-bbab-1d61a093c7c3
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsTotal
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: dbbd4988-2e45-5cc1-8634-50e2045c1b65
+		summarizeBy: none
+		sourceColumn: IsTotal
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimGender = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimGender"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Gender", type text}, {"SortOrder", Int64.Type}, {"IsTotal", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

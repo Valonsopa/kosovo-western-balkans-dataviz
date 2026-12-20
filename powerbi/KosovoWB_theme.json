@@ -1,0 +1,56 @@
+{
+  "name": "Kosovo in the Western Balkans",
+  "dataColors": ["#257DE0", "#F47230", "#00B894", "#F2A600", "#EE7FAC", "#008A17", "#6A4CE2", "#EC4647"],
+  "foreground": "#0F172A",
+  "foregroundNeutralSecondary": "#475569",
+  "foregroundNeutralTertiary": "#94A3B8",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F1F5F9",
+  "backgroundNeutral": "#E2E8F0",
+  "tableAccent": "#2563EB",
+  "good": "#16A34A",
+  "neutral": "#D4A72C",
+  "bad": "#DC2626",
+  "maximum": "#1E3A8A",
+  "center": "#93C5FD",
+  "minimum": "#EFF6FF",
+  "hyperlink": "#2563EB",
+  "visitedHyperlink": "#1E40AF",
+  "textClasses": {
+    "callout": { "fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#0F172A" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#0F172A" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#0F172A" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#475569" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 10 }],
+        "dropShadow": [{ "show": true, "preset": "BottomRight", "color": { "solid": { "color": "#0F172A" } }, "transparency": 92 }],
+        "padding": [{ "top": 10, "bottom": 10, "left": 12, "right": 12 }],
+        "title": [{ "show": true, "fontSize": 12, "fontFamily": "Segoe UI Semibold", "fontColor": { "solid": { "color": "#0F172A" } } }],
+        "visualHeader": [{ "show": true }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F6F8FB" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#F6F8FB" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "fontSize": 24, "color": { "solid": { "color": "#0F172A" } } }],
+        "categoryLabels": [{ "fontSize": 10, "color": { "solid": { "color": "#64748B" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [{ "fontColor": { "solid": { "color": "#0F172A" } }, "textSize": 10 }],
+        "header": [{ "fontColor": { "solid": { "color": "#475569" } }, "textSize": 10 }]
+      }
+    },
+    "lineChart": { "*": { "lineStyles": [{ "strokeWidth": 3 }] } }
+  }
+}

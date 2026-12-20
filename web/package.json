@@ -1,0 +1,25 @@
+{
+  "name": "kosovo-western-balkans-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "python ../scripts/03_export_web.py",
+    "topo": "geo2topo municipalities=public/data/geo/kosovo_municipalities.geojson > ../powerbi/kosovo_municipalities.topo.json"
+  },
+  "dependencies": {
+    "d3": "^7.9.2",
+    "flag-icons": "^7.9.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "topojson-server": "^3.0.1",
+    "vite": "^8.4.4"
+  }
+}

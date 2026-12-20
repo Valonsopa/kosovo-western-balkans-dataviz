@@ -1,0 +1,46 @@
+table DimPartner
+	lineageTag: 1ecd9d54-ce0f-5cc1-9bbd-f3849fa56bea
+
+	column PartnerKey
+		dataType: string
+		lineageTag: ab92d5b9-4a4b-521e-8d89-634be4d265b8
+		summarizeBy: none
+		sourceColumn: PartnerKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column PartnerCountry
+		dataType: string
+		lineageTag: 415254e9-d882-5371-bb65-dc83e78b665d
+		summarizeBy: none
+		sourceColumn: PartnerCountry
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 7755e82a-7fee-596f-b8c4-4dc2623a9dab
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsEU
+		dataType: int64
+		formatString: 0
+		lineageTag: 29f95b02-f043-5667-b0d3-30e48e6e56a1
+		summarizeBy: none
+		sourceColumn: IsEU
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimPartner = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("DimPartner"),
+				    Typed = Table.TransformColumnTypes(Source, {{"PartnerKey", type text}, {"PartnerCountry", type text}, {"Region", type text}, {"IsEU", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

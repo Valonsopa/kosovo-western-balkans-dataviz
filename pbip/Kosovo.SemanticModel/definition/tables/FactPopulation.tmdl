@@ -1,0 +1,78 @@
+table FactPopulation
+	lineageTag: d04fa58f-e680-50af-826f-665697de0f57
+
+	column MunicipalityKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: c52f00b0-4530-544d-8dba-b8909739ac9f
+		summarizeBy: none
+		sourceColumn: MunicipalityKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: de2ffa54-9bba-5809-8e91-02043db3f70c
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Population
+		dataType: int64
+		formatString: #,0
+		lineageTag: e6dd92d3-ade7-52d1-abef-c7f71f676dcd
+		summarizeBy: none
+		sourceColumn: Population
+
+		annotation SummarizationSetBy = Automatic
+
+	column IntImmigration
+		dataType: int64
+		formatString: #,0
+		lineageTag: e2fc8f5e-4197-5f5a-915a-a298a7a28334
+		summarizeBy: none
+		sourceColumn: IntImmigration
+
+		annotation SummarizationSetBy = Automatic
+
+	column IntEmigration
+		dataType: int64
+		formatString: #,0
+		lineageTag: 31aa5705-3b9f-5732-bc3a-ad88143ffda4
+		summarizeBy: none
+		sourceColumn: IntEmigration
+
+		annotation SummarizationSetBy = Automatic
+
+	column NatImmigration
+		dataType: int64
+		formatString: #,0
+		lineageTag: f60c4212-4e4e-5e02-89cd-b0c5fabfbb85
+		summarizeBy: none
+		sourceColumn: NatImmigration
+
+		annotation SummarizationSetBy = Automatic
+
+	column NatEmigration
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4013f6e0-6482-50b2-bb45-ba516a9ef879
+		summarizeBy: none
+		sourceColumn: NatEmigration
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactPopulation = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactPopulation"),
+				    Typed = Table.TransformColumnTypes(Source, {{"MunicipalityKey", Int64.Type}, {"Year", Int64.Type}, {"Population", Int64.Type}, {"IntImmigration", Int64.Type}, {"IntEmigration", Int64.Type}, {"NatImmigration", Int64.Type}, {"NatEmigration", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

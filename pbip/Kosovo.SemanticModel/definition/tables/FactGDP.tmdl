@@ -1,0 +1,122 @@
+table FactGDP
+	lineageTag: 679a7122-e27f-56b4-be92-942be022630f
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: bd7b704c-4afa-5ec7-9396-11145ee9428a
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column GDP
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: ea81a1e4-f894-5588-9142-a29e1935b5b6
+		summarizeBy: none
+		sourceColumn: GDP
+
+		annotation SummarizationSetBy = Automatic
+
+	column Householdconsumption
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: e6f9e5bc-5034-5408-a00f-99aa689afbc7
+		summarizeBy: none
+		sourceColumn: Householdconsumption
+
+		annotation SummarizationSetBy = Automatic
+
+	column Governmentconsumption
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: ad5afe66-ab04-59f4-a734-51d78238dca4
+		summarizeBy: none
+		sourceColumn: Governmentconsumption
+
+		annotation SummarizationSetBy = Automatic
+
+	column NPISHconsumption
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: d1dc5386-3146-5d6f-9a19-299f1779bdd9
+		summarizeBy: none
+		sourceColumn: NPISHconsumption
+
+		annotation SummarizationSetBy = Automatic
+
+	column InvestmentGFCF
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: c64196bc-b14d-5358-81f9-10144f7385d5
+		summarizeBy: none
+		sourceColumn: InvestmentGFCF
+
+		annotation SummarizationSetBy = Automatic
+
+	column Changeininventories
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: cde1759f-d6ba-5c3b-b7a9-cd451a4f8a26
+		summarizeBy: none
+		sourceColumn: Changeininventories
+
+		annotation SummarizationSetBy = Automatic
+
+	column Exportsofgoods
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 10efe550-547e-5a8e-8646-181e8c94ba06
+		summarizeBy: none
+		sourceColumn: Exportsofgoods
+
+		annotation SummarizationSetBy = Automatic
+
+	column Exportsofservices
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 75e08148-6cc2-5faa-b3aa-310578ab2974
+		summarizeBy: none
+		sourceColumn: Exportsofservices
+
+		annotation SummarizationSetBy = Automatic
+
+	column Importsofgoods
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 26d4d41a-cb82-5182-8ce9-917bbc67c9b8
+		summarizeBy: none
+		sourceColumn: Importsofgoods
+
+		annotation SummarizationSetBy = Automatic
+
+	column Importsofservices
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 4205fea3-b491-5676-95c7-ac942b18b4f3
+		summarizeBy: none
+		sourceColumn: Importsofservices
+
+		annotation SummarizationSetBy = Automatic
+
+	column GDPperCapitaEUR
+		dataType: int64
+		formatString: #,0
+		lineageTag: f952110c-c6b6-5ec0-a529-0a5fd2ea0920
+		summarizeBy: none
+		sourceColumn: GDPperCapitaEUR
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactGDP = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactGDP"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"GDP", type number}, {"Householdconsumption", type number}, {"Governmentconsumption", type number}, {"NPISHconsumption", type number}, {"InvestmentGFCF", type number}, {"Changeininventories", type number}, {"Exportsofgoods", type number}, {"Exportsofservices", type number}, {"Importsofgoods", type number}, {"Importsofservices", type number}, {"GDPperCapitaEUR", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,50 @@
+table FactEmployment
+	lineageTag: f072effb-e8a3-56ab-b230-bd4ca256ae13
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8a19acb5-2dee-5ea4-a6aa-8f60b96393ab
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		isHidden
+		lineageTag: 982ded20-df52-5a22-ae3f-1c629c23e560
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column ActivityCode
+		dataType: string
+		isHidden
+		lineageTag: 945ed2c1-ee17-552c-b450-b8937c38ef76
+		summarizeBy: none
+		sourceColumn: ActivityCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Employed000
+		dataType: double
+		formatString: #,0.0##
+		lineageTag: 4a2b9768-1dd2-59ab-b435-c2fd3d043905
+		summarizeBy: none
+		sourceColumn: Employed000
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactEmployment = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("FactEmployment"),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"Gender", type text}, {"ActivityCode", type text}, {"Employed000", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

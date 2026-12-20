@@ -1,0 +1,22 @@
+﻿ActivityCode,Activity,ActivityShort,Sector
+A,"Agriculture, forestry and fishing",Agriculture,Agriculture
+B,Mining and quarrying,Mining,Industry
+C,Manufacturing,Manufacturing,Industry
+D,"Electricity, gas, steam and air conditioning supply",Energy supply,Industry
+E,"Water supply, sewerage, waste management and remediation activities",Water & waste,Industry
+F,Construction,Construction,Construction
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Trade & repair,Services
+H,Transportation and storage,Transport,Services
+I,Accommodation and food service activities,Accommodation & food,Services
+J,Information and communication,ICT,Services
+K,Financial and insurance activities,Finance & insurance,Services
+L,Real estate activities,Real estate,Services
+M,"Professional, scientific and technical activities",Professional services,Services
+N,Administrative and support service activities,Administrative services,Services
+O,Public administration and defence; compulsory social security,Public administration,Services
+P,Education,Education,Services
+Q,Human health and social work activities,Health & social work,Services
+R,"Arts, entertainment and recreation",Arts & recreation,Services
+S,Other service activities,Other services,Services
+T,Activities of households as employers; undifferentiated goods- and services- producing activities of households for own use,Households as employers,Services
+U,Activities of extraterritorial organisations and bodies,Extraterritorial orgs,Services
