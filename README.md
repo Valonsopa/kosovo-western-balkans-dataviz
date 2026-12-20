@@ -6,7 +6,7 @@ A data visualization project built twice, once as a **Power BI report** and once
 
 | | Link |
 |---|---|
-| 📊 **Power BI report** (Power BI Service) | https://app.powerbi.com/groups/me/reports/5c77cd88-228d-4ebb-8ee6-ffea1e4afc01 |
+| 📊 **Power BI report** (Power BI Service) | https://app.powerbi.com/groups/me/reports/cac3b1a1-c086-4fcc-ba7f-bd9579d9b381 |
 | 🌐 **Web app** (React + D3, hosted on Vercel) | https://kosovo-western-balkans-dataviz.vercel.app |
 
 The Power BI link opens in the owner's account (My workspace); other people need the report shared with them.
