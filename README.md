@@ -2,6 +2,15 @@
 
 A data visualization project built twice, once as a **Power BI report** and once as a **React + D3.js web application**. Both use the same cleaned data model.
 
+## Live links
+
+| | Link |
+|---|---|
+| 📊 **Power BI report** (Power BI Service) | https://app.powerbi.com/groups/me/reports/5c77cd88-228d-4ebb-8ee6-ffea1e4afc01 |
+| 🌐 **Web app** (React + D3, hosted on Vercel) | https://kosovo-western-balkans-dataviz.vercel.app |
+
+The Power BI link opens in the owner's account (My workspace); other people need the report shared with them.
+
 ## Project structure
 
 ```
