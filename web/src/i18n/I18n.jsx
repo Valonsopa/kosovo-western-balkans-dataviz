@@ -86,7 +86,7 @@ export function I18nProvider({ children }) {
       partner: (iso2, fallback) => {
         const code = ISO_FIX[iso2] ?? iso2
         if (regionNames && /^[A-Z]{2}$/.test(code)) {
-          try { const n = regionNames.of(code); if (n && n !== code) return n } catch { /* unknown code */ }
+          try { const n = regionNames.of(code); if (n && n !== code) return lang === 'en' ? n.replace(/\bKosovo\b/, 'Kosova') : n } catch { /* unknown code */ }
         }
         return fallback ?? iso2
       },

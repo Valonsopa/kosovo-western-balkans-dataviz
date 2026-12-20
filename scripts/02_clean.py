@@ -9,7 +9,7 @@ Main cleaning operations (explain these in the presentation):
      Mitrovica Veriore/North Mitrovica ...) -> normalised + mapped to one key.
   4. Albanian labels (Gjinia, Viti, Eksport ...) are translated to English.
   5. Units are harmonised (thousand EUR -> million EUR, '000 persons kept with suffix).
-  6. World Bank: Kosovo has no ILO-modelled labour data -> we fall back to the
+  6. World Bank: Kosova has no ILO-modelled labour data -> we fall back to the
      national estimate and record it in column ValueSource.
   7. Empty values (None / "..") are dropped; years limited to 2010-2025.
   8. Lookup (dimension) tables are generated: Country, Indicator, Year, Date,
@@ -83,7 +83,7 @@ def title(s):
 # ----------------------------------------------------------------------------- dimensions
 COUNTRIES = [
     # key, name, iso2, capital, currency, EU status (end of 2025), sort
-    ("XKX", "Kosovo", "XK", "Prishtinë", "EUR", "Potential candidate", 1),
+    ("XKX", "Kosova", "XK", "Prishtinë", "EUR", "Potential candidate", 1),
     ("ALB", "Albania", "AL", "Tirana", "ALL", "Candidate (negotiating)", 2),
     ("SRB", "Serbia", "RS", "Belgrade", "RSD", "Candidate (negotiating)", 3),
     ("MKD", "North Macedonia", "MK", "Skopje", "MKD", "Candidate (negotiating)", 4),
@@ -277,7 +277,7 @@ def build():
     for key in INDICATORS:
         vals, src = wb(key), {}
         src = {k: "World Bank (ILO modelled)" if key in NAT_FALLBACK else "World Bank" for k in vals}
-        if key in NAT_FALLBACK:  # fill gaps (Kosovo) from the national estimate
+        if key in NAT_FALLBACK:  # fill gaps (Kosova) from the national estimate
             for k, v in wb(NAT_FALLBACK[key]).items():
                 if k not in vals:
                     vals[k], src[k] = v, "World Bank (national estimate)"
@@ -464,6 +464,7 @@ def build():
             rows.append({"Year": y, "PartnerKey": p, "ExportsEURm": round(v.get("ExportsEURm", 0), 4),
                          "ImportsEURm": round(v.get("ImportsEURm", 0), 4)})
     write_csv("FactTradePartner", rows, ["Year", "PartnerKey", "ExportsEURm", "ImportsEURm"])
+    partners = {k: re.sub(r"\bKosovo\b", "Kosova", n) for k, n in partners.items()}  # project uses the name "Kosova"
     write_csv("DimPartner", [{"PartnerKey": k, "PartnerCountry": n, "Region": partner_region(k),
                               "IsEU": int(k in EU27)} for k, n in sorted(partners.items())],
               ["PartnerKey", "PartnerCountry", "Region", "IsEU"])

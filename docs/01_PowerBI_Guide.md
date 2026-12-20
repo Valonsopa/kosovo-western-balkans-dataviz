@@ -1,4 +1,4 @@
-# Power BI Build Guide: *Kosovo in the Western Balkans: Economy & Demographics*
+# Power BI Build Guide: *Kosova in the Western Balkans: Economy & Demographics*
 
 Follow this guide from top to bottom in **Power BI Desktop**. All the data is already in `data/clean/`: 24 CSV files, 11 dimension tables and 13 fact tables.
 
@@ -8,7 +8,7 @@ Follow this guide from top to bottom in **Power BI Desktop**. All the data is al
 
 | Folder | Content |
 |---|---|
-| `scripts/01_download.py` | Downloads raw data from the **World Bank API**, the **Kosovo Agency of Statistics (ASK) PxWeb API** and **geoBoundaries** |
+| `scripts/01_download.py` | Downloads raw data from the **World Bank API**, the **Kosova Agency of Statistics (ASK) PxWeb API** and **geoBoundaries** |
 | `scripts/02_clean.py` | Cleans the raw data and builds the star-schema CSVs (the cleaning steps are explained at the top of the file) |
 | `data/clean/*.csv` | Tables to load into Power BI |
 | `powerbi/KosovoWB_theme.json` | Report theme (colours, fonts, card style) |
@@ -69,7 +69,7 @@ The steps already done in Python are explained in the header of `scripts/02_clea
 - matching **municipality names across 4 different spellings**
 - translating Albanian labels
 - harmonising units
-- filling missing Kosovo labour-survey values
+- filling missing Kosova labour-survey values
 
 ---
 
@@ -145,11 +145,11 @@ WB6 Average =
 CALCULATE ( AVERAGEX ( VALUES ( DimCountry[CountryKey] ), [Indicator Value] ),
             REMOVEFILTERS ( DimCountry ) )
 
-Kosovo Value =
+Kosova Value =
 CALCULATE ( [Indicator Value], DimCountry[CountryKey] = "XKX" )
 
-Kosovo vs WB6 =
-[Kosovo Value] - [WB6 Average]
+Kosova vs WB6 =
+[Kosova Value] - [WB6 Average]
 
 Rank in WB6 =
 VAR higherBetter = SELECTEDVALUE ( DimIndicator[HigherIsBetter] )
@@ -294,7 +294,7 @@ RETURN CALCULATE ( [CPI YoY % (monthly)], REMOVEFILTERS ( DimDate ), FactCPI[Dat
 COICOP Change % = AVERAGE ( FactCPIGroup[AnnualChangePct] ) / 100
 
 -- ===================== Dynamic titles =====================
-Title Overview = "Kosovo at a glance — " & [Selected Year]
+Title Overview = "Kosova at a glance — " & [Selected Year]
 Title Compare  = SELECTEDVALUE ( DimIndicator[Indicator], "Indicator" ) & " (" &
                  SELECTEDVALUE ( DimIndicator[Unit] ) & "), " & [Selected Year]
 ```
@@ -314,9 +314,9 @@ Title Compare  = SELECTEDVALUE ( DimIndicator[Indicator], "Indicator" ) & " (" &
 
 **Interaction rule:** trend charts show all years, so on each page use *Format → Edit interactions* and set the **Year slicer → None** for trend visuals.
 
-### Page 1: Overview *"Kosovo at a glance"*
-- 6 **KPI cards** (new Card visual): Population 2024 (census), GDP €bn, GDP per capita €, Unemployment Rate, Latest CPI YoY %, Remittances % GDP (Kosovo).
-- **Line chart:** GDP per capita PPP over years, legend = Country (Kosovo highlighted, the others grey).
+### Page 1: Overview *"Kosova at a glance"*
+- 6 **KPI cards** (new Card visual): Population 2024 (census), GDP €bn, GDP per capita €, Unemployment Rate, Latest CPI YoY %, Remittances % GDP (Kosova).
+- **Line chart:** GDP per capita PPP over years, legend = Country (Kosova highlighted, the others grey).
 - **Clustered bar:** `Rank in WB6` table → a **matrix** with Indicator in rows and Country in columns showing `Indicator Value (Selected Year)`, with **conditional formatting** (background colour scale, reversed when HigherIsBetter = 0).
 - **Smart narrative** or a text box with 3 key insights.
 
@@ -349,7 +349,7 @@ Title Compare  = SELECTEDVALUE ( DimIndicator[Indicator], "Indicator" ) & " (" &
 - **Column:** GDP €m by year.
 - **Treemap:** GVA €m by DimActivity[Sector] → ActivityShort (drill down).
 - **Stacked column (100%):** GVA Share by Sector over the years.
-- **Line:** GDP growth % for the 6 countries (WB), Kosovo highlighted.
+- **Line:** GDP growth % for the 6 countries (WB), Kosova highlighted.
 - **Waterfall:** FactGDP components after the Power Query unpivot (Household + Government + Investment + Exports − Imports = GDP).
 
 ### Page 6: Foreign Trade

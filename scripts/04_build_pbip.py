@@ -2,9 +2,9 @@
 04_build_pbip.py - generates the Power BI Project (PBIP) from the cleaned CSV files.
 
 Output (folder pbip/):
-  Kosovo.pbip                        <- open this file in Power BI Desktop
-  Kosovo.SemanticModel/              <- data model in TMDL (tables, Power Query, relationships, DAX)
-  Kosovo.Report/                     <- report in PBIR (9 pages, visuals as JSON)
+  Kosova.pbip                        <- open this file in Power BI Desktop
+  Kosova.SemanticModel/              <- data model in TMDL (tables, Power Query, relationships, DAX)
+  Kosova.Report/                     <- report in PBIR (9 pages, visuals as JSON)
 
 Design notes
   * Every table is loaded from data/clean/*.csv by the Power Query function fnLoadCsv, using the
@@ -24,7 +24,7 @@ CLEAN = ROOT / 'data' / 'clean'
 THEME_SRC = ROOT / 'powerbi' / 'KosovoWB_theme.json'
 # output folder: pbip/ by default, or the folder given as first argument (keep it short: Windows paths max ~256 chars)
 OUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / 'pbip'
-NAME = 'Kosovo'
+NAME = 'Kosova'
 SM = OUT / f'{NAME}.SemanticModel'
 RP = OUT / f'{NAME}.Report'
 BASE_THEME_DIR = Path(r'C:\Program Files\Microsoft Power BI Desktop\bin\WebView2Resources\minerva\sharedresources\BaseThemes')
@@ -136,7 +136,7 @@ MEASURES = [
     # General
     ('0 General', 'Sel Year', "SELECTEDVALUE ( 'Year Selector'[Year], 2024 )", '0'),
     ('0 General', 'Sel Indicator Key', 'SELECTEDVALUE ( DimIndicator[IndicatorKey], "gdp_pc_ppp" )', None),
-    ('0 General', 'Title Overview', '"Kosovo at a glance, " & [Sel Year]', None),
+    ('0 General', 'Title Overview', '"Kosova at a glance, " & [Sel Year]', None),
     ('0 General', 'Title Compare', 'VAR k = [Sel Indicator Key]\nRETURN LOOKUPVALUE ( DimIndicator[Indicator], DimIndicator[IndicatorKey], k ) & " ("\n    & LOOKUPVALUE ( DimIndicator[Unit], DimIndicator[IndicatorKey], k ) & "), " & [Sel Year]', None),
     # World Bank
     ('1 World Bank', 'Indicator Value', 'AVERAGE ( FactIndicator[Value] )', DEC1),
@@ -147,7 +147,7 @@ MEASURES = [
      'VAR lastY = CALCULATE ( MAX ( FactIndicator[Year] ), DimYear[Year] <= y, DimIndicator[IndicatorKey] = k, NOT ISBLANK ( FactIndicator[Value] ) )\n'
      'RETURN CALCULATE ( [Indicator Value], DimYear[Year] = lastY, DimIndicator[IndicatorKey] = k )', DEC1),
     ('1 World Bank', 'WB6 Average (Sel Year)', '-- ALL over the whole table: visuals filter DimCountry[Country], not only the key\nAVERAGEX ( ALL ( DimCountry ), [Indicator Value (Sel Year)] )', DEC1),
-    ('1 World Bank', 'Kosovo vs WB6', 'CALCULATE ( [Indicator Value (Sel Year)], DimCountry[CountryKey] = "XKX" ) - [WB6 Average (Sel Year)]', DEC1),
+    ('1 World Bank', 'Kosova vs WB6', 'CALCULATE ( [Indicator Value (Sel Year)], DimCountry[CountryKey] = "XKX" ) - [WB6 Average (Sel Year)]', DEC1),
     ('1 World Bank', 'Rank in WB6',
      'VAR k = [Sel Indicator Key]\nVAR hb = LOOKUPVALUE ( DimIndicator[HigherIsBetter], DimIndicator[IndicatorKey], k )\n'
      'VAR v = [Indicator Value (Sel Year)]\n'
@@ -162,8 +162,8 @@ MEASURES = [
     ('1 World Bank', 'GDP per capita PPP $ (Sel)', wb_key_sel('gdp_pc_ppp'), INT),
     ('1 World Bank', 'Unemployment % (WB) (Sel)', wb_key_sel('unemployment'), PCT_PTS),
     ('1 World Bank', 'Population (WB) (Sel)', wb_key_sel('population'), INT),
-    ('1 World Bank', 'Kosovo Remittances % GDP (Sel)', f'CALCULATE ( {wb_key_sel("remittances_pct_gdp")}, DimCountry[CountryKey] = "XKX" )', PCT_PTS),
-    ('1 World Bank', 'Kosovo Real GDP growth % (Sel)', f'CALCULATE ( {wb_key_sel("gdp_growth")}, DimCountry[CountryKey] = "XKX" )', PCT_PTS),
+    ('1 World Bank', 'Kosova Remittances % GDP (Sel)', f'CALCULATE ( {wb_key_sel("remittances_pct_gdp")}, DimCountry[CountryKey] = "XKX" )', PCT_PTS),
+    ('1 World Bank', 'Kosova Real GDP growth % (Sel)', f'CALCULATE ( {wb_key_sel("gdp_growth")}, DimCountry[CountryKey] = "XKX" )', PCT_PTS),
     ('1 World Bank', 'Scorecard Color',
      '-- background colour for the scorecard matrix: green = best in WB6, red = worst\nVAR r = [Rank in WB6]\n'
      'RETURN SWITCH ( r, 1, "#CDEFD9", 2, "#E4F5EA", 3, "#F4F6F9", 4, "#F4F6F9", 5, "#FCE6DA", 6, "#F9D3D3", BLANK () )', None),
@@ -504,15 +504,15 @@ P = []
 
 # ---- Page 1: Overview ------------------------------------------------------------------------
 p = Page('ov', '1. Overview')
-p.header('Kosovo at a glance', 'Main indicators for Kosovo and how it compares with the other five Western Balkan countries.  Sources: World Bank WDI, Kosovo Agency of Statistics.')
+p.header('Kosova at a glance', 'Main indicators for Kosova and how it compares with the other five Western Balkan countries.  Sources: World Bank WDI, Kosova Agency of Statistics.')
 p.year_slicer()
 p.cards([('[Population 2024]', 'Population (Census 2024)'), ('[GDP (€ bn) (Sel)]', 'GDP (€ bn)'), ('[GDP per capita € (Sel)]', 'GDP per capita (€)'),
          ('[Unemployment Rate (Sel)]', 'Unemployment rate'), ('[Avg Annual Inflation % (Sel)]', 'Average inflation (CPI)'),
-         ('[Kosovo Remittances % GDP (Sel)]', 'Remittances (% of GDP)')])
+         ('[Kosova Remittances % GDP (Sel)]', 'Remittances (% of GDP)')])
 p.add('lineChart', 20, 192, 760, 250, {'Category': ['DimYear.Year'], 'Y': ['[GDP per capita PPP $]'], 'Series': ['DimCountry.Country']},
-      title='GDP per capita, PPP (current international $): Kosovo vs. the region')
+      title='GDP per capita, PPP (current international $): Kosova vs. the region')
 p.text(792, 192, 468, 250, [('Key insights', 13, True, '#0F172A'),
-       ("• Kosovo's population fell by 9.3% between the 2011 and 2024 censuses (comparable municipalities), mainly because of emigration.", 10, False, '#334155'),
+       ("• Kosova's population fell by 9.3% between the 2011 and 2024 censuses (comparable municipalities), mainly because of emigration.", 10, False, '#334155'),
        ('• Remittances from the diaspora are worth about 17.3% of GDP (2024), the highest share in the Western Balkans.', 10, False, '#334155'),
        ('• Unemployment fell from 30.9% (2012) to 10.8% (2024), but only about a quarter of working-age women are in the labour force.', 10, False, '#334155'),
        ('• Imports are about 6.7 times larger than exports (2024).', 10, False, '#334155')])
@@ -523,7 +523,7 @@ P.append(p)
 
 # ---- Page 2: Population ---------------------------------------------------------------------
 p = Page('pop', '2. Population')
-p.header('Population & Demographics', 'Census 2011 vs. Census 2024 by municipality, gender and age, plus yearly estimates.  Source: Kosovo Agency of Statistics.')
+p.header('Population & Demographics', 'Census 2011 vs. Census 2024 by municipality, gender and age, plus yearly estimates.  Source: Kosova Agency of Statistics.')
 p.slicer('FactCensus.CensusYear', 920, 14, 160, 58, 'Census', dropdown=False, single=True)
 p.slicer('DimMunicipality.Region', 1100, 14, 160, 58, 'Region')
 p.cards([('[Census Population]', 'Population (selected census)'), ('[Population Change % 2011-2024]', 'Change 2011 → 2024'),
@@ -551,7 +551,7 @@ p.header('Migration & Diaspora', 'International emigration by municipality (ASK 
 p.year_slicer()
 p.cards([('[Emigrants (Sel)]', 'Emigrants abroad'), ('[Net International Migration (Sel)]', 'Net international migration'),
          ('[Emigration per 1,000 (Sel)]', 'Emigration per 1,000 people'), ('[Cumulative Emigrants (Sel)]', 'Emigrants since 2017'),
-         ('[Kosovo Remittances % GDP (Sel)]', 'Remittances (% of GDP)')])
+         ('[Kosova Remittances % GDP (Sel)]', 'Remittances (% of GDP)')])
 p.add('clusteredColumnChart', 20, 192, 700, 250, {'Category': ['DimYear.Year'], 'Y': [('[Emigrants]', 'Emigration'), ('[Immigrants]', 'Immigration')]},
       title='International emigration vs. immigration (persons per year)')
 p.add('clusteredBarChart', 732, 192, 528, 516, {'Category': ['DimMunicipality.Municipality'], 'Y': [('[Emigration per 1,000 (Top 12)]', 'Emigrants per 1,000')]},
@@ -564,7 +564,7 @@ P.append(p)
 
 # ---- Page 4: Labour -------------------------------------------------------------------------
 p = Page('lab', '4. Labour Market')
-p.header('Labour Market', 'Labour Force Survey: unemployment, participation, youth and employment by activity, plus wages.  Source: Kosovo Agency of Statistics.')
+p.header('Labour Market', 'Labour Force Survey: unemployment, participation, youth and employment by activity, plus wages.  Source: Kosova Agency of Statistics.')
 p.slicer('DimGender.Gender', 920, 14, 160, 58, 'Gender', dropdown=True, single=True)
 p.year_slicer()
 p.cards([('[Unemployment Rate (Sel)]', 'Unemployment rate (15-64)'), ('[Youth Unemployment Rate (Sel)]', 'Youth unemployment (15-24)'),
@@ -584,7 +584,7 @@ P.append(p)
 p = Page('eco', '5. Economy')
 p.header('Economy & GDP', 'National accounts (ASK, € million, current prices) and real GDP growth across the Western Balkans (World Bank).')
 p.year_slicer()
-p.cards([('[GDP (€ bn) (Sel)]', 'GDP (€ bn)'), ('[Nominal GDP Growth % (Sel)]', 'Nominal GDP growth'), ('[Kosovo Real GDP growth % (Sel)]', 'Real GDP growth % (WB)'),
+p.cards([('[GDP (€ bn) (Sel)]', 'GDP (€ bn)'), ('[Nominal GDP Growth % (Sel)]', 'Nominal GDP growth'), ('[Kosova Real GDP growth % (Sel)]', 'Real GDP growth % (WB)'),
          ('[GDP per capita € (Sel)]', 'GDP per capita (€)'), ('[Investment % GDP (Sel)]', 'Investment share of GDP'), ('[Household Consumption % GDP (Sel)]', 'Household consumption % GDP')])
 p.add('clusteredColumnChart', 20, 192, 620, 250, {'Category': ['DimYear.Year'], 'Y': [('[GDP (€ m)]', 'GDP (€ m)')]}, title='Nominal GDP (€ million)')
 p.add('clusteredBarChart', 652, 192, 608, 250, {'Y': [('[Household consumption (Sel)]', 'Household consumption'), ('[Government consumption (Sel)]', 'Government consumption'),
@@ -600,7 +600,7 @@ P.append(p)
 
 # ---- Page 6: Trade --------------------------------------------------------------------------
 p = Page('tr', '6. Foreign Trade')
-p.header('Foreign Trade', "Kosovo's trade in goods by partner country and product group (HS sections), € million.  Source: ASK External Trade.")
+p.header('Foreign Trade', "Kosova's trade in goods by partner country and product group (HS sections), € million.  Source: ASK External Trade.")
 p.year_slicer()
 p.cards([('[Exports (€ m) (Sel)]', 'Exports (€ m)'), ('[Imports (€ m) (Sel)]', 'Imports (€ m)'), ('[Trade Balance (€ m) (Sel)]', 'Trade balance (€ m)'),
          ('[Export Coverage % (Sel)]', 'Export coverage'), ('[EU Share of Exports (Sel)]', 'EU share of exports'), ('[Exports YoY % (Sel)]', 'Exports change vs prev. year')])
@@ -627,7 +627,7 @@ p.add('actionButton', 980, 24, 100, 40, objects={'icon': [{'properties': {'shape
       container={'visualLink': [{'properties': {'show': lit(True), 'type': lit('Back')}}]})
 p.add('card', 20, 88, 1240, 56, {'Values': [('[Partner Title]', 'Partner')]}, objects={'categoryLabels': [{'properties': {'show': lit(False)}}]})
 p.cards([('[Exports (€ m) (Sel)]', 'Exports to partner (€ m)'), ('[Imports (€ m) (Sel)]', 'Imports from partner (€ m)'),
-         ('[Partner Share of Exports (Sel)]', 'Share of Kosovo exports'), ('[Partner Share of Imports (Sel)]', 'Share of Kosovo imports')], y=156, h=88)
+         ('[Partner Share of Exports (Sel)]', 'Share of Kosova exports'), ('[Partner Share of Imports (Sel)]', 'Share of Kosova imports')], y=156, h=88)
 p.add('clusteredColumnChart', 20, 256, 1240, 452, {'Category': ['DimYear.Year'], 'Y': [('[Exports (€ m)]', 'Exports'), ('[Imports (€ m)]', 'Imports')]},
       title='Exports and imports with this partner, € million')
 P.append(p)
@@ -652,7 +652,7 @@ P.append(p)
 
 # ---- Page 8: Compare ------------------------------------------------------------------------
 p = Page('cmp', '8. Western Balkans')
-p.header('Western Balkans Comparison', 'Pick any of the 26 World Bank indicators to compare Kosovo with its five neighbours.')
+p.header('Western Balkans Comparison', 'Pick any of the 26 World Bank indicators to compare Kosova with its five neighbours.')
 p.slicer('DimIndicator.Category', 700, 14, 180, 58, 'Category')
 p.slicer('DimIndicator.Indicator', 892, 14, 200, 58, 'Indicator', single=True)
 p.year_slicer(x=1104, w=156)
@@ -675,7 +675,7 @@ p.header('About & Methodology', 'Data sources, the cleaning process and the data
 p.text(20, 92, 610, 616, [
     ('Data sources', 14, True, '#0F172A'),
     ('• World Bank, World Development Indicators (API): 26 indicators for 6 countries, 2010-2025.', 10, False, '#334155'),
-    ('• Kosovo Agency of Statistics (ASK) PxWeb API: Census 2011 & 2024, population estimates and migration, Labour Force Survey, wages, national accounts, CPI and external trade.', 10, False, '#334155'),
+    ('• Kosova Agency of Statistics (ASK) PxWeb API: Census 2011 & 2024, population estimates and migration, Labour Force Survey, wages, national accounts, CPI and external trade.', 10, False, '#334155'),
     ('• geoBoundaries: municipality and country boundaries (CC BY-SA / ODbL).', 10, False, '#334155'),
     (' ', 8, False, '#334155'),
     ('Cleaning & transformation', 14, True, '#0F172A'),
@@ -683,7 +683,7 @@ p.text(20, 92, 610, 616, [
     ('• Total rows (KOSOVA, Total, Gjithsej) are removed so totals are not counted twice; measures recalculate them.', 10, False, '#334155'),
     ('• Municipality names in four spellings (Gllogoc/Drenas, Pristina/Prishtinë, ...) are matched to one key.', 10, False, '#334155'),
     ('• Albanian labels are translated and units harmonised (thousand € → million €).', 10, False, '#334155'),
-    ('• Kosovo has no ILO-modelled labour data at the World Bank, so the national estimate is used (source kept per row).', 10, False, '#334155'),
+    ('• Kosova has no ILO-modelled labour data at the World Bank, so the national estimate is used (source kept per row).', 10, False, '#334155'),
     ('• Trade partners are grouped into world regions; historical codes (Serbia & Montenegro, Yugoslavia) are mapped.', 10, False, '#334155'),
     ('• Power Query loads every CSV with the function fnLoadCsv and the parameter DataFolder, typing columns with the en-US culture.', 10, False, '#334155'),
 ])

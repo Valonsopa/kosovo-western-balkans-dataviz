@@ -3,7 +3,7 @@ STEP 1 - Download raw data from official sources (Python standard library only).
 
 Sources
   * World Bank - World Development Indicators API (6 Western Balkan countries)
-  * Kosovo Agency of Statistics (ASK) - PxWeb API (askdata.rks-gov.net)
+  * Kosova Agency of Statistics (ASK) - PxWeb API (askdata.rks-gov.net)
   * geoBoundaries - open administrative boundaries (municipalities + countries)
 
 Output: data/raw/wb/*.json, data/raw/ask/*.json (JSON-stat2), data/raw/geo/*.geojson

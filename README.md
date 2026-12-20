@@ -1,4 +1,4 @@
-# Kosovo in the Western Balkans: Economy & Demographics
+# Kosova in the Western Balkans: Economy & Demographics
 
 A data visualization project built twice, once as a **Power BI report** and once as a **React + D3.js web application**. Both use the same cleaned data model.
 
@@ -15,7 +15,7 @@ The Power BI link opens in the owner's account (My workspace); other people need
 
 ```
 scripts/
-  01_download.py      # World Bank API + Kosovo Agency of Statistics (PxWeb API) + geoBoundaries
+  01_download.py      # World Bank API + Kosova Agency of Statistics (PxWeb API) + geoBoundaries
   02_clean.py         # cleaning & star-schema modelling -> data/clean/*.csv
   03_export_web.py    # same tables -> web/public/data/model.json
 data/
@@ -55,7 +55,7 @@ The `web/dist` folder is a static site. Upload it to **Netlify Drop** (drag and 
 
 ## Data sources
 - World Bank, World Development Indicators: https://data.worldbank.org (CC BY 4.0)
-- Kosovo Agency of Statistics, ASKdata: https://askdata.rks-gov.net
+- Kosova Agency of Statistics, ASKdata: https://askdata.rks-gov.net
 - geoBoundaries: https://www.geoboundaries.org (licence per file: CC BY-SA 2.0 / ODbL / CC BY 4.0 / public domain)
 
 ## Tech
@@ -63,9 +63,9 @@ Python (`urllib`, `csv`, `json`) · Power BI Desktop & Service · React 19 · Re
 
 ## Power BI project (PBIP)
 
-`pbip/Kosovo.pbip` is a ready Power BI Project: 26 tables, 27 relationships, 97 DAX measures, 9 report pages and a hidden drill-through page.
+`pbip/Kosova.pbip` is a ready Power BI Project: 26 tables, 27 relationships, 97 DAX measures, 9 report pages and a hidden drill-through page.
 
-**Quick start:** clone this repository to **`C:\KosovoWB`**, open `C:\KosovoWB\pbip\Kosovo.pbip` in Power BI Desktop and click **Refresh**.
+**Quick start:** clone this repository to **`C:\KosovoWB`**, open `C:\KosovoWB\pbip\Kosova.pbip` in Power BI Desktop and click **Refresh**.
 
 - The report reads the CSV files from the parameter `DataFolder` = `C:\KosovoWB\data\clean\`. If you put the project somewhere else: **Transform data → Edit parameters → DataFolder**, then Refresh.
 - Keep the folder path short. Power BI cannot save files whose full path is longer than 256 characters.
